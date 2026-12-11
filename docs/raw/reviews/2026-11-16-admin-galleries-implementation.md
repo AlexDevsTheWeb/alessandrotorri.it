@@ -10,7 +10,7 @@ sources:
     resource: ../../raw/2026-11-16-admin-galleries.md
     title: Admin galleries specification (raw, immutable)
   - id: decision-0016
-    resource: /decisions/0016-gallery-management.md
+    resource: ../../wiki/decisions/0016-gallery-management.md
     title: Manage galleries in Firestore with static repository images
 ---
 
@@ -116,15 +116,15 @@ Source: `docs/raw/2026-11-16-admin-galleries.md`. Branch `feat/admin-galleries`,
 
 ## Links
 
-- [Source summary](/sources/2026-11-16-admin-galleries.md)
-- [Decision 0016](/decisions/0016-gallery-management.md)
-- [Admin Dashboard](/concepts/admin-dashboard.md)
-- [Gallery System](/concepts/gallery-system.md)
-- [Photo Management](/concepts/photo-management.md)
-- [Firebase Backend](/concepts/firebase-backend.md)
-- [Rebuild Plan](/rebuild-plan.md)
+- [Source summary](../../wiki/sources/2026-11-16-admin-galleries.md)
+- [Decision 0016](../../wiki/decisions/0016-gallery-management.md)
+- [Admin Dashboard](../../wiki/concepts/admin-dashboard.md)
+- [Gallery System](../../wiki/concepts/gallery-system.md)
+- [Photo Management](../../wiki/concepts/photo-management.md)
+- [Firebase Backend](../../wiki/concepts/firebase-backend.md)
+- [Rebuild Plan](../../wiki/rebuild-plan.md)
 - [PR #24](https://github.com/AlexDevsTheWeb/alessandrotorri.it/pull/24)
 
 ## 8. Follow-up — permission failure (same day)
 
-The first live attempt to create a gallery returned `Missing or insufficient permissions`. An emulator run with the exact payload confirmed the rules match the payload and that the denial comes from the missing `admins/{uid}` gate (or an undeployed ruleset). The client now logs structured failures, translates the error for the UI and preflights `admins/{uid}` with the UID in a banner. No rule was relaxed. See [the Firestore check source summary](/sources/2026-11-16-firestore-check.md), [Decision 0017](/decisions/0017-firestore-permission-diagnostics.md) and the [playbook](/rules/firestore-permissions.md).
+The first live attempt to create a gallery returned `Missing or insufficient permissions`. An emulator run with the exact payload confirmed the rules match the payload and that the denial comes from the missing `admins/{uid}` gate (or an undeployed ruleset). The client now logs structured failures, translates the error for the UI and preflights `admins/{uid}` with the UID in a banner. No rule was relaxed. See [the Firestore check source summary](../../wiki/sources/2026-11-16-firestore-check.md), [Decision 0017](../../wiki/decisions/0017-firestore-permission-diagnostics.md) and the [playbook](../../wiki/rules/firestore-permissions.md).

@@ -93,7 +93,7 @@ Keep `src/style/theme.ts` (Inter + Playfair Display, `borderRadius: 0`). Changes
 
 | Phase | Name | Status | Notes |
 |-------|------|--------|-------|
-| F | Knowledge foundation | done | OKF v0.2 wiki, docs audit, `AGENTS.md`, usual-loop skill, green baseline (2026-10-29) |
+| F | Knowledge foundation | done | OKF bundle (v0.2 on 2026-10-29, upgraded to v0.3 on 2026-12-11), docs audit, `AGENTS.md`, usual-loop skill, green baseline |
 | D | Dependency refresh | done (in-range + MUI 9 + grpc override) | 19 packages updated; MUI 9.5 adopted (decision 0006); Vite 8, ESLint 10, uuid 14, globals 17 adopted (decision 0015); TypeScript 7 blocked, Firebase 13 deferred (issue #6); grpc advisory cleared by override (decision 0013) |
 | L | Layout refinements | done | owner feedback 2026-10-29; fonts, hover, covers, footer, mobile drawer (decision 0008) |
 | L2 | Gallery layout refinements | done | owner feedback 2026-11-07; hover-only centered cover titles, 4:3 covers, tighter grid, pointer cursors, EXIF label removed, copy guard (decision 0012) |
@@ -113,7 +113,7 @@ Update this table on every stop. Statuses: `pending | in-progress | done | defer
 
 - [x] `npm run lint`, `npm run build` — originally red; fixed 2026-10-29.
 - [x] Read `src/App.tsx`, `src/layout/*`, `src/pages/HomePage.tsx`, `src/pages/GalleryPage.tsx`, `src/pages/CollectionPage.tsx`, `src/components/PhotoGallery.component.tsx`, `src/components/ProgressiveImage.component.tsx`.
-- [x] Baseline recorded in the [audit](/reviews/2026-10-29-docs-audit.md).
+- [x] Baseline recorded in the [audit](../raw/reviews/2026-10-29-docs-audit.md).
 
 ### Phase 1 — Data layer — done
 
@@ -203,14 +203,14 @@ Source: [`docs/raw/2026-11-17-admin-galleries-v2.md`](../raw/2026-11-17-admin-ga
 
 ### Phase 8 — Release v1.0.0 — done 2026-11-19
 
-Source: [`docs/raw/2026-11-19-v1.0.md`](../raw/2026-11-19-v1.0.md), [decision 0025](/decisions/0025-release-v1-and-ci-cd.md), [release report](/reviews/2026-11-19-v1.0.0-release.md).
+Source: [`docs/raw/2026-11-19-v1.0.md`](../raw/2026-11-19-v1.0.md), [decision 0025](/decisions/0025-release-v1-and-ci-cd.md), [release report](../raw/reviews/2026-11-19-v1.0.0-release.md).
 
 - [x] `package.json` and lockfile at `1.0.0`; `npm run typecheck`.
 - [x] `ci.yml` runs lint, typecheck and build on `development`/`main` and PRs.
 - [x] `preview.yml` deploys Firebase Hosting preview channels for PRs (skips without the secret).
 - [x] `deploy.yml` deploys `firestore.rules` then Hosting `live` on `main`/`v*` tags.
 - [x] `firebase.json` hosting (`dist`, SPA rewrite) and `.firebaserc` (`alessandrotorri-it`).
-- [x] [Deployment playbook](/rules/release-deployment.md) and [release report](/reviews/2026-11-19-v1.0.0-release.md).
+- [x] [Deployment playbook](/rules/release-deployment.md) and [release report](../raw/reviews/2026-11-19-v1.0.0-release.md).
 - [ ] Add `FIREBASE_SERVICE_ACCOUNT`, create `main`, tag `v1.0.0` and run the first deploy (post-merge checklist).
 
 ## 5. Verify Commands (run before every stop)
@@ -242,10 +242,10 @@ CI runs lint, typecheck and build on every push and PR (`.github/workflows/ci.ym
 | `firebase.json`, `.firebaserc` | Hosting `dist` with SPA rewrite; default project |
 | `package.json` | Scripts (`typecheck`) and version `1.0.0` |
 | `docs/wiki/rules/release-deployment.md` | Release, secrets, rollback playbook |
-| `docs/wiki/reviews/2026-11-19-v1.0.0-release.md` | v1.0.0 scope, verification and post-merge checklist |
+| `docs/raw/reviews/2026-11-19-v1.0.0-release.md` | v1.0.0 scope, verification and post-merge checklist |
 | `.agents/skills/usual-loop/SKILL.md` | Loadable version of the loop |
 | `docs/raw/` | Immutable sources |
-| `docs/wiki/sources/`, `docs/wiki/decisions/`, `docs/wiki/reviews/` | Source summaries, decisions, audits |
+| `docs/wiki/sources/`, `docs/wiki/decisions/`, `docs/raw/reviews/` | Source summaries, decisions, audits |
 | `src/data/collections.data.ts` | CDN covers + captions (public fallback) |
 | `src/data/collections.photos.ts` | 89 static photos with captions and ratios (public fallback) |
 | `src/data/galleries.mapper.ts` | Joins galleries with the catalog; cover/photo mapping, ratio and featured sort |

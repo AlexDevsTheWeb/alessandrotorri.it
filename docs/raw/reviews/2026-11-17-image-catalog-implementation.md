@@ -10,7 +10,7 @@ sources:
     resource: ../../raw/2026-11-17-admin-galleries-v2.md
     title: Admin galleries v2 — image catalog, GitHub sync and layout system (raw, immutable)
   - id: decision-0018
-    resource: /decisions/0018-image-catalog-and-layout.md
+    resource: ../../wiki/decisions/0018-image-catalog-and-layout.md
     title: Master image catalog, GitHub discovery and per-gallery layout controls
 ---
 
@@ -56,7 +56,7 @@ Source: `docs/raw/2026-11-17-admin-galleries-v2.md`. Branch `feat/image-catalog-
 ### Documentation
 
 - `IMPLEMENTATION_PLAN.md` rewritten for this source.
-- Source summary, [decision 0018](/decisions/0018-image-catalog-and-layout.md), and updates to [Photo Management](/concepts/photo-management.md), [Admin Dashboard](/concepts/admin-dashboard.md), [Firebase Backend](/concepts/firebase-backend.md), [Gallery System](/concepts/gallery-system.md), [Design System](/concepts/design-system.md), [State Management](/concepts/state-management.md), [Site Architecture](/concepts/site-architecture.md), [Overview](/overview.md), [Rebuild Plan](/rebuild-plan.md) (phase 7), AGENTS.md, README, `.env.example`, the indexes and the log.
+- Source summary, [decision 0018](../../wiki/decisions/0018-image-catalog-and-layout.md), and updates to [Photo Management](../../wiki/concepts/photo-management.md), [Admin Dashboard](../../wiki/concepts/admin-dashboard.md), [Firebase Backend](../../wiki/concepts/firebase-backend.md), [Gallery System](../../wiki/concepts/gallery-system.md), [Design System](../../wiki/concepts/design-system.md), [State Management](../../wiki/concepts/state-management.md), [Site Architecture](../../wiki/concepts/site-architecture.md), [Overview](../../wiki/overview.md), [Rebuild Plan](../../wiki/rebuild-plan.md) (phase 7), AGENTS.md, README, `.env.example`, the indexes and the log.
 
 ## 2. Verification performed
 
@@ -81,8 +81,8 @@ There is no automated test suite in the repository; the checks above are the lin
 
 ## 4. Deviations from the source
 
-1. **`main` / Vite 7 / MUI 7** in the source; the repository uses `development`, Vite 8 and MUI 9 ([decisions 0015 and 0006](/decisions/index.md)).
-2. **The catalog replaces, not duplicates, the embedded images** of decision 0016; [decision 0018](/decisions/0018-image-catalog-and-layout.md) records the supersession.
+1. **`main` / Vite 7 / MUI 7** in the source; the repository uses `development`, Vite 8 and MUI 9 ([decisions 0015 and 0006](../../wiki/decisions/index.md)).
+2. **The catalog replaces, not duplicates, the embedded images** of decision 0016; [decision 0018](../../wiki/decisions/0018-image-catalog-and-layout.md) records the supersession.
 3. **`id` is not stored** in `images` or `galleries`; the Firestore document id is mapped explicitly, as in 0016.
 4. **`layoutConfig` applies to the cover and the gallery feed**, not to the shared grid gap; a per-item gap is not possible in one grid. The feed gap follows the source's 0/8/16/24 px options.
 5. **The cover ratio default is `3/2`** as the source says, superseding the fixed 4:3 of decision 0012 for Firestore galleries.
@@ -100,7 +100,7 @@ There is no automated test suite in the repository; the checks above are the lin
 
 ## 6. Follow-ups
 
-1. **Deploy `firestore.rules` and create `admins/{uid}` (issue #3).** Without both, every admin write is denied: the rule set must exist in the project, and the signed-in UID must have a document in `admins`. The admin preflight banner and the structured logs name the missing step; the [playbook](/rules/firestore-permissions.md) has the decision tree.
+1. **Deploy `firestore.rules` and create `admins/{uid}` (issue #3).** Without both, every admin write is denied: the rule set must exist in the project, and the signed-in UID must have a document in `admins`. The admin preflight banner and the structured logs name the missing step; the [playbook](../../wiki/rules/firestore-permissions.md) has the decision tree.
 2. Replay `isValidImage()` and the extended `isValidGallery()` in the Firestore emulator, then smoke-test as the owner and as a second account (expect denial).
 3. Commit photos to `public/galleries/`, index them from `/admin/images`, assign galleries and choose covers.
 4. Retire the Adobe CDN fallback once the Firestore galleries cover the nine collections.
@@ -109,12 +109,12 @@ There is no automated test suite in the repository; the checks above are the lin
 
 ## Links
 
-- [Source summary](/sources/2026-11-17-admin-galleries-v2.md)
-- [Decision 0018](/decisions/0018-image-catalog-and-layout.md)
-- [Admin Dashboard](/concepts/admin-dashboard.md)
-- [Photo Management](/concepts/photo-management.md)
-- [Gallery System](/concepts/gallery-system.md)
-- [Firebase Backend](/concepts/firebase-backend.md)
-- [Firestore permissions playbook](/rules/firestore-permissions.md)
-- [Rebuild Plan](/rebuild-plan.md)
+- [Source summary](../../wiki/sources/2026-11-17-admin-galleries-v2.md)
+- [Decision 0018](../../wiki/decisions/0018-image-catalog-and-layout.md)
+- [Admin Dashboard](../../wiki/concepts/admin-dashboard.md)
+- [Photo Management](../../wiki/concepts/photo-management.md)
+- [Gallery System](../../wiki/concepts/gallery-system.md)
+- [Firebase Backend](../../wiki/concepts/firebase-backend.md)
+- [Firestore permissions playbook](../../wiki/rules/firestore-permissions.md)
+- [Rebuild Plan](../../wiki/rebuild-plan.md)
 - [PR #26](https://github.com/AlexDevsTheWeb/alessandrotorri.it/pull/26)
