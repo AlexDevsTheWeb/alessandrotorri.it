@@ -7,10 +7,10 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-11-18T00:00:00Z }
 sources:
   - id: featured-divider-report
-    resource: /sources/2026-11-18-featured-divider.md
+    resource: ../sources/2026-11-18-featured-divider.md
     title: 2026-11-18 — Divider between featured and other galleries
   - id: decision-0007
-    resource: /decisions/0007-home-gallery-grid.md
+    resource: 0007-home-gallery-grid.md
     title: Home renders the gallery grid
 ---
 
@@ -25,7 +25,7 @@ Featured galleries are pinned full-width at the top of the shared grid, but ther
 1. `CollectionGrid` splits the incoming collections into featured and non-featured, renders the featured covers first, then a full-width divider, then the rest.
 2. The divider is an MUI `Divider` with `textAlign="center"` and the label **LUOGHI**, styled as 1 px solid lines on both sides, uppercase `0.7rem` text, `0.35em` letter spacing, `text.secondary` color, with vertical margins (`2` on mobile, `3` from `md`).
 3. The divider renders only when both groups are non-empty; a site with only featured or only regular galleries shows no extra line.
-4. It lives in the shared grid, so `/` and `/gallery` stay identical ([Decision 0007](/decisions/0007-home-gallery-grid.md)). The static fallback dataset has no featured flags, so it renders as a single group.
+4. It lives in the shared grid, so `/` and `/gallery` stay identical ([Decision 0007](0007-home-gallery-grid.md)). The static fallback dataset has no featured flags, so it renders as a single group.
 
 ## Consequences
 
@@ -49,7 +49,7 @@ Negative:
 
 ## Links
 
-- [Source summary](/sources/2026-11-18-featured-divider.md)
-- [Gallery System](/concepts/gallery-system.md)
-- [Design System](/concepts/design-system.md)
-- [Decision 0007](/decisions/0007-home-gallery-grid.md)
+- [Source summary](../sources/2026-11-18-featured-divider.md)
+- [Gallery System](../concepts/gallery-system.md)
+- [Design System](../concepts/design-system.md)
+- [Decision 0007](0007-home-gallery-grid.md)

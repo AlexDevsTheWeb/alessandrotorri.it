@@ -7,20 +7,20 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-11-18T00:00:00Z }
 sources:
   - id: visibility-report
-    resource: /sources/2026-11-18-visibility-and-polish.md
+    resource: ../sources/2026-11-18-visibility-and-polish.md
     title: 2026-11-18 — Empty galleries, visibility and ratio polish
   - id: decision-0018
-    resource: /decisions/0018-image-catalog-and-layout.md
+    resource: 0018-image-catalog-and-layout.md
     title: Master image catalog, GitHub discovery and per-gallery layout controls
   - id: decision-0020
-    resource: /decisions/0020-gallery-detach-and-public-cache.md
+    resource: 0020-gallery-detach-and-public-cache.md
     title: Detach images directly and cache public gallery reads
 ---
 
 # 0021 — Hide empty galleries and add visibility flags for galleries and images
 
 > [!NOTE] Ratio precedence superseded
-> Point 4 below made the gallery ratio win in the feed. [Decision 0022](/decisions/0022-cover-spacing-and-photo-ratios.md) reverses that: an explicit photo ratio wins, the gallery ratio is the fallback for `Naturale` photos and sets the cover.
+> Point 4 below made the gallery ratio win in the feed. [Decision 0022](0022-cover-spacing-and-photo-ratios.md) reverses that: an explicit photo ratio wins, the gallery ratio is the fallback for `Naturale` photos and sets the cover.
 
 ## Context
 
@@ -70,10 +70,10 @@ Negative:
 
 ## Links
 
-- [Source summary](/sources/2026-11-18-visibility-and-polish.md)
-- [Photo Management](/concepts/photo-management.md)
-- [Gallery System](/concepts/gallery-system.md)
-- [Admin Dashboard](/concepts/admin-dashboard.md)
-- [Design System](/concepts/design-system.md)
-- [Decision 0018](/decisions/0018-image-catalog-and-layout.md)
-- [Decision 0020](/decisions/0020-gallery-detach-and-public-cache.md)
+- [Source summary](../sources/2026-11-18-visibility-and-polish.md)
+- [Photo Management](../concepts/photo-management.md)
+- [Gallery System](../concepts/gallery-system.md)
+- [Admin Dashboard](../concepts/admin-dashboard.md)
+- [Design System](../concepts/design-system.md)
+- [Decision 0018](0018-image-catalog-and-layout.md)
+- [Decision 0020](0020-gallery-detach-and-public-cache.md)

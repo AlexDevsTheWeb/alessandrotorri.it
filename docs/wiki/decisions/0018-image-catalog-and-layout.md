@@ -10,7 +10,7 @@ sources:
     resource: ../../raw/2026-11-17-admin-galleries-v2.md
     title: Admin galleries v2 — image catalog, GitHub sync and layout system (raw, immutable)
   - id: decision-0016
-    resource: /decisions/0016-gallery-management.md
+    resource: 0016-gallery-management.md
     title: Manage galleries in Firestore with static repository images
 ---
 
@@ -18,7 +18,7 @@ sources:
 
 ## Context
 
-[Decision 0016](/decisions/0016-gallery-management.md) embedded image entries in each gallery document. That kept a gallery and its ordering atomic, but it makes three things the owner now asks for impossible or expensive:
+[Decision 0016](0016-gallery-management.md) embedded image entries in each gallery document. That kept a gallery and its ordering atomic, but it makes three things the owner now asks for impossible or expensive:
 
 - **Reuse and completeness:** an image that belongs to two galleries exists twice, and "which photos have no gallery?" cannot be answered without scanning every document.
 - **Discovery:** files committed to `public/galleries/` are invisible to the admin until someone types their path.
@@ -63,10 +63,10 @@ Negative:
 
 ## Relationship to earlier decisions
 
-- Supersedes the **embedded-image** parts of [Decision 0016](/decisions/0016-gallery-management.md); the static-asset and no-Storage decisions stand.
-- Supersedes the **fixed 4:3 cover** for Firestore galleries in [Decision 0012](/decisions/0012-gallery-hover-titles-and-copy-guard.md). Hover titles, pointer cursors and the copy guard stand; the static fallback still uses 4:3.
-- Keeps [Decision 0014](/decisions/0014-admin-route-protection.md) and [0017](/decisions/0017-firestore-permission-diagnostics.md): admin routes stay protected and the `admins/{uid}` preflight remains.
-- The backend question in [Photo Storage and Backend Options](/concepts/photo-storage-options.md) is unchanged: image bytes stay repository assets.
+- Supersedes the **embedded-image** parts of [Decision 0016](0016-gallery-management.md); the static-asset and no-Storage decisions stand.
+- Supersedes the **fixed 4:3 cover** for Firestore galleries in [Decision 0012](0012-gallery-hover-titles-and-copy-guard.md). Hover titles, pointer cursors and the copy guard stand; the static fallback still uses 4:3.
+- Keeps [Decision 0014](0014-admin-route-protection.md) and [0017](0017-firestore-permission-diagnostics.md): admin routes stay protected and the `admins/{uid}` preflight remains.
+- The backend question in [Photo Storage and Backend Options](../concepts/photo-storage-options.md) is unchanged: image bytes stay repository assets.
 
 ## Verification
 
@@ -75,8 +75,8 @@ Negative:
 
 ## Links
 
-- [Source summary — 2026-11-17](/sources/2026-11-17-admin-galleries-v2.md)
-- [Admin Dashboard](/concepts/admin-dashboard.md)
-- [Photo Management](/concepts/photo-management.md)
-- [Firebase Backend](/concepts/firebase-backend.md)
-- [Gallery System](/concepts/gallery-system.md)
+- [Source summary — 2026-11-17](../sources/2026-11-17-admin-galleries-v2.md)
+- [Admin Dashboard](../concepts/admin-dashboard.md)
+- [Photo Management](../concepts/photo-management.md)
+- [Firebase Backend](../concepts/firebase-backend.md)
+- [Gallery System](../concepts/gallery-system.md)

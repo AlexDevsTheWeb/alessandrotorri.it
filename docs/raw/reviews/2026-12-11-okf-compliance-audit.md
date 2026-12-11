@@ -44,6 +44,10 @@ sources:
 - No duplicate top-level frontmatter keys.
 - `docs/raw/index.md` lists all nine source documents and the five reports.
 
+## Follow-up (same day)
+
+A path-resolving llm-wiki linter still reported 70 pages as "not linked from wiki/index.md": the index linked them as `/sources/...`, and joining that to the index directory points outside the bundle. All 931 internal links and path fields were converted to file-relative targets and root-absolute links are now banned ([Decision 0029](../../wiki/decisions/0029-relative-wiki-links.md)). `npm run lint:docs` enforces index coverage, resolvable links, frontmatter and raw index coverage, and CI runs it in the `verify` job.
+
 ## Follow-ups
 
 - No OKF validator runs in CI; the structural checks above are manual scripts.

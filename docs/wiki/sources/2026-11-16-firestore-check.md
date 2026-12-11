@@ -46,7 +46,7 @@ Before this change the UI surfaced only the raw Firebase message, so both cases 
 
 - The source refers to `src/stores/useGalleryStore.ts`; the repository has `src/store/galleryStore.ts` (singular, no `use` prefix in the filename).
 - No Firestore rule was weakened. Relaxing `isAdmin()` or the shape check would turn a deployment mistake into an open write path.
-- The `console.error` calls are intentional and error-path only; they are the documented exception to the "no console noise" convention ([Decision 0017](/decisions/0017-firestore-permission-diagnostics.md)).
+- The `console.error` calls are intentional and error-path only; they are the documented exception to the "no console noise" convention ([Decision 0017](../decisions/0017-firestore-permission-diagnostics.md)).
 - The emulator run used `firebase-tools@13.35.1` because the machine has Java 19 and newer tools require Java 21.
 
 # Verification
@@ -58,8 +58,8 @@ Before this change the UI surfaced only the raw Firebase message, so both cases 
 # Links
 
 - [Raw source](../../raw/2026-11-16-firestore-check.md)
-- [Firestore permissions playbook](/rules/firestore-permissions.md)
-- [Decision 0017 — Firestore permission diagnostics](/decisions/0017-firestore-permission-diagnostics.md)
-- [Admin Dashboard](/concepts/admin-dashboard.md)
-- [Firebase Backend](/concepts/firebase-backend.md)
+- [Firestore permissions playbook](../rules/firestore-permissions.md)
+- [Decision 0017 — Firestore permission diagnostics](../decisions/0017-firestore-permission-diagnostics.md)
+- [Admin Dashboard](../concepts/admin-dashboard.md)
+- [Firebase Backend](../concepts/firebase-backend.md)
 - [Issue #3 — admin protection and rules](https://github.com/AlexDevsTheWeb/alessandrotorri.it/issues/3)

@@ -10,7 +10,7 @@ sources:
     resource: ../../raw/2026-11-21-firebase-fix-prompt.md
     title: Firebase Hosting & CI/CD pipeline resolution (raw, immutable)
   - id: decision-0026
-    resource: /decisions/0026-firebase-credentials-and-workflow-consolidation.md
+    resource: ../decisions/0026-firebase-credentials-and-workflow-consolidation.md
     title: Accept either Firebase secret and keep three workflows
   - id: deploy-run
     resource: https://github.com/AlexDevsTheWeb/alessandrotorri.it/actions/runs/44951483231
@@ -83,7 +83,7 @@ Fix: `deploy.yml` and `preview.yml` expose the six `VITE_FIREBASE_*` values to t
 ## Contradictions with the repository rules
 
 > [!WARNING] `IMPLEMENTATION_PLAN.md` at the repository root
-> The source asks for a root `IMPLEMENTATION_PLAN.md`. A task-level plan already exists there from the v1.0.0 loop, so it was rewritten for this fix, but the plan of record stays in the bundle ([Decision 0004](/decisions/0004-wiki-layout.md), `AGENTS.md` §6): this summary and [Decision 0026](/decisions/0026-firebase-credentials-and-workflow-consolidation.md).
+> The source asks for a root `IMPLEMENTATION_PLAN.md`. A task-level plan already exists there from the v1.0.0 loop, so it was rewritten for this fix, but the plan of record stays in the bundle ([Decision 0004](../decisions/0004-wiki-layout.md), `AGENTS.md` §6): this summary and [Decision 0026](../decisions/0026-firebase-credentials-and-workflow-consolidation.md).
 
 > [!WARNING] Committing straight to `development`
 > The source asks to commit the cleanup "to `development`". `AGENTS.md` §7 requires a branch and a pull request against `development`; the work is on `fix/firebase-ci-cd`.
@@ -93,7 +93,7 @@ Fix: `deploy.yml` and `preview.yml` expose the six `VITE_FIREBASE_*` values to t
 
 ## Wiki pages touched
 
-- [Decision 0026 — Accept either Firebase secret and keep three workflows](/decisions/0026-firebase-credentials-and-workflow-consolidation.md)
-- [Release and Deployment](/rules/release-deployment.md) — secret names, precedence, build variables, validation and the troubleshooting entries
-- [Overview](/overview.md), [Rebuild Plan](/rebuild-plan.md), [v1.0.0 release report](../../raw/reviews/2026-11-19-v1.0.0-release.md)
+- [Decision 0026 — Accept either Firebase secret and keep three workflows](../decisions/0026-firebase-credentials-and-workflow-consolidation.md)
+- [Release and Deployment](../rules/release-deployment.md) — secret names, precedence, build variables, validation and the troubleshooting entries
+- [Overview](../overview.md), [Rebuild Plan](../rebuild-plan.md), [v1.0.0 release report](../../raw/reviews/2026-11-19-v1.0.0-release.md)
 - `AGENTS.md` §9 — current state and the remaining `main` cleanup

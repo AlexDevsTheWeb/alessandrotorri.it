@@ -29,7 +29,7 @@ sources:
 # Photo Storage and Backend Options
 
 > [!NOTE] Context
-> The public site reads galleries from Firestore `galleries` and falls back to the static Adobe CDN dataset. Image bytes are **not** in Firebase: they are static files in `public/galleries/` deployed with the site ([Decision 0016](/decisions/0016-gallery-management.md), 2026-11-16). Firebase still provides auth and metadata only. This page remains the input for whether Firestore itself stays, and for any future image pipeline.
+> The public site reads galleries from Firestore `galleries` and falls back to the static Adobe CDN dataset. Image bytes are **not** in Firebase: they are static files in `public/galleries/` deployed with the site ([Decision 0016](../decisions/0016-gallery-management.md), 2026-11-16). Firebase still provides auth and metadata only. This page remains the input for whether Firestore itself stays, and for any future image pipeline.
 
 ## Resolution (2026-11-16)
 
@@ -60,8 +60,8 @@ The storage question this page raised is answered for the photo bytes:
 - **No image pipeline.** Storage serves the original file. Resizing, WebP/AVIF and srcset variants must be produced by us (upload script or Cloud Function, which needs Blaze). There is no delivery CDN with transforms.
 - **Egress is the cost driver.** Storage downloads are $0.12/GB after the free allowance on Blaze. New buckets include 100 GB a month of downloads for free, then Cloud Storage rates apply.
 - **Blaze is required.** Storage is not on the free Spark plan, so a billing account is mandatory. Legacy `*.appspot.com` buckets have different allowances from `*.firebasestorage.app` buckets.
-- **Security depends on deployed rules.** The repository now has `firestore.rules` and `storage.rules` ([Decision 0014](/decisions/0014-admin-route-protection.md)), but they only take effect after deployment.
-- **Grpc advisory history.** Firestore pinned a vulnerable gRPC version; we overrode it ([Decision 0013](/decisions/0013-grpc-js-override.md)). It is a reminder that the SDK tree is large.
+- **Security depends on deployed rules.** The repository now has `firestore.rules` and `storage.rules` ([Decision 0014](../decisions/0014-admin-route-protection.md)), but they only take effect after deployment.
+- **Grpc advisory history.** Firestore pinned a vulnerable gRPC version; we overrode it ([Decision 0013](../decisions/0013-grpc-js-override.md)). It is a reminder that the SDK tree is large.
 
 ## Cost comparison (list prices, read Nov 2026)
 
@@ -88,7 +88,7 @@ At 500 GB a month of downloads, Firebase Storage on a new bucket would cost abou
 
 ## Recommendation for discussion
 
-- Images: settled — static repository assets under `public/galleries/` ([Decision 0016](/decisions/0016-gallery-management.md)).
+- Images: settled — static repository assets under `public/galleries/` ([Decision 0016](../decisions/0016-gallery-management.md)).
 - Metadata: keep Firebase Auth and Firestore for now. They work, are cheap at this size, and are protected by rules.
 - If the owner later wants on-the-fly responsive variants, revisit option 5 (imgix or Cloudflare Images on top of static files or R2) instead of a Storage bucket.
 - Before changing the metadata store, confirm: expected traffic, whether a web admin stays, and whether a second vendor is acceptable.
@@ -101,9 +101,9 @@ At 500 GB a month of downloads, Firebase Storage on a new bucket would cost abou
 
 ## Links
 
-- [Photo Management](/concepts/photo-management.md)
-- [Firebase Backend](/concepts/firebase-backend.md)
-- [Decision 0016 — Gallery management and static images](/decisions/0016-gallery-management.md)
-- [Rebuild Plan](/rebuild-plan.md) — phase 6
+- [Photo Management](photo-management.md)
+- [Firebase Backend](firebase-backend.md)
+- [Decision 0016 — Gallery management and static images](../decisions/0016-gallery-management.md)
+- [Rebuild Plan](../rebuild-plan.md) — phase 6
 - [Open items review](../../raw/reviews/2026-11-07-open-items.md)
 - [Issue #21 — evaluate Firebase 13 after the backend decision](https://github.com/AlexDevsTheWeb/alessandrotorri.it/issues/21)

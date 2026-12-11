@@ -7,13 +7,13 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-11-16T00:00:00Z }
 sources:
   - id: rebuild-plan
-    resource: /rebuild-plan.md
+    resource: ../rebuild-plan.md
     title: Rebuild Plan
   - id: decision-0016
-    resource: /decisions/0016-gallery-management.md
+    resource: ../decisions/0016-gallery-management.md
     title: Manage galleries in Firestore with static repository images
   - id: decision-0018
-    resource: /decisions/0018-image-catalog-and-layout.md
+    resource: ../decisions/0018-image-catalog-and-layout.md
     title: Master image catalog, GitHub discovery and per-gallery layout controls
 ---
 
@@ -34,7 +34,7 @@ Single-page React app with client-side routing. Public pages render inside one s
 | `/admin/gallery/:galleryId` | `AdminGalleryDetailPage` | Protected | Gallery fields, featured/layout, image assignment and ordering |
 
 > [!NOTE] Admin protection
-> `/admin`, `/admin/images` and `/admin/gallery/:id` sit under `ProtectedRoute` in `src/App.tsx` ([decision 0014](/decisions/0014-admin-route-protection.md)). New admin routes must be added inside the same layout route.
+> `/admin`, `/admin/images` and `/admin/gallery/:id` sit under `ProtectedRoute` in `src/App.tsx` ([decision 0014](../decisions/0014-admin-route-protection.md)). New admin routes must be added inside the same layout route.
 
 There is **no** `/about`, `/projects`, or `/contact` route. Old links to those pages were removed from the navbar; do not reintroduce them without a decision.
 
@@ -47,9 +47,9 @@ All routes render inside `SharedLayout`:
 - `Footer` — compact single row with copyright and social icons; icons hidden on mobile, no top border.
 - `BacktoTopButton` — floating transparent icon after 400px of scroll, with no visible text.
 
-Public pages except `HomePage` are lazy-loaded. `HomePage`, `GalleryPage`, `CollectionPage`, `LoginPage`, `AdminDashboard`, `AdminImagesPage` and `AdminGalleryDetailPage` are route chunks; see [Decision 0011](/decisions/0011-seo-and-route-loading.md).
+Public pages except `HomePage` are lazy-loaded. `HomePage`, `GalleryPage`, `CollectionPage`, `LoginPage`, `AdminDashboard`, `AdminImagesPage` and `AdminGalleryDetailPage` are route chunks; see [Decision 0011](../decisions/0011-seo-and-route-loading.md).
 
-See [Design System](/concepts/design-system.md).
+See [Design System](design-system.md).
 
 ## Directory structure
 
@@ -74,7 +74,7 @@ Agent and knowledge files live outside `src/`: `AGENTS.md`, `.agents/skills/`, `
 
 ## Related
 
-- [Tech Stack](/concepts/tech-stack.md)
-- [Gallery System](/concepts/gallery-system.md)
-- [Admin Dashboard](/concepts/admin-dashboard.md)
-- [Rebuild Plan](/rebuild-plan.md)
+- [Tech Stack](tech-stack.md)
+- [Gallery System](gallery-system.md)
+- [Admin Dashboard](admin-dashboard.md)
+- [Rebuild Plan](../rebuild-plan.md)

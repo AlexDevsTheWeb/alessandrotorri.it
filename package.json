@@ -8,6 +8,7 @@
     "typecheck": "tsc -b",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
+    "lint:docs": "node scripts/check-docs.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

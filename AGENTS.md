@@ -32,7 +32,7 @@ Use this for every new source in `docs/raw/`, every GitHub issue, every feature,
 1. **Read** — the raw source, or the GitHub issue fetched with `gh issue view <n> --comments`, then the read order above. The user may drop any useful document in `docs/raw/` or point you at an issue URL; both are valid inputs.
 2. **Analyze** — summarize it, extract requirements, list affected docs/code, and flag contradictions with evidence.
 3. **Plan** — write the plan (update `docs/wiki/rebuild-plan.md` or create a decision record). State scope, files, acceptance criteria, and what is explicitly out of scope.
-4. **Implement** — branch, small conventional commits, code + docs together, `npm run lint && npm run build`.
+4. **Implement** — branch, small conventional commits, code + docs together, `npm run lint && npm run lint:docs && npm run build`.
 5. **Update the wiki** — add a source summary (raw file or issue), update every concept touched, update `docs/wiki/index.md`, append to `docs/wiki/log.md`, record decisions.
 6. **Draft PR** — push and open a draft PR with the checklist; link the issue.
 
@@ -59,7 +59,8 @@ The wiki follows the [llm-wiki three-layer pattern](https://gist.github.com/karp
 - Every non-reserved `*.md` file in `docs/wiki/` starts with parseable YAML frontmatter containing a non-empty `type`; quote any scalar that contains `: `.
 - `docs/raw/` sits outside the bundle: it is the llm-wiki source layer. Source documents never carry frontmatter and are read-only. Two maintained exceptions (decision 0028): `docs/raw/index.md` catalogues the layer, and `docs/raw/reviews/` holds the audit reports.
 - `index.md` and `log.md` are reserved: no frontmatter, except `okf_version: "0.3"` (plus optional `title`/`description`/`license`) on the bundle-root `index.md`.
-- Links between wiki concepts are **bundle-relative** (`/concepts/tech-stack.md`). References to the sibling raw layer use a relative path such as `../../raw/2026-10-29-rebuild.md`; reports inside `docs/raw/reviews/` link back with `../../wiki/...`. Those relative cross-layer paths are the only allowed parent escapes.
+- Internal links are **file-relative** (`../concepts/tech-stack.md`, `sources/index.md`), never root-absolute (`/sources/...`): llm-wiki linters resolve `index.md` links from the index directory, so a leading slash points outside the bundle. References to the sibling raw layer use `../../raw/2026-10-29-rebuild.md`; reports inside `docs/raw/reviews/` link back with `../../wiki/...`.
+- Run `npm run lint:docs` — it enforces index coverage, resolvable relative links, frontmatter and no root-absolute links.
 - Lifecycle `status` is one of `draft`, `stable`, `deprecated`; a deprecated page points at its replacement with `superseded_by`.
 - Page types in use: `Overview`, `Plan`, `Architecture`, `Reference`, `Playbook`, `Roadmap`, `Source Summary`, `Decision`, `Review`.
 - Every new page must be linked from at least one other page and listed in the relevant `index.md`.
@@ -107,6 +108,7 @@ docs/
 
 ```bash
 npm run lint
+npm run lint:docs
 npm run build
 # manual: npm run dev → /, /gallery, /gallery/<slug>, /admin, /admin/gallery/<id> on desktop + 390px
 ```

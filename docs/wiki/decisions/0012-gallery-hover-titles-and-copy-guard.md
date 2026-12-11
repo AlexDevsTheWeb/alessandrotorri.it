@@ -11,10 +11,10 @@ sources:
     title: Layout improvements (raw, immutable)
     author: human:alessandrotorri
   - id: decision-0008
-    resource: /decisions/0008-visual-refinements.md
+    resource: 0008-visual-refinements.md
     title: Visual refinements
   - id: decision-0003
-    resource: /decisions/0003-exact-look-and-feel.md
+    resource: 0003-exact-look-and-feel.md
     title: Exact look & feel, modern implementation
 ---
 
@@ -29,7 +29,7 @@ The owner reviewed the gallery pages after phase 5 and flagged four groups of is
 
 # Decision
 
-1. **Cover titles:** hidden by default. On hover or keyboard focus, the title fades in at the vertical and horizontal center, rising 14px into place, over a 0.6–0.85 black gradient that fades in with it. Hover still dims the image with `brightness(0.86)`. This supersedes the bottom-positioned, always-visible title from [Decision 0008](/decisions/0008-visual-refinements.md), point 3.
+1. **Cover titles:** hidden by default. On hover or keyboard focus, the title fades in at the vertical and horizontal center, rising 14px into place, over a 0.6–0.85 black gradient that fades in with it. Hover still dims the image with `brightness(0.86)`. This supersedes the bottom-positioned, always-visible title from [Decision 0008](0008-visual-refinements.md), point 3.
 2. **Cover ratio:** covers are `4/3` (was `16/9`), which matches the owner's "at least 4:3" request.
 3. **Grid spacing:** `CollectionGrid` gap reduced from `{ xs: 4, md: 6 }` to `{ xs: 1, md: 2 }` (8px / 16px).
 4. **Cursor:** cover cards and feed photo buttons use `cursor: pointer`. `ProgressiveImage` inherits the cursor when it is not clickable instead of forcing `default`.
@@ -40,20 +40,20 @@ The owner reviewed the gallery pages after phase 5 and flagged four groups of is
 
 - The galleries feel calmer and the photos are the focus. Titles are discoverable on hover and on keyboard focus, but a touch user only sees them after a tap, because there is no hover on touch screens.
 - Covers are 4:3 and cropped with `object-fit: cover`, so 16:9 source images lose some width.
-- The copy guard is a deterrent only. The photos are public Adobe CDN URLs, so anyone can still open the image URL or save from the network. The owner asked for "a library"; none was added because [AGENTS.md](/rules/agent-rules.md) requires approval for new dependencies. If the owner wants a library, that needs a separate approval.
-- The EXIF placeholder is gone until real metadata exists in phase 6; [Photo Management](/concepts/photo-management.md) still describes the metadata field.
+- The copy guard is a deterrent only. The photos are public Adobe CDN URLs, so anyone can still open the image URL or save from the network. The owner asked for "a library"; none was added because [AGENTS.md](../rules/agent-rules.md) requires approval for new dependencies. If the owner wants a library, that needs a separate approval.
+- The EXIF placeholder is gone until real metadata exists in phase 6; [Photo Management](../concepts/photo-management.md) still describes the metadata field.
 
 > [!WARNING] Contradiction — live-site parity vs owner feedback
-> [Decision 0003](/decisions/0003-exact-look-and-feel.md) and the [Rebuild Plan](/rebuild-plan.md) describe centered uppercase cover titles that are always visible on the live site. This decision deliberately hides them until hover, at the owner's request. The owner's feedback wins for this point; the live site is no longer the exact reference for cover titles.
+> [Decision 0003](0003-exact-look-and-feel.md) and the [Rebuild Plan](../rebuild-plan.md) describe centered uppercase cover titles that are always visible on the live site. This decision deliberately hides them until hover, at the owner's request. The owner's feedback wins for this point; the live site is no longer the exact reference for cover titles.
 
 > [!QUESTION] Protection library
 > Should the owner approve a dedicated right-click/copy library? If yes, add it through a separate dependency decision and replace the native handler in `ProgressiveImage` and `PhotoLightbox`.
 
 # Links
 
-- [Source summary](/sources/2026-11-07-ui-improvement.md)
-- [Decision 0008 — Visual refinements](/decisions/0008-visual-refinements.md)
-- [Decision 0009 — Masonry feed with hover captions](/decisions/0009-masonry-feed-hover-captions.md)
-- [Decision 0003 — Exact look & feel](/decisions/0003-exact-look-and-feel.md)
-- [Gallery System](/concepts/gallery-system.md)
-- [Design System](/concepts/design-system.md)
+- [Source summary](../sources/2026-11-07-ui-improvement.md)
+- [Decision 0008 — Visual refinements](0008-visual-refinements.md)
+- [Decision 0009 — Masonry feed with hover captions](0009-masonry-feed-hover-captions.md)
+- [Decision 0003 — Exact look & feel](0003-exact-look-and-feel.md)
+- [Gallery System](../concepts/gallery-system.md)
+- [Design System](../concepts/design-system.md)

@@ -10,13 +10,13 @@ sources:
     resource: https://github.com/AlexDevsTheWeb/alessandrotorri.it/issues/5
     title: "Issue #5 — resolve @grpc/grpc-js advisory"
   - id: decision-0005
-    resource: /decisions/0005-dependency-refresh-policy.md
+    resource: 0005-dependency-refresh-policy.md
     title: Dependency refresh policy
 ---
 
 # Context
 
-After the in-range refresh ([decision 0005](/decisions/0005-dependency-refresh-policy.md)), `npm audit` reports 4 high-severity advisories in `@grpc/grpc-js@1.9.16`. Firebase 12.19.0 pins it through `@firebase/firestore@4.17.2` (`~1.9.0`). Patched versions start at 1.13.6.
+After the in-range refresh ([decision 0005](0005-dependency-refresh-policy.md)), `npm audit` reports 4 high-severity advisories in `@grpc/grpc-js@1.9.16`. Firebase 12.19.0 pins it through `@firebase/firestore@4.17.2` (`~1.9.0`). Patched versions start at 1.13.6.
 
 Two options were rejected or checked:
 
@@ -50,7 +50,7 @@ Add a scoped `overrides` entry in `package.json`:
 
 # Links
 
-- [Source summary](/sources/2026-11-07-gh-issue-5.md)
-- [Firebase Backend](/concepts/firebase-backend.md)
-- [Tech Stack](/concepts/tech-stack.md)
-- [Decision 0005 — Dependency refresh policy](/decisions/0005-dependency-refresh-policy.md)
+- [Source summary](../sources/2026-11-07-gh-issue-5.md)
+- [Firebase Backend](../concepts/firebase-backend.md)
+- [Tech Stack](../concepts/tech-stack.md)
+- [Decision 0005 — Dependency refresh policy](0005-dependency-refresh-policy.md)

@@ -18,17 +18,17 @@ The original blueprint described the stack (React + Vite, MUI, Zustand, React Ro
 
 # Why it is deprecated
 
-- It duplicates the [Project Roadmap](/concepts/roadmap.md) and the [Rebuild Plan](/rebuild-plan.md).
+- It duplicates the [Project Roadmap](../concepts/roadmap.md) and the [Rebuild Plan](../rebuild-plan.md).
 - Its "next steps" (GalleryPage, CollectionPage) were refined by the Rebuild Plan into phases 3–5 with concrete acceptance criteria.
 - It has no information about the live-site look & feel, the wiki/agent model, or the administrator scope.
 
-It is kept as immutable history so future agents can see what was originally planned. Do not follow it. See [Decision 0002](/decisions/0002-archive-blueprint.md).
+It is kept as immutable history so future agents can see what was originally planned. Do not follow it. See [Decision 0002](../decisions/0002-archive-blueprint.md).
 
 # Links
 
 - [Raw blueprint](../../raw/2026-03-03-blueprint.md)
-- [Project Roadmap](/concepts/roadmap.md)
-- [Rebuild Plan](/rebuild-plan.md)
-- [Decision 0002 — Archive blueprint.md](/decisions/0002-archive-blueprint.md)
+- [Project Roadmap](../concepts/roadmap.md)
+- [Rebuild Plan](../rebuild-plan.md)
+- [Decision 0002 — Archive blueprint.md](../decisions/0002-archive-blueprint.md)
 
 [^raw-blueprint]: Photography Portfolio Project Blueprint (raw, immutable)

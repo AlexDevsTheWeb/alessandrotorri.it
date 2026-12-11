@@ -10,10 +10,10 @@ sources:
     resource: ../../raw/2026-11-21-firebase-fix-prompt.md
     title: Firebase Hosting & CI/CD pipeline resolution (raw, immutable)
   - id: source-summary
-    resource: /sources/2026-11-21-firebase-ci-cd.md
+    resource: ../sources/2026-11-21-firebase-ci-cd.md
     title: 2026-11-21 — Firebase Hosting and CI/CD fix
   - id: decision-0025
-    resource: /decisions/0025-release-v1-and-ci-cd.md
+    resource: 0025-release-v1-and-ci-cd.md
     title: Release v1.0.0 and CI/CD strategy
 ---
 
@@ -33,8 +33,8 @@ Separately, `firebase init` on `main` committed `.github/workflows/firebase-host
 2. **Validate before deploying.** The production workflow fails with a clear message when neither secret is set, refuses a credential that is not JSON or lacks `client_email`/`private_key`, and warns when the key's `project_id` differs from the target project. The key's content is never printed; only `client_email` is logged.
 3. **Explicit target.** `FIREBASE_PROJECT_ID` is set once at workflow level as `vars.FIREBASE_PROJECT_ID || 'alessandrotorri-it'` and passed to both the CLI and the Hosting action; `channelId` stays `live`.
 4. **Three workflows, no generated ones.** `ci.yml` (pushes to `development`/`main`, pull requests to `development`/`main`), `preview.yml` (PRs to `development`/`main`) and `deploy.yml` (`main`, `v*` tags, manual). Any `firebase-hosting-*.yml` file is deleted when it appears.
-5. **Rules before Hosting.** Unchanged from [Decision 0025](/decisions/0025-release-v1-and-ci-cd.md): a rules failure stops the release instead of shipping a client that the deployed rules reject.
-6. **Plan of record stays in the wiki.** The root `IMPLEMENTATION_PLAN.md` already existed from the v1.0.0 loop and was rewritten for this fix, but the analysis, decision and playbook live in the bundle ([Decision 0004](/decisions/0004-wiki-layout.md)).
+5. **Rules before Hosting.** Unchanged from [Decision 0025](0025-release-v1-and-ci-cd.md): a rules failure stops the release instead of shipping a client that the deployed rules reject.
+6. **Plan of record stays in the wiki.** The root `IMPLEMENTATION_PLAN.md` already existed from the v1.0.0 loop and was rewritten for this fix, but the analysis, decision and playbook live in the bundle ([Decision 0004](0004-wiki-layout.md)).
 7. **`main` is reset, not patched.** `df2aea2` on `main` (generated workflow, `public/index.html`, `skills-lock.json`, `.gitignore` touch) is not reachable from `development`, so a PR into `development` cannot delete it. Because it was the only commit by which `main` was ahead and it carried nothing else, `main` was force-updated to the `v1.0.0` commit (`59f87e3`) on 2026-11-21. `public/index.html` must never be committed again: Vite copies `public/` into `dist/`, and a placeholder entry page has no place in the build input.
 
 ## Consequences
@@ -57,7 +57,7 @@ Negative:
 
 - **Delete `FIREBASE_SERVICE_ACCOUNT` and use only the generated name.** Rejected: it breaks every document that names the generic secret and makes rotation harder.
 - **Keep the generic secret first.** Rejected: it is the one that returns 403 on `firestore.googleapis.com` today.
-- **Split the rules into a separate workflow.** Rejected: rules and client must ship together ([Decision 0025](/decisions/0025-release-v1-and-ci-cd.md)).
+- **Split the rules into a separate workflow.** Rejected: rules and client must ship together ([Decision 0025](0025-release-v1-and-ci-cd.md)).
 - **Point Hosting at `public` as the source prompt assumed.** Rejected: `dist` is the Vite output and the shipped site; `public/` only holds static assets copied into it.
 - **Write `IMPLEMENTATION_PLAN.md` at the root.** Rejected: violates the bundle layout.
 
@@ -69,7 +69,7 @@ The lesson for this decision: credential validation catches the wrong secret, bu
 
 ## Links
 
-- [Source summary](/sources/2026-11-21-firebase-ci-cd.md)
-- [Release and deployment playbook](/rules/release-deployment.md)
-- [Decision 0025 — Release v1.0.0 and CI/CD strategy](/decisions/0025-release-v1-and-ci-cd.md)
-- [Git conventions](/rules/git-conventions.md)
+- [Source summary](../sources/2026-11-21-firebase-ci-cd.md)
+- [Release and deployment playbook](../rules/release-deployment.md)
+- [Decision 0025 — Release v1.0.0 and CI/CD strategy](0025-release-v1-and-ci-cd.md)
+- [Git conventions](../rules/git-conventions.md)
