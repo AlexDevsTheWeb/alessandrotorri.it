@@ -13,7 +13,7 @@ sources:
     resource: https://github.com/GoogleCloudPlatform/open-knowledge-format/blob/main/SPEC.md
     title: Open Knowledge Format v0.2 specification (repository deprecated)
   - id: decision-0001
-    resource: /decisions/0001-knowledge-base-and-agent-schema.md
+    resource: 0001-knowledge-base-and-agent-schema.md
     title: Knowledge base and agent schema
 ---
 
@@ -21,7 +21,7 @@ sources:
 
 ## Context
 
-[Decision 0001](/decisions/0001-knowledge-base-and-agent-schema.md) adopted OKF v0.2. The GoogleCloudPlatform repository that hosted that spec is now deprecated and points to `open-knowledge-format/open-knowledge-format`, which publishes v0.3 as the current revision.
+[Decision 0001](0001-knowledge-base-and-agent-schema.md) adopted OKF v0.2. The GoogleCloudPlatform repository that hosted that spec is now deprecated and points to `open-knowledge-format/open-knowledge-format`, which publishes v0.3 as the current revision.
 
 The 2026-12-11 compliance audit found the bundle was valid in substance but not in detail:
 
@@ -37,9 +37,9 @@ v0.3 also changes how a path field without a leading `/` resolves: from the dire
 1. **Target OKF v0.3.** The bundle-root `index.md` declares `okf_version: "0.3"` and carries `title` and `description` metadata.
 2. **Keep the repo's page-type list.** Concepts keep the types already in use (`Overview`, `Plan`, `Architecture`, `Reference`, `Playbook`, `Roadmap`, `Source Summary`, `Decision`, `Review`). Unknown types remain valid under OKF, but a fixed list keeps navigation predictable.
 3. **Validate the lifecycle vocabulary.** `status` must be `draft`, `stable` or `deprecated`; unknown values are corrected rather than tolerated.
-4. **Use `superseded_by` for replacements.** Deprecated concepts point at the page that replaces them; the roadmap points at the [Rebuild Plan](/rebuild-plan.md).
+4. **Use `superseded_by` for replacements.** Deprecated concepts point at the page that replaces them; the roadmap points at the [Rebuild Plan](../rebuild-plan.md).
 5. **Quote ambiguous YAML scalars.** Any `description` or `title` containing `: ` is quoted so the block always parses as YAML 1.2.
-6. **Record the version change as a decision, not a rewrite.** [Decision 0001](/decisions/0001-knowledge-base-and-agent-schema.md) stays as the record of the original v0.2 adoption and links here.
+6. **Record the version change as a decision, not a rewrite.** [Decision 0001](0001-knowledge-base-and-agent-schema.md) stays as the record of the original v0.2 adoption and links here.
 7. **Reviews follow Decision 0028.** Their canonical location is `docs/raw/reviews/`, not a wiki section.
 
 ## Consequences
@@ -58,7 +58,7 @@ Negative:
 
 ## Links
 
-- [Overview](/overview.md)
-- [Rebuild Plan](/rebuild-plan.md)
-- [Decision 0001 — Knowledge base and agent schema](/decisions/0001-knowledge-base-and-agent-schema.md)
-- [Decision 0028 — Keep review reports under docs/raw/reviews](/decisions/0028-reviews-in-raw-layer.md)
+- [Overview](../overview.md)
+- [Rebuild Plan](../rebuild-plan.md)
+- [Decision 0001 — Knowledge base and agent schema](0001-knowledge-base-and-agent-schema.md)
+- [Decision 0028 — Keep review reports under docs/raw/reviews](0028-reviews-in-raw-layer.md)

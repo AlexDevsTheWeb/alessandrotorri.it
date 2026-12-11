@@ -16,11 +16,11 @@ sources:
 
 # Context
 
-`blueprint.md` at the repository root described the original feature plan. It duplicated the [Project Roadmap](/concepts/roadmap.md) and was already behind the [Rebuild Plan](/rebuild-plan.md): it listed GalleryPage/CollectionPage as "next" without the live-site analysis, phases, or acceptance criteria. A root-level planning file also competes with the wiki as the place agents look first.
+`blueprint.md` at the repository root described the original feature plan. It duplicated the [Project Roadmap](../concepts/roadmap.md) and was already behind the [Rebuild Plan](../rebuild-plan.md): it listed GalleryPage/CollectionPage as "next" without the live-site analysis, phases, or acceptance criteria. A root-level planning file also competes with the wiki as the place agents look first.
 
 # Decision
 
-Move it to `docs/raw/2026-03-03-blueprint.md`, treat it as immutable historical evidence, and remove it from the repository root. The [Rebuild Plan](/rebuild-plan.md) remains the only active build plan. The blueprint is summarized in [its source page](/sources/2026-03-03-blueprint.md) and marked deprecated.
+Move it to `docs/raw/2026-03-03-blueprint.md`, treat it as immutable historical evidence, and remove it from the repository root. The [Rebuild Plan](../rebuild-plan.md) remains the only active build plan. The blueprint is summarized in [its source page](../sources/2026-03-03-blueprint.md) and marked deprecated.
 
 # Consequences
 
@@ -32,5 +32,5 @@ Move it to `docs/raw/2026-03-03-blueprint.md`, treat it as immutable historical 
 # Links
 
 - [Raw blueprint](../../raw/2026-03-03-blueprint.md)
-- [Source summary](/sources/2026-03-03-blueprint.md)
-- [Rebuild Plan](/rebuild-plan.md)
+- [Source summary](../sources/2026-03-03-blueprint.md)
+- [Rebuild Plan](../rebuild-plan.md)

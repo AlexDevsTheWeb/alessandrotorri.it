@@ -10,33 +10,33 @@ sources:
     resource: ../../raw/2026-11-17-admin-galleries-v2.md
     title: Admin galleries v2 — image catalog, GitHub sync and layout system (raw, immutable)
   - id: decision-0018
-    resource: /decisions/0018-image-catalog-and-layout.md
+    resource: ../decisions/0018-image-catalog-and-layout.md
     title: Master image catalog, GitHub discovery and per-gallery layout controls
   - id: decision-0019
-    resource: /decisions/0019-admin-image-preview-fallback.md
+    resource: ../decisions/0019-admin-image-preview-fallback.md
     title: Admin previews fall back to the GitHub raw URL
   - id: decision-0020
-    resource: /decisions/0020-gallery-detach-and-public-cache.md
+    resource: ../decisions/0020-gallery-detach-and-public-cache.md
     title: Detach images directly and cache public gallery reads
   - id: decision-0021
-    resource: /decisions/0021-visibility-and-empty-galleries.md
+    resource: ../decisions/0021-visibility-and-empty-galleries.md
     title: Hide empty galleries and add visibility flags for galleries and images
   - id: decision-0022
-    resource: /decisions/0022-cover-spacing-and-photo-ratios.md
+    resource: ../decisions/0022-cover-spacing-and-photo-ratios.md
     title: Pick the cover from the gallery, split photo and gallery spacing, and let photo ratios drive the feed
   - id: decision-0024
-    resource: /decisions/0024-featured-layout-logotype-admin-cleanup.md
+    resource: ../decisions/0024-featured-layout-logotype-admin-cleanup.md
     title: Compact featured layout, serif logotype and one gallery edit path
 ---
 
 # Admin Dashboard
 
 > [!NOTE] Protected
-> Every admin route sits under `ProtectedRoute` in `src/App.tsx`. Signed-out visitors are redirected to `/login`. Data access is gated by `firestore.rules`, which allows writes only for UIDs in `admins/{uid}` ([decision 0014](/decisions/0014-admin-route-protection.md), [decision 0017](/decisions/0017-firestore-permission-diagnostics.md)).
+> Every admin route sits under `ProtectedRoute` in `src/App.tsx`. Signed-out visitors are redirected to `/login`. Data access is gated by `firestore.rules`, which allows writes only for UIDs in `admins/{uid}` ([decision 0014](../decisions/0014-admin-route-protection.md), [decision 0017](../decisions/0017-firestore-permission-diagnostics.md)).
 
 ## Routes
 
-- `/admin` — `AdminDashboard`: gallery list, create dialog, delete confirmation. Editing an existing gallery happens only on its detail page; the old pen dialog was removed ([Decision 0024](/decisions/0024-featured-layout-logotype-admin-cleanup.md)).
+- `/admin` — `AdminDashboard`: gallery list, create dialog, delete confirmation. Editing an existing gallery happens only on its detail page; the old pen dialog was removed ([Decision 0024](../decisions/0024-featured-layout-logotype-admin-cleanup.md)).
 - `/admin/images` — `AdminImagesPage`: the image catalog, GitHub discovery, filters, inline edits, gallery assignment and the quick gallery modal.
 - `/admin/gallery/:galleryId` — `AdminGalleryDetailPage`: the single edit surface — gallery fields, cover select, featured/visibility, layout, photo and gallery spacing, catalog image assignment and ordering.
 
@@ -44,14 +44,14 @@ sources:
 
 ## Data model
 
-Two public-read collections: `images` (the master catalog) and `galleries` (ordered `imageIds`, cover and layout). Image bytes live in `public/galleries/`; the admin records paths, not bytes ([Photo Management](/concepts/photo-management.md), [Decision 0018](/decisions/0018-image-catalog-and-layout.md)).
+Two public-read collections: `images` (the master catalog) and `galleries` (ordered `imageIds`, cover and layout). Image bytes live in `public/galleries/`; the admin records paths, not bytes ([Photo Management](photo-management.md), [Decision 0018](../decisions/0018-image-catalog-and-layout.md)).
 
 ## AdminDashboard page
 
 - `useGalleryStore` fetches all galleries once on mount, ordered by `displayOrder`.
 - `GalleryList` renders the sortable list: cover thumbnail, name, a "In evidenza" chip, a "Nascosta" chip for hidden galleries, slug, image count, order, "Gestisci" and delete. There is no edit dialog.
 - Drag-and-drop calls `reorderGalleries`, which writes `displayOrder = index` for every gallery in one batch; the numeric field stays editable in the dialog.
-- "Nuova galleria" opens a dialog with `GalleryFields` to create the document and then navigates to the detail page, which is the only editor ([Decision 0024](/decisions/0024-featured-layout-logotype-admin-cleanup.md)).
+- "Nuova galleria" opens a dialog with `GalleryFields` to create the document and then navigates to the detail page, which is the only editor ([Decision 0024](../decisions/0024-featured-layout-logotype-admin-cleanup.md)).
 - Delete asks for confirmation, deletes the document and detaches it from the catalog images.
 
 ## AdminImagesPage
@@ -59,10 +59,10 @@ Two public-read collections: `images` (the master catalog) and `galleries` (orde
 - `useImageStore` reads the catalog; the page scans `public/galleries/` through the GitHub contents API on mount (`VITE_GITHUB_REPO`, `VITE_GITHUB_BRANCH`, default `development`) and merges repository files with catalog documents by filename.
 - Filters: **Tutte**, **Nuove / non indicizzate**, **Senza titolo**, **Senza descrizione**, **Non assegnate**, each with a live count, plus a text search.
 - Unindexed repository files show a preview and an "Indicizza" action; "Indicizza tutte" creates the missing documents in one pass.
-- Previews try the served `/galleries/<file>` first and fall back to the GitHub raw URL, so a file that is on GitHub but not in the checkout still shows ([Decision 0019](/decisions/0019-admin-image-preview-fallback.md)).
+- Previews try the served `/galleries/<file>` first and fall back to the GitHub raw URL, so a file that is on GitHub but not in the checkout still shows ([Decision 0019](../decisions/0019-admin-image-preview-fallback.md)).
 - Indexed cards edit `title`, `description`, `alt`, `aspectRatio` and `isVisible` inline and save per card; hidden photos show a "Nascosta" chip.
-- The card preview follows the selected image ratio (3:2 for `Naturale`). The photo ratio wins in the feed; the gallery ratio is the fallback, and helper text states it ([Decision 0022](/decisions/0022-cover-spacing-and-photo-ratios.md)).
-- The assignment select adds the image to an existing gallery in one batch (both indexes); it only lists galleries the image is not already in. Assigned gallery chips have a delete action that detaches the image immediately and promotes the cover if needed ([Decision 0020](/decisions/0020-gallery-detach-and-public-cache.md)).
+- The card preview follows the selected image ratio (3:2 for `Naturale`). The photo ratio wins in the feed; the gallery ratio is the fallback, and helper text states it ([Decision 0022](../decisions/0022-cover-spacing-and-photo-ratios.md)).
+- The assignment select adds the image to an existing gallery in one batch (both indexes); it only lists galleries the image is not already in. Assigned gallery chips have a delete action that detaches the image immediately and promotes the cover if needed ([Decision 0020](../decisions/0020-gallery-detach-and-public-cache.md)).
 - "+ Nuova galleria" opens a modal that creates the gallery and assigns the photo immediately.
 - A GitHub rate limit (60 requests/hour unauthenticated) shows a warning with retry; the catalog stays usable.
 
@@ -104,7 +104,7 @@ After sign-in the admin reads `admins/{uid}` (allowed by the rules) and shows:
 - a yellow **Account non abilitato alla scrittura** banner with the exact UID when the document is missing;
 - a red **Permessi non verificabili** banner when even that read is denied, which means the ruleset was never deployed.
 
-Every failed Firestore call logs `[galleries]` or `[images]` with operation, path, payload snapshot, code and message; the UI shows an Italian explanation. Full decision tree in the [Firestore permissions playbook](/rules/firestore-permissions.md) ([Decision 0017](/decisions/0017-firestore-permission-diagnostics.md)).
+Every failed Firestore call logs `[galleries]` or `[images]` with operation, path, payload snapshot, code and message; the UI shows an Italian explanation. Full decision tree in the [Firestore permissions playbook](../rules/firestore-permissions.md) ([Decision 0017](../decisions/0017-firestore-permission-diagnostics.md)).
 
 ## Known issues
 
@@ -114,8 +114,8 @@ Every failed Firestore call logs `[galleries]` or `[images]` with operation, pat
 
 ## Related
 
-- [Photo Management](/concepts/photo-management.md)
-- [Firebase Backend](/concepts/firebase-backend.md)
-- [Gallery System](/concepts/gallery-system.md)
-- [State Management](/concepts/state-management.md)
-- [Site Architecture](/concepts/site-architecture.md)
+- [Photo Management](photo-management.md)
+- [Firebase Backend](firebase-backend.md)
+- [Gallery System](gallery-system.md)
+- [State Management](state-management.md)
+- [Site Architecture](site-architecture.md)

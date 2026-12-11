@@ -7,7 +7,7 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-11-18T00:00:00Z }
 sources:
   - id: decision-0021
-    resource: /decisions/0021-visibility-and-empty-galleries.md
+    resource: ../decisions/0021-visibility-and-empty-galleries.md
     title: Hide empty galleries and add visibility flags for galleries and images
 ---
 
@@ -37,4 +37,4 @@ sources:
 
 ## Outcome
 
-[Decision 0021](/decisions/0021-visibility-and-empty-galleries.md) adds `isVisible` (default true, missing accepted by the rules), filters the joined public data, exposes `hasRemoteGalleries` so hidden content is not replaced by the CDN fallback, applies the cover image ratio in `Naturale`, makes the catalog preview follow the ratio, and sets the lightbox caption to `body2` at 0.875 rem. See [Photo Management](/concepts/photo-management.md), [Gallery System](/concepts/gallery-system.md), [Admin Dashboard](/concepts/admin-dashboard.md) and [Design System](/concepts/design-system.md).
+[Decision 0021](../decisions/0021-visibility-and-empty-galleries.md) adds `isVisible` (default true, missing accepted by the rules), filters the joined public data, exposes `hasRemoteGalleries` so hidden content is not replaced by the CDN fallback, applies the cover image ratio in `Naturale`, makes the catalog preview follow the ratio, and sets the lightbox caption to `body2` at 0.875 rem. See [Photo Management](../concepts/photo-management.md), [Gallery System](../concepts/gallery-system.md), [Admin Dashboard](../concepts/admin-dashboard.md) and [Design System](../concepts/design-system.md).

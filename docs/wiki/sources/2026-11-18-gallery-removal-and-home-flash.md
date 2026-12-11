@@ -7,7 +7,7 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-11-18T00:00:00Z }
 sources:
   - id: decision-0020
-    resource: /decisions/0020-gallery-detach-and-public-cache.md
+    resource: ../decisions/0020-gallery-detach-and-public-cache.md
     title: Detach images directly and cache public gallery reads
 ---
 
@@ -35,4 +35,4 @@ sources:
 
 ## Outcome
 
-[Decision 0020](/decisions/0020-gallery-detach-and-public-cache.md) adds the transactional detach, removable gallery chips and the assignment filter, and introduces `publicGalleries.service.ts` plus cache invalidation on admin writes. Pages render `PageLoader` until `isReady`. Verified with headless Chrome: chip delete fires the unassign callback, and back navigation paints the Firestore galleries with no static flash. See [Photo Management](/concepts/photo-management.md), [Admin Dashboard](/concepts/admin-dashboard.md) and [Gallery System](/concepts/gallery-system.md).
+[Decision 0020](../decisions/0020-gallery-detach-and-public-cache.md) adds the transactional detach, removable gallery chips and the assignment filter, and introduces `publicGalleries.service.ts` plus cache invalidation on admin writes. Pages render `PageLoader` until `isReady`. Verified with headless Chrome: chip delete fires the unassign callback, and back navigation paints the Firestore galleries with no static flash. See [Photo Management](../concepts/photo-management.md), [Admin Dashboard](../concepts/admin-dashboard.md) and [Gallery System](../concepts/gallery-system.md).

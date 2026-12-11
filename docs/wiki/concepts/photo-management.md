@@ -13,16 +13,16 @@ sources:
     resource: https://github.com/AlexDevsTheWeb/alessandrotorri.it/blob/development/src/types/gallery.types.ts
     title: src/types/gallery.types.ts
   - id: decision-0018
-    resource: /decisions/0018-image-catalog-and-layout.md
+    resource: ../decisions/0018-image-catalog-and-layout.md
     title: Master image catalog, GitHub discovery and per-gallery layout controls
   - id: decision-0019
-    resource: /decisions/0019-admin-image-preview-fallback.md
+    resource: ../decisions/0019-admin-image-preview-fallback.md
     title: Admin previews fall back to the GitHub raw URL
   - id: decision-0020
-    resource: /decisions/0020-gallery-detach-and-public-cache.md
+    resource: ../decisions/0020-gallery-detach-and-public-cache.md
     title: Detach images directly and cache public gallery reads
   - id: decision-0021
-    resource: /decisions/0021-visibility-and-empty-galleries.md
+    resource: ../decisions/0021-visibility-and-empty-galleries.md
     title: Hide empty galleries and add visibility flags for galleries and images
 ---
 
@@ -30,7 +30,7 @@ sources:
 
 ## Model (since 2026-11-17)
 
-Image metadata lives once in the Firestore `images` catalog. Galleries reference catalog documents through an ordered `imageIds` array. This replaced the embedded `images` arrays of 2026-11-16 ([Decision 0018](/decisions/0018-image-catalog-and-layout.md), superseding the embedded parts of [Decision 0016](/decisions/0016-gallery-management.md)).
+Image metadata lives once in the Firestore `images` catalog. Galleries reference catalog documents through an ordered `imageIds` array. This replaced the embedded `images` arrays of 2026-11-16 ([Decision 0018](../decisions/0018-image-catalog-and-layout.md), superseding the embedded parts of [Decision 0016](../decisions/0016-gallery-management.md)).
 
 ## `images` document
 
@@ -80,10 +80,10 @@ The TypeScript mirrors are `CatalogImage`/`CatalogImageDraft` in `src/types/imag
 ## Membership writes
 
 - `imageIds` and `galleryIds` change in one `writeBatch`; `saveGallery` diffs against the previous ids, `assignImageToGallery` adds to both, and deleting a gallery detaches it from every image.
-- `detachImageFromGallery` removes an image from one gallery in a single transaction: it drops the id from `imageIds`, the gallery id from `galleryIds`, and promotes the next image when the removed one was the cover (or clears the cover fields when the gallery becomes empty). It powers the removable chips on `/admin/images` ([Decision 0020](/decisions/0020-gallery-detach-and-public-cache.md)).
+- `detachImageFromGallery` removes an image from one gallery in a single transaction: it drops the id from `imageIds`, the gallery id from `galleryIds`, and promotes the next image when the removed one was the cover (or clears the cover fields when the gallery becomes empty). It powers the removable chips on `/admin/images` ([Decision 0020](../decisions/0020-gallery-detach-and-public-cache.md)).
 - The gallery editor removes images through the draft and persists on save; the catalog card detaches immediately. Both keep the two indexes in sync.
 - Every image write carries `updatedAt: serverTimestamp()` because the rules validate it.
-- The cover is selected from the gallery's own images in `GalleryFields` (or with the star in the image list); both `coverImageId` and `coverImageUrl` are written together. A photo that is not in the gallery cannot be used as its cover ([Decision 0022](/decisions/0022-cover-spacing-and-photo-ratios.md)).
+- The cover is selected from the gallery's own images in `GalleryFields` (or with the star in the image list); both `coverImageId` and `coverImageUrl` are written together. A photo that is not in the gallery cannot be used as its cover ([Decision 0022](../decisions/0022-cover-spacing-and-photo-ratios.md)).
 - The two indexes are the only denormalization; there is no other duplicated metadata.
 
 ## Image files and discovery
@@ -101,7 +101,7 @@ Discovery reads GitHub, but previews render the served path. The two can disagre
 - **remote fallback** — on error, retried once through `raw.githubusercontent.com/<repo>/<branch>/public/galleries/<file>` by the shared `RepositoryImage` component;
 - **admin-only** — `ImageCatalogCard`, `GalleryImageList`, `GalleryList` and the `GalleryFields` cover preview use it. The public pages keep rendering the deployed path so a missing deployment stays visible.
 
-`CatalogEntry.remoteUrl` carries the repository `download_url`; catalog-only entries derive it with `repositoryImageFallback(path)`. Filenames are URL-encoded for the raw URL, while stored `path` values stay raw ([Decision 0019](/decisions/0019-admin-image-preview-fallback.md)).
+`CatalogEntry.remoteUrl` carries the repository `download_url`; catalog-only entries derive it with `repositoryImageFallback(path)`. Filenames are URL-encoded for the raw URL, while stored `path` values stay raw ([Decision 0019](../decisions/0019-admin-image-preview-fallback.md)).
 
 ## Ordering
 
@@ -111,7 +111,7 @@ Discovery reads GitHub, but previews render the served path. The two can disagre
 
 ## Visibility and deletion
 
-- A gallery is public when `isVisible` is not `false` **and** it resolves at least one visible image. Hidden galleries and galleries left with no visible photos disappear from `/`, `/gallery` and direct links ([Decision 0021](/decisions/0021-visibility-and-empty-galleries.md)).
+- A gallery is public when `isVisible` is not `false` **and** it resolves at least one visible image. Hidden galleries and galleries left with no visible photos disappear from `/`, `/gallery` and direct links ([Decision 0021](../decisions/0021-visibility-and-empty-galleries.md)).
 - An image with `isVisible: false` is removed from every feed and gallery; if it was the last image, the gallery is hidden too. The cover falls back to the first visible image without rewriting `coverImageId`.
 - Both flags default to visible when the field is missing, so the existing documents need no migration; the admin writes the field on the next save.
 - There is no soft-delete flag: a gallery is published or deleted.
@@ -132,7 +132,7 @@ Until the owner seeds galleries, the public site keeps rendering the captured CD
 
 ## Related
 
-- [Firebase Backend](/concepts/firebase-backend.md)
-- [Admin Dashboard](/concepts/admin-dashboard.md)
-- [Gallery System](/concepts/gallery-system.md)
-- [Decision 0018](/decisions/0018-image-catalog-and-layout.md)
+- [Firebase Backend](firebase-backend.md)
+- [Admin Dashboard](admin-dashboard.md)
+- [Gallery System](gallery-system.md)
+- [Decision 0018](../decisions/0018-image-catalog-and-layout.md)

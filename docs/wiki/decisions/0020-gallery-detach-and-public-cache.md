@@ -7,10 +7,10 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-11-18T00:00:00Z }
 sources:
   - id: removal-flash-report
-    resource: /sources/2026-11-18-gallery-removal-and-home-flash.md
+    resource: ../sources/2026-11-18-gallery-removal-and-home-flash.md
     title: 2026-11-18 — Gallery removal and home placeholder flash
   - id: decision-0018
-    resource: /decisions/0018-image-catalog-and-layout.md
+    resource: 0018-image-catalog-and-layout.md
     title: Master image catalog, GitHub discovery and per-gallery layout controls
 ---
 
@@ -57,8 +57,8 @@ Negative:
 
 ## Links
 
-- [Source summary](/sources/2026-11-18-gallery-removal-and-home-flash.md)
-- [Photo Management](/concepts/photo-management.md)
-- [Admin Dashboard](/concepts/admin-dashboard.md)
-- [Gallery System](/concepts/gallery-system.md)
-- [Decision 0018](/decisions/0018-image-catalog-and-layout.md)
+- [Source summary](../sources/2026-11-18-gallery-removal-and-home-flash.md)
+- [Photo Management](../concepts/photo-management.md)
+- [Admin Dashboard](../concepts/admin-dashboard.md)
+- [Gallery System](../concepts/gallery-system.md)
+- [Decision 0018](0018-image-catalog-and-layout.md)

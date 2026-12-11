@@ -35,7 +35,7 @@ Pixel-perfect asset cloning is not required where assets or fonts are unavailabl
 
 # Links
 
-- [Rebuild Plan](/rebuild-plan.md)
-- [Design System](/concepts/design-system.md)
-- [Gallery System](/concepts/gallery-system.md)
-- [Source summary](/sources/2026-10-29-rebuild.md)
+- [Rebuild Plan](../rebuild-plan.md)
+- [Design System](../concepts/design-system.md)
+- [Gallery System](../concepts/gallery-system.md)
+- [Source summary](../sources/2026-10-29-rebuild.md)

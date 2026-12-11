@@ -18,7 +18,7 @@ The first foundation pass put the OKF bundle at the root of `docs/`, with `docs/
 The loop also needs to accept **GitHub issues** as inputs, not only files dropped in `docs/raw/`.
 
 > [!NOTE] Reviews location
-> [Decision 0028](/decisions/0028-reviews-in-raw-layer.md) later moved the audit reports to `docs/raw/reviews/`; the other sections are unchanged.
+> [Decision 0028](0028-reviews-in-raw-layer.md) later moved the audit reports to `docs/raw/reviews/`; the other sections are unchanged.
 
 # Decision
 
@@ -41,7 +41,7 @@ The loop also needs to accept **GitHub issues** as inputs, not only files droppe
 
 # Links
 
-- [The Usual Loop](/rules/workflow.md)
-- [Decision 0001 — Knowledge base and agent schema](/decisions/0001-knowledge-base-and-agent-schema.md)
-- [Knowledge bundle index](/index.md)
-- [Source summary](/sources/2026-10-29-rebuild.md)
+- [The Usual Loop](../rules/workflow.md)
+- [Decision 0001 — Knowledge base and agent schema](0001-knowledge-base-and-agent-schema.md)
+- [Knowledge bundle index](../index.md)
+- [Source summary](../sources/2026-10-29-rebuild.md)

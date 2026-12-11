@@ -30,7 +30,7 @@ The repository had one workflow (`ci.yml`), version `0.0.0`, no `main` branch, n
 4. **Production deployment.** `deploy.yml` runs on push to `main`, on `v*` tags and by manual dispatch. It verifies, deploys `firestore.rules` first and then Firebase Hosting to the `live` channel. Both steps require the `FIREBASE_SERVICE_ACCOUNT` secret; the workflow fails with a clear message when it is missing.
 5. **Hosting config.** `firebase.json` gains `hosting` (`public: dist`, SPA rewrite to `/index.html`); `.firebaserc` pins the default project `alessandrotorri-it`. The optional repository variable `FIREBASE_PROJECT_ID` overrides it.
 6. **Rules from the release workflow only.** Preview deployments never touch production rules. The release workflow deploys the rules before hosting, so a rules failure stops the release.
-7. **Raw layer untouched.** The requested `docs/raw/2026-11-18-release-v1.0.md` was not created. The release summary lives in [reviews/2026-11-19-v1.0.0-release.md](../../raw/reviews/2026-11-19-v1.0.0-release.md), and the process is in the [release and deployment playbook](/rules/release-deployment.md).
+7. **Raw layer untouched.** The requested `docs/raw/2026-11-18-release-v1.0.md` was not created. The release summary lives in [reviews/2026-11-19-v1.0.0-release.md](../../raw/reviews/2026-11-19-v1.0.0-release.md), and the process is in the [release and deployment playbook](../rules/release-deployment.md).
 8. **Issues and status.** #1/#2/#3/#14 are already closed; they are not re-closed. #22 stays open until a deployed Lighthouse run exists. The wiki marks v1.0.0 as "release prepared, first deploy pending", not "Stable Production", until `deploy.yml` succeeds.
 
 ## Consequences
@@ -59,7 +59,7 @@ Negative:
 
 ## Links
 
-- [Source summary](/sources/2026-11-19-v1.0.md)
+- [Source summary](../sources/2026-11-19-v1.0.md)
 - [Release report](../../raw/reviews/2026-11-19-v1.0.0-release.md)
-- [Release and deployment playbook](/rules/release-deployment.md)
-- [Git conventions](/rules/git-conventions.md)
+- [Release and deployment playbook](../rules/release-deployment.md)
+- [Git conventions](../rules/git-conventions.md)

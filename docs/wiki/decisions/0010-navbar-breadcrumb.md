@@ -33,8 +33,8 @@ The collection page carried a `Gallerie / {title}` breadcrumb in the body, under
 
 # Links
 
-- [Source summary](/sources/2026-10-29-gh-issue-2.md)
-- [Gallery System](/concepts/gallery-system.md)
-- [Site Architecture](/concepts/site-architecture.md)
-- [Design System](/concepts/design-system.md)
-- [Rebuild Plan](/rebuild-plan.md)
+- [Source summary](../sources/2026-10-29-gh-issue-2.md)
+- [Gallery System](../concepts/gallery-system.md)
+- [Site Architecture](../concepts/site-architecture.md)
+- [Design System](../concepts/design-system.md)
+- [Rebuild Plan](../rebuild-plan.md)

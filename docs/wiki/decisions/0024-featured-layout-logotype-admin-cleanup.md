@@ -7,10 +7,10 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-11-19T00:00:00Z }
 sources:
   - id: ui-admin-cleanup
-    resource: /sources/2026-11-19-ui-and-admin-cleanup.md
+    resource: ../sources/2026-11-19-ui-and-admin-cleanup.md
     title: 2026-11-19 — Featured sizing, logotype and admin cleanup
   - id: decision-0023
-    resource: /decisions/0023-featured-gallery-divider.md
+    resource: 0023-featured-gallery-divider.md
     title: Divider between featured and other galleries
 ---
 
@@ -66,8 +66,8 @@ Negative:
 
 ## Links
 
-- [Source summary](/sources/2026-11-19-ui-and-admin-cleanup.md)
-- [Gallery System](/concepts/gallery-system.md)
-- [Design System](/concepts/design-system.md)
-- [Admin Dashboard](/concepts/admin-dashboard.md)
-- [Decision 0023](/decisions/0023-featured-gallery-divider.md)
+- [Source summary](../sources/2026-11-19-ui-and-admin-cleanup.md)
+- [Gallery System](../concepts/gallery-system.md)
+- [Design System](../concepts/design-system.md)
+- [Admin Dashboard](../concepts/admin-dashboard.md)
+- [Decision 0023](0023-featured-gallery-divider.md)

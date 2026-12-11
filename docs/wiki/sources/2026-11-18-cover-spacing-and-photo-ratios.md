@@ -7,7 +7,7 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-11-18T00:00:00Z }
 sources:
   - id: decision-0022
-    resource: /decisions/0022-cover-spacing-and-photo-ratios.md
+    resource: ../decisions/0022-cover-spacing-and-photo-ratios.md
     title: Pick the cover from the gallery, split photo and gallery spacing, and let photo ratios drive the feed
 ---
 
@@ -23,7 +23,7 @@ sources:
 
 - The cover was stored as `coverImageId` + `coverImageUrl`, but the form showed a disabled URL field and the only picker was the star in `GalleryImageList`; the `/admin` edit dialog had no image list.
 - `layoutConfig.padding` (photo spacing) existed; the home/gallery grid gap was fixed (`spacing={{ xs: 1, md: 2 }}`) and there was no per-gallery control.
-- [Decision 0021](/decisions/0021-visibility-and-empty-galleries.md) made the gallery ratio override the photo ratio. The test photo is set to 1:1 and the gallery to 16:9; the feed rendered 368×207 (16:9) and ignored the photo metadata. After the precedence flip it renders 368×368.
+- [Decision 0021](../decisions/0021-visibility-and-empty-galleries.md) made the gallery ratio override the photo ratio. The test photo is set to 1:1 and the gallery to 16:9; the feed rendered 368×207 (16:9) and ignored the photo metadata. After the precedence flip it renders 368×368.
 - The owner had already toggled `isVisible` on the image through the admin, confirming the visibility write path works.
 
 ## Requirements extracted
@@ -35,4 +35,4 @@ sources:
 
 ## Outcome
 
-[Decision 0022](/decisions/0022-cover-spacing-and-photo-ratios.md) adds the cover select in `GalleryFields`, `layoutConfig.coverSpacing` applied by `CollectionGrid`, and the photo-first ratio precedence in `resolveImageIds`/`galleryToCover`. Verified in headless Chrome: selecting a cover writes the id and URL, selecting a spacing writes `coverSpacing`, and the feed renders the photo's 1:1 ratio. See [Photo Management](/concepts/photo-management.md), [Gallery System](/concepts/gallery-system.md) and [Admin Dashboard](/concepts/admin-dashboard.md).
+[Decision 0022](../decisions/0022-cover-spacing-and-photo-ratios.md) adds the cover select in `GalleryFields`, `layoutConfig.coverSpacing` applied by `CollectionGrid`, and the photo-first ratio precedence in `resolveImageIds`/`galleryToCover`. Verified in headless Chrome: selecting a cover writes the id and URL, selecting a spacing writes `coverSpacing`, and the feed renders the photo's 1:1 ratio. See [Photo Management](../concepts/photo-management.md), [Gallery System](../concepts/gallery-system.md) and [Admin Dashboard](../concepts/admin-dashboard.md).

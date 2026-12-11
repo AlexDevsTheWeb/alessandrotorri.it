@@ -5,7 +5,7 @@ description: Phased development plan for the photography portfolio — features,
 tags: [roadmap, plan, phases, milestones, features]
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-10-29T00:00:00Z }
 status: deprecated
-superseded_by: /rebuild-plan.md
+superseded_by: ../rebuild-plan.md
 sources:
   - id: raw-blueprint
     resource: ../../raw/2026-03-03-blueprint.md
@@ -15,7 +15,7 @@ sources:
 # Project Roadmap
 
 > [!WARNING] Deprecated
-> This is the original plan and is kept as history. For all current work, follow [Rebuild Plan](/rebuild-plan.md). The [blueprint](/sources/2026-03-03-blueprint.md) is also archived history. Do not follow both plans.
+> This is the original plan and is kept as history. For all current work, follow [Rebuild Plan](../rebuild-plan.md). The [blueprint](../sources/2026-03-03-blueprint.md) is also archived history. Do not follow both plans.
 
 Personal photography portfolio focused on long exposure photography. React 19 + MUI 7 + Firebase.
 

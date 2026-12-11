@@ -7,10 +7,10 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-11-21T00:00:00Z }
 sources:
   - id: decision-0025
-    resource: /decisions/0025-release-v1-and-ci-cd.md
+    resource: ../decisions/0025-release-v1-and-ci-cd.md
     title: Release v1.0.0 and CI/CD strategy
   - id: decision-0026
-    resource: /decisions/0026-firebase-credentials-and-workflow-consolidation.md
+    resource: ../decisions/0026-firebase-credentials-and-workflow-consolidation.md
     title: Accept either Firebase secret and keep three workflows
   - id: release-report
     resource: ../../raw/reviews/2026-11-19-v1.0.0-release.md
@@ -112,8 +112,8 @@ No other workflow files are allowed. A generated `firebase-hosting-merge.yml` or
 
 ## Related
 
-- [Decision 0025 — Release v1.0.0 and CI/CD strategy](/decisions/0025-release-v1-and-ci-cd.md)
-- [Decision 0026 — Accept either Firebase secret and keep three workflows](/decisions/0026-firebase-credentials-and-workflow-consolidation.md)
-- [Source summary — 2026-11-21 Firebase Hosting and CI/CD fix](/sources/2026-11-21-firebase-ci-cd.md)
-- [Git conventions](/rules/git-conventions.md)
-- [The usual loop](/rules/workflow.md)
+- [Decision 0025 — Release v1.0.0 and CI/CD strategy](../decisions/0025-release-v1-and-ci-cd.md)
+- [Decision 0026 — Accept either Firebase secret and keep three workflows](../decisions/0026-firebase-credentials-and-workflow-consolidation.md)
+- [Source summary — 2026-11-21 Firebase Hosting and CI/CD fix](../sources/2026-11-21-firebase-ci-cd.md)
+- [Git conventions](git-conventions.md)
+- [The usual loop](workflow.md)

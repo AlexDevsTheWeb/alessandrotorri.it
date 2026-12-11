@@ -11,13 +11,13 @@ sources:
     title: "Issue #2 — complete public site rebuild (phases 3-5)"
     author: human:alessandrotorri
   - id: rebuild-plan
-    resource: /rebuild-plan.md
+    resource: ../rebuild-plan.md
     title: Rebuild Plan
 ---
 
 # Context
 
-The Rebuild Plan left one phase 3 choice open: `/` should either render the same cover grid as `/gallery` or redirect there. The live site uses `/` as the gallery itself, and [decision 0003](/decisions/0003-exact-look-and-feel.md) locks visual parity.
+The Rebuild Plan left one phase 3 choice open: `/` should either render the same cover grid as `/gallery` or redirect there. The live site uses `/` as the gallery itself, and [decision 0003](0003-exact-look-and-feel.md) locks visual parity.
 
 # Decision
 
@@ -32,8 +32,8 @@ The Rebuild Plan left one phase 3 choice open: `/` should either render the same
 
 # Links
 
-- [Source summary](/sources/2026-10-29-gh-issue-2.md)
+- [Source summary](../sources/2026-10-29-gh-issue-2.md)
 - [Pull request #9](https://github.com/AlexDevsTheWeb/alessandrotorri.it/pull/9)
-- [Rebuild Plan](/rebuild-plan.md)
-- [Gallery System](/concepts/gallery-system.md)
-- [Decision 0003 — Exact look & feel](/decisions/0003-exact-look-and-feel.md)
+- [Rebuild Plan](../rebuild-plan.md)
+- [Gallery System](../concepts/gallery-system.md)
+- [Decision 0003 — Exact look & feel](0003-exact-look-and-feel.md)
