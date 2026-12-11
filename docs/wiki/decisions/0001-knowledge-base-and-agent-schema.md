@@ -17,6 +17,9 @@ sources:
     title: Open Knowledge Format v0.2
 ---
 
+> [!NOTE] OKF version
+> This record adopted OKF v0.2. [Decision 0027](/decisions/0027-adopt-okf-v0-3.md) moves the bundle to v0.3; the rest of this record still applies.
+
 # Context
 
 The owner wants documentation that is usable by humans and by every agentic tool (Claude Code, OpenCode, Pi, Gemini, Codex, Cursor). The previous state had separate, partly contradictory instructions (`GEMINI.md` described Tailwind and React Compiler), no shared schema, and a wiki that was OKF-shaped but stale.
@@ -42,5 +45,5 @@ The owner wants documentation that is usable by humans and by every agentic tool
 
 - [AGENTS.md](https://github.com/AlexDevsTheWeb/alessandrotorri.it/blob/development/AGENTS.md)
 - [The Usual Loop](/rules/workflow.md)
-- [Docs audit 2026-10-29](/reviews/2026-10-29-docs-audit.md)
+- [Docs audit 2026-10-29](../../raw/reviews/2026-10-29-docs-audit.md)
 - [Source summary](/sources/2026-10-29-rebuild.md)

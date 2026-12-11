@@ -2,6 +2,8 @@
 
 Architecture and process decisions for this project, newest first. Each decision records context, the choice, and consequences. Decisions are immutable records; supersede rather than rewrite.
 
+* [0028 — Keep review reports under docs/raw/reviews](/decisions/0028-reviews-in-raw-layer.md) - One canonical copy of each audit report in the raw layer; the wiki links to it instead of duplicating a reviews section.
+* [0027 — Adopt OKF v0.3](/decisions/0027-adopt-okf-v0-3.md) - Current bundle metadata, path resolution, status vocabulary and deprecation fields.
 * [0026 — Accept either Firebase secret and keep three workflows](/decisions/0026-firebase-credentials-and-workflow-consolidation.md) - Project-specific secret first with the generic one as fallback, credential validation before deploy, no generated workflows, `main` cleanup kept separate.
 * [0025 — Release v1.0.0 and CI/CD strategy](/decisions/0025-release-v1-and-ci-cd.md) - Version 1.0.0, preview/production workflows, rules deploy with hosting, main/tag after merge, raw layer untouched.
 * [0024 — Compact featured layout, serif logotype and one gallery edit path](/decisions/0024-featured-layout-logotype-admin-cleanup.md) - Single featured banner vs pair, footer socials removed, serif uppercase logotype, edit dialog removed.

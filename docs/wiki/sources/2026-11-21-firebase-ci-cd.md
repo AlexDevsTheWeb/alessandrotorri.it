@@ -95,5 +95,5 @@ Fix: `deploy.yml` and `preview.yml` expose the six `VITE_FIREBASE_*` values to t
 
 - [Decision 0026 — Accept either Firebase secret and keep three workflows](/decisions/0026-firebase-credentials-and-workflow-consolidation.md)
 - [Release and Deployment](/rules/release-deployment.md) — secret names, precedence, build variables, validation and the troubleshooting entries
-- [Overview](/overview.md), [Rebuild Plan](/rebuild-plan.md), [v1.0.0 release report](/reviews/2026-11-19-v1.0.0-release.md)
+- [Overview](/overview.md), [Rebuild Plan](/rebuild-plan.md), [v1.0.0 release report](../../raw/reviews/2026-11-19-v1.0.0-release.md)
 - `AGENTS.md` §9 — current state and the remaining `main` cleanup

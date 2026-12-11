@@ -77,7 +77,7 @@ The baseline fix is commit `31d6854` and is covered by CI (`.github/workflows/ci
 
 # Links
 
-- [Source summary](/sources/2026-10-29-rebuild.md)
-- [Decision 0001 — Knowledge base and agent schema](/decisions/0001-knowledge-base-and-agent-schema.md)
-- [Decision 0002 — Archive blueprint.md](/decisions/0002-archive-blueprint.md)
-- [Rebuild Plan](/rebuild-plan.md)
+- [Source summary](../../wiki/sources/2026-10-29-rebuild.md)
+- [Decision 0001 — Knowledge base and agent schema](../../wiki/decisions/0001-knowledge-base-and-agent-schema.md)
+- [Decision 0002 — Archive blueprint.md](../../wiki/decisions/0002-archive-blueprint.md)
+- [Rebuild Plan](../../wiki/rebuild-plan.md)

@@ -5,6 +5,7 @@ description: Phased development plan for the photography portfolio — features,
 tags: [roadmap, plan, phases, milestones, features]
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-10-29T00:00:00Z }
 status: deprecated
+superseded_by: /rebuild-plan.md
 sources:
   - id: raw-blueprint
     resource: ../../raw/2026-03-03-blueprint.md

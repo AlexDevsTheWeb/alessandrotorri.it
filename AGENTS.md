@@ -21,8 +21,8 @@ Do not start coding before this. If the wiki and the code disagree, the code is 
 
 | Layer | Path | Ownership |
 |-------|------|-----------|
-| Raw sources | `docs/raw/` | Human-curated, **immutable**. Read it; never rewrite it. |
-| Wiki | `docs/wiki/` | Agent-owned. Summaries, concepts, decisions, rules, reviews. |
+| Raw sources | `docs/raw/` | Human-curated source documents, **immutable**. `index.md` and `reviews/` are maintained (decision 0028). |
+| Wiki | `docs/wiki/` | Agent-owned. Summaries, concepts, decisions, rules. |
 | Schema | `AGENTS.md` + `docs/wiki/rules/` | Co-evolves with the project. Update it when a convention changes. |
 
 ## 4. The usual loop
@@ -49,22 +49,23 @@ Definition of done: lint green, build green, wiki consistent, log updated, PR op
 - **Language** — UI copy is Italian (Gallerie, collection titles, captions). Code identifiers, comments-free code, and documentation are English.
 - **No secrets** — never commit `.env`, keys, tokens, or downloaded credentials. `.env` stays gitignored.
 - **No generated artifacts** — never commit `node_modules/` or `dist/`.
-- **Raw is read-only** — never edit or delete anything under `docs/raw/`.
+- **Raw is read-only** — never edit or delete a source document under `docs/raw/`. Only `docs/raw/index.md` and `docs/raw/reviews/` are maintained (decision 0028).
 - **One logical change per commit** — Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`, `refactor:`, `test:`, `style:`).
 
-## 6. Wiki contract (llm-wiki + OKF v0.2)
+## 6. Wiki contract (llm-wiki + OKF v0.3)
 
-The wiki follows the [llm-wiki three-layer pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) and is an [OKF v0.2](https://github.com/GoogleCloudPlatform/open-knowledge-format/blob/main/SPEC.md) bundle.
+The wiki follows the [llm-wiki three-layer pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) and is an [OKF v0.3](https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md) bundle.
 
-- Every non-reserved `*.md` file in `docs/wiki/` starts with YAML frontmatter containing a non-empty `type`.
-- `docs/raw/` sits outside the bundle: it is the immutable llm-wiki source layer and never has frontmatter. Do not "fix" it.
-- `index.md` and `log.md` are reserved: no frontmatter, except `okf_version: "0.2"` on the bundle-root `index.md`.
-- Links between wiki concepts are **bundle-relative** (`/concepts/tech-stack.md`). References to the sibling raw layer use a relative path such as `../../raw/2026-10-29-rebuild.md`; that is the only allowed parent escape.
-- Lifecycle `status` is one of `draft`, `stable`, `deprecated`.
+- Every non-reserved `*.md` file in `docs/wiki/` starts with parseable YAML frontmatter containing a non-empty `type`; quote any scalar that contains `: `.
+- `docs/raw/` sits outside the bundle: it is the llm-wiki source layer. Source documents never carry frontmatter and are read-only. Two maintained exceptions (decision 0028): `docs/raw/index.md` catalogues the layer, and `docs/raw/reviews/` holds the audit reports.
+- `index.md` and `log.md` are reserved: no frontmatter, except `okf_version: "0.3"` (plus optional `title`/`description`/`license`) on the bundle-root `index.md`.
+- Links between wiki concepts are **bundle-relative** (`/concepts/tech-stack.md`). References to the sibling raw layer use a relative path such as `../../raw/2026-10-29-rebuild.md`; reports inside `docs/raw/reviews/` link back with `../../wiki/...`. Those relative cross-layer paths are the only allowed parent escapes.
+- Lifecycle `status` is one of `draft`, `stable`, `deprecated`; a deprecated page points at its replacement with `superseded_by`.
 - Page types in use: `Overview`, `Plan`, `Architecture`, `Reference`, `Playbook`, `Roadmap`, `Source Summary`, `Decision`, `Review`.
 - Every new page must be linked from at least one other page and listed in the relevant `index.md`.
 - New source → `docs/wiki/sources/YYYY-MM-DD-slug.md` plus updates to every concept it touches. For a GitHub issue, use the ingest date and link the issue URL in `sources[].resource`.
 - New decision → `docs/wiki/decisions/NNNN-slug.md` plus an entry in `docs/wiki/decisions/index.md`.
+- New review → `docs/raw/reviews/YYYY-MM-DD-slug.md` plus an entry in `docs/raw/reviews/index.md` and the Reviews section of `docs/wiki/index.md`.
 - Contradictions get a `> [!WARNING]` callout naming the conflicting pages; unresolved items get `> [!QUESTION]`.
 - Append to `docs/wiki/log.md` (newest first, ISO dates) after every loop.
 
@@ -72,8 +73,11 @@ The wiki follows the [llm-wiki three-layer pattern](https://gist.github.com/karp
 
 ```text
 docs/
-  raw/                     # immutable sources (files + index.md)
-  wiki/                    # OKF bundle root
+  raw/                     # llm-wiki source layer (read-only)
+    index.md               # catalog of every source (maintained)
+    reviews/               # audits and health checks + index.md (maintained, decision 0028)
+    <source>.md            # immutable intake documents
+  wiki/                    # OKF v0.3 bundle root
     index.md               # catalog: every page linked here or in a section index
     log.md                 # append-only history
     overview.md            # tier-1 synthesis (root-level, one only)
@@ -82,11 +86,11 @@ docs/
     rules/                 # agent schema, workflow, code/git conventions
     decisions/             # NNNN-slug.md + index.md
     sources/               # one summary per raw file or GitHub issue + index.md
-    reviews/               # audits and health checks + index.md
+    relations/             # bundle relation map + graph.md
 ```
 
 - Do not create loose pages in `docs/wiki/`; only the four root files above live there. Everything else goes in a section.
-- Put a page in the section that matches its type: behaviour → `rules/`, implementation knowledge → `concepts/`, a choice → `decisions/`, an input → `sources/`, an audit → `reviews/`.
+- Put a page in the section that matches its type: behaviour → `rules/`, implementation knowledge → `concepts/`, a choice → `decisions/`, an input → `sources/`, an audit → `docs/raw/reviews/`.
 - Every section has an `index.md`; update it and the root `index.md` when adding a page.
 - Reuse and update existing pages before creating near-duplicates.
 - If a page stops being current, set `status: deprecated` and link its replacement; do not silently delete history.
@@ -111,7 +115,7 @@ Baseline is green as of 2026-10-29. If it is red, fix or document it before star
 
 ## 9. Current state and next
 
-- **v1.0.0 release prepared 2026-11-19; deploy repaired 2026-11-21.** Version `1.0.0`; `ci.yml` runs lint, typecheck and build; `deploy.yml` deploys Firebase Hosting and the Firestore rules on `main` / `v*` tags; `preview.yml` deploys PR preview channels. `main` and the tag exist, but every `Deploy` run failed at the rules step with `403` on `firestore.googleapis.com`: the workflow used `FIREBASE_SERVICE_ACCOUNT`, while the key authorized on the project is `FIREBASE_SERVICE_ACCOUNT_ALESSANDROTORRI_IT`. Both workflows now accept either name (`FIREBASE_SERVICE_ACCOUNT_ALESSANDROTORRI_IT` first), validate the credential before deploying and remain exactly three files. The CI service account also needed `roles/firebaserules.admin`, granted 2026-11-21; the first live deploy then succeeded and `https://alessandrotorri-it.web.app` serves the app. `main` was reset to the `v1.0.0` commit on 2026-11-21, dropping the `firebase init` artifacts it had accumulated. See [`docs/wiki/reviews/2026-11-19-v1.0.0-release.md`](docs/wiki/reviews/2026-11-19-v1.0.0-release.md), [`docs/wiki/sources/2026-11-21-firebase-ci-cd.md`](docs/wiki/sources/2026-11-21-firebase-ci-cd.md) and [`docs/wiki/rules/release-deployment.md`](docs/wiki/rules/release-deployment.md).
+- **v1.0.0 release prepared 2026-11-19; deploy repaired 2026-11-21.** Version `1.0.0`; `ci.yml` runs lint, typecheck and build; `deploy.yml` deploys Firebase Hosting and the Firestore rules on `main` / `v*` tags; `preview.yml` deploys PR preview channels. `main` and the tag exist, but every `Deploy` run failed at the rules step with `403` on `firestore.googleapis.com`: the workflow used `FIREBASE_SERVICE_ACCOUNT`, while the key authorized on the project is `FIREBASE_SERVICE_ACCOUNT_ALESSANDROTORRI_IT`. Both workflows now accept either name (`FIREBASE_SERVICE_ACCOUNT_ALESSANDROTORRI_IT` first), validate the credential before deploying and remain exactly three files. The CI service account also needed `roles/firebaserules.admin`, granted 2026-11-21; the first live deploy then succeeded and `https://alessandrotorri-it.web.app` serves the app. `main` was reset to the `v1.0.0` commit on 2026-11-21, dropping the `firebase init` artifacts it had accumulated. See [`docs/raw/reviews/2026-11-19-v1.0.0-release.md`](docs/raw/reviews/2026-11-19-v1.0.0-release.md), [`docs/wiki/sources/2026-11-21-firebase-ci-cd.md`](docs/wiki/sources/2026-11-21-firebase-ci-cd.md) and [`docs/wiki/rules/release-deployment.md`](docs/wiki/rules/release-deployment.md).
 - Public rebuild: phases 0–5 done. Admin gallery management done 2026-11-16 ([decision 0016](docs/wiki/decisions/0016-gallery-management.md)); image catalog, GitHub discovery, featured galleries and layout controls done 2026-11-17 ([decision 0018](docs/wiki/decisions/0018-image-catalog-and-layout.md)), with visibility, cover/spacing and featured sizing through 2026-11-19 ([decision 0024](docs/wiki/decisions/0024-featured-layout-logotype-admin-cleanup.md)). See [`docs/wiki/rebuild-plan.md`](docs/wiki/rebuild-plan.md).
 - Knowledge foundation: done 2026-10-29 (wiki compliance, docs audit, agent schema, skills, green baseline).
 - Wiki layout: `docs/wiki/` is the OKF bundle, sibling of `docs/raw/`; sections are fixed by decision 0004.

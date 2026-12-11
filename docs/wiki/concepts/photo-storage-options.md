@@ -105,5 +105,5 @@ At 500 GB a month of downloads, Firebase Storage on a new bucket would cost abou
 - [Firebase Backend](/concepts/firebase-backend.md)
 - [Decision 0016 — Gallery management and static images](/decisions/0016-gallery-management.md)
 - [Rebuild Plan](/rebuild-plan.md) — phase 6
-- [Open items review](/reviews/2026-11-07-open-items.md)
+- [Open items review](../../raw/reviews/2026-11-07-open-items.md)
 - [Issue #21 — evaluate Firebase 13 after the backend decision](https://github.com/AlexDevsTheWeb/alessandrotorri.it/issues/21)

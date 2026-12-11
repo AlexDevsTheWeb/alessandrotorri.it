@@ -17,6 +17,9 @@ The first foundation pass put the OKF bundle at the root of `docs/`, with `docs/
 
 The loop also needs to accept **GitHub issues** as inputs, not only files dropped in `docs/raw/`.
 
+> [!NOTE] Reviews location
+> [Decision 0028](/decisions/0028-reviews-in-raw-layer.md) later moved the audit reports to `docs/raw/reviews/`; the other sections are unchanged.
+
 # Decision
 
 1. `docs/raw/` and `docs/wiki/` are siblings. `docs/wiki/` is the OKF v0.2 bundle root.
