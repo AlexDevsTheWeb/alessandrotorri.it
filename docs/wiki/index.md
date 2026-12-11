@@ -1,16 +1,18 @@
 ---
-okf_version: "0.2"
+okf_version: "0.3"
+title: AlessandroTorri.it knowledge bundle
+description: Rebuild plan, architecture, Firebase and photo workflows, decisions, and agent rules for the alessandrotorri.it photography portfolio.
 ---
 
 # AlessandroTorri.it — Knowledge Bundle
 
-OKF v0.2 knowledge bundle for the alessandrotorri.it photography portfolio. It captures the rebuild plan, architecture, Firebase/photo workflows, decisions, and the shared rules for AI agents.
+OKF v0.3 knowledge bundle for the alessandrotorri.it photography portfolio. It captures the rebuild plan, architecture, Firebase/photo workflows, decisions, and the shared rules for AI agents.
 
 > [!TIP] Start here
 > New session? Read [AGENTS.md](https://github.com/AlexDevsTheWeb/alessandrotorri.it/blob/development/AGENTS.md), then [Overview](/overview.md), then [Rebuild Plan](/rebuild-plan.md) (status table + phases + resume protocol).
 
 > [!NOTE] Layers
-> `docs/raw/` holds immutable sources. `docs/wiki/` (this bundle) holds the generated knowledge. New inputs may be raw files or GitHub issues; both get a page under [Sources](/sources/index.md).
+> `docs/raw/` holds immutable sources; its `reviews/` folder holds the audit reports (decision 0028). `docs/wiki/` (this bundle) holds the generated knowledge. New inputs may be raw files or GitHub issues; both get a page under [Sources](/sources/index.md).
 
 ## Start Here
 
@@ -37,6 +39,7 @@ OKF v0.2 knowledge bundle for the alessandrotorri.it photography portfolio. It c
 * [2026-11-07 — GitHub issue #6](/sources/2026-11-07-gh-issue-6.md) - Majors batch: Vite 8, ESLint 10, uuid 14, globals 17; TypeScript 7 blocked; Firebase 13 deferred.
 * [2026-11-07 — GitHub issue #5](/sources/2026-11-07-gh-issue-5.md) - Firestore grpc-js advisory cleared by a scoped override.
 * [2026-11-07 — GitHub issue #3](/sources/2026-11-07-gh-issue-3.md) - Admin route protection and admin-only Firestore/Storage rules.
+* [2026-11-07 — GitHub issue #14](/sources/2026-11-07-gh-issue-14.md) - Deployed Lighthouse check blocked on a deploy target; closed with follow-up #22.
 * [2026-10-29 — GitHub issue #1](/sources/2026-10-29-gh-issue-1.md) - Dependency refresh: in-range updates, deferred majors, security note.
 * [2026-10-29 — GitHub issue #6](/sources/2026-10-29-gh-issue-6.md) - MUI 9.5 adoption and the v7→v9 migrations.
 * [2026-10-29 — GitHub issue #2](/sources/2026-10-29-gh-issue-2.md) - Public rebuild phases 3–5: grid, feed + lightbox, SEO/performance polish.
@@ -46,6 +49,8 @@ OKF v0.2 knowledge bundle for the alessandrotorri.it photography portfolio. It c
 ## Decisions
 
 * [Decision index](/decisions/index.md) - All decisions, newest first.
+* [0028 — Keep review reports under docs/raw/reviews](/decisions/0028-reviews-in-raw-layer.md) - One canonical copy of each audit report in the raw layer; the wiki links to it instead of duplicating a reviews section.
+* [0027 — Adopt OKF v0.3](/decisions/0027-adopt-okf-v0-3.md) - Current bundle metadata, path resolution, status vocabulary and deprecation fields.
 * [0026 — Accept either Firebase secret and keep three workflows](/decisions/0026-firebase-credentials-and-workflow-consolidation.md) - Project-specific secret first, generic fallback, credential validation, no generated workflows.
 * [0025 — Release v1.0.0 and CI/CD strategy](/decisions/0025-release-v1-and-ci-cd.md) - Version 1.0.0, preview/production workflows, rules deploy with hosting, main/tag after merge, raw layer untouched.
 * [0024 — Compact featured layout, serif logotype and one gallery edit path](/decisions/0024-featured-layout-logotype-admin-cleanup.md) - Single featured banner vs pair, footer socials removed, serif uppercase logotype, edit dialog removed.
@@ -58,8 +63,8 @@ OKF v0.2 knowledge bundle for the alessandrotorri.it photography portfolio. It c
 * [0017 — Diagnose Firestore permission failures in the client](/decisions/0017-firestore-permission-diagnostics.md) - Structured failure logs, actionable errors and an admins/{uid} preflight; rules stay strict.
 * [0016 — Manage galleries in Firestore with static repository images](/decisions/0016-gallery-management.md) - Storage uploads replaced; galleries collection, embedded images, public read with fallback.
 * [0015 — Adopt Vite 8, ESLint 10, uuid 14 and globals 17; defer TypeScript 7 and Firebase 13](/decisions/0015-dependency-majors-batch.md) - Majors evaluated one at a time; TypeScript 7 blocked by typescript-eslint.
-* [0013 — Override @grpc/grpc-js to a patched 1.14 release](/decisions/0013-grpc-js-override.md) - Scoped override clears the Firestore advisory; browser bundle unaffected.
 * [0014 — Protect admin routes and gate data with an admins allowlist](/decisions/0014-admin-route-protection.md) - ProtectedRoute, isAuthReady, and rules with admins/{uid}.
+* [0013 — Override @grpc/grpc-js to a patched 1.14 release](/decisions/0013-grpc-js-override.md) - Scoped override clears the Firestore advisory; browser bundle unaffected.
 * [0012 — Gallery hover titles and copy guard](/decisions/0012-gallery-hover-titles-and-copy-guard.md) - Hover-only cover titles, 4:3 covers, pointer cursors, copy guard, EXIF label removed.
 * [0011 — SEO and route loading](/decisions/0011-seo-and-route-loading.md) - Metadata hook, static sitemap, lazy routes, chunks.
 * [0010 — Breadcrumb in the navbar](/decisions/0010-navbar-breadcrumb.md) - Desktop navbar breadcrumb; hidden on mobile.
@@ -69,9 +74,9 @@ OKF v0.2 knowledge bundle for the alessandrotorri.it photography portfolio. It c
 * [0006 — Adopt Material UI 9](/decisions/0006-adopt-mui-9.md) - MUI 9.5 + v9 API migrations.
 * [0005 — Dependency refresh policy](/decisions/0005-dependency-refresh-policy.md) - In-range now, majors deferred, no force fixes.
 * [0004 — Wiki layout under docs/wiki](/decisions/0004-wiki-layout.md) - Raw and wiki as siblings; fixed section layout.
-* [0001 — Knowledge base and agent schema](/decisions/0001-knowledge-base-and-agent-schema.md) - OKF v0.2 wiki, immutable raw layer, one `AGENTS.md`.
-* [0002 — Archive blueprint.md](/decisions/0002-archive-blueprint.md) - Blueprint moved to `docs/raw/`.
 * [0003 — Exact look & feel](/decisions/0003-exact-look-and-feel.md) - Visual parity, modern implementation.
+* [0002 — Archive blueprint.md](/decisions/0002-archive-blueprint.md) - Blueprint moved to `docs/raw/`.
+* [0001 — Knowledge base and agent schema](/decisions/0001-knowledge-base-and-agent-schema.md) - OKF v0.2 wiki, immutable raw layer, one `AGENTS.md` (OKF version superseded by 0027).
 
 ## Concepts
 
@@ -98,14 +103,22 @@ OKF v0.2 knowledge bundle for the alessandrotorri.it photography portfolio. It c
 
 ## Reviews
 
-* [2026-11-19 — v1.0.0 release report](/reviews/2026-11-19-v1.0.0-release.md) - Delivered capabilities, release mechanics, verification, contradictions and post-merge checklist.
-* [Image catalog and layout implementation report — 2026-11-17](/reviews/2026-11-17-image-catalog-implementation.md) - Delivered scope, verification evidence, deviations, risks and follow-ups.
-* [Admin galleries implementation report — 2026-11-16](/reviews/2026-11-16-admin-galleries-implementation.md) - Delivered scope, verification evidence, deviations, risks and follow-ups.
-* [Open items and library review — 2026-11-07](/reviews/2026-11-07-open-items.md) - Disposition of every open item, library status, accepted risks.
-* [Docs and baseline audit — 2026-10-29](/reviews/2026-10-29-docs-audit.md) - Keep/update/archive verdicts and baseline fix.
+Audit reports live in the raw layer at [`docs/raw/reviews/`](../raw/reviews/index.md) (decision 0028); the bundle links to them rather than keeping a second copy.
+
+* [2026-12-11 — OKF v0.3 and llm-wiki compliance audit](../raw/reviews/2026-12-11-okf-compliance-audit.md) - Restored deleted bundle pages, moved reviews to the raw layer, migrated to OKF v0.3, verified structure and links.
+* [2026-11-19 — v1.0.0 release report](../raw/reviews/2026-11-19-v1.0.0-release.md) - Delivered capabilities, release mechanics, verification, contradictions and post-merge checklist.
+* [Image catalog and layout implementation report — 2026-11-17](../raw/reviews/2026-11-17-image-catalog-implementation.md) - Delivered scope, verification evidence, deviations, risks and follow-ups.
+* [Admin galleries implementation report — 2026-11-16](../raw/reviews/2026-11-16-admin-galleries-implementation.md) - Delivered scope, verification evidence, deviations, risks and follow-ups.
+* [Open items and library review — 2026-11-07](../raw/reviews/2026-11-07-open-items.md) - Disposition of every open item, library status, accepted risks.
+* [Docs and baseline audit — 2026-10-29](../raw/reviews/2026-10-29-docs-audit.md) - Keep/update/archive verdicts and baseline fix.
+
+## Relations
+
+* [Relation map](/relations/graph.md) - Register of entity, invariant, decision and relation edges; OKF links and path fields are the source of truth.
 
 ## Wiki Operations (llm-wiki)
 
 * **Ingest** - New raw file or GitHub issue? Summarize it in `/sources/`, update every concept it touches, flag contradictions with `> [!WARNING]`, append to [Log](/log.md), update this index.
 * **Query** - Answer from these pages, not raw code; cite the concept pages used.
-* **Lint** - Check orphan pages, broken bundle-relative links, non-OKF `status` values, missing `type` frontmatter, and stale claims. Keep the root clean: only `index.md`, `log.md`, `overview.md`, `rebuild-plan.md`.
+* **Review** - Write audits and implementation reports to `docs/raw/reviews/`, then link them from the [Reviews](#reviews) section and the affected concepts.
+* **Lint** - Check orphan pages, broken bundle-relative links, non-OKF `status` values, missing `type` frontmatter, duplicate YAML keys, and stale claims. Keep the root clean: only `index.md`, `log.md`, `overview.md`, `rebuild-plan.md`.

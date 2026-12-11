@@ -13,7 +13,7 @@ sources:
     resource: /decisions/0026-firebase-credentials-and-workflow-consolidation.md
     title: Accept either Firebase secret and keep three workflows
   - id: release-report
-    resource: /reviews/2026-11-19-v1.0.0-release.md
+    resource: ../../raw/reviews/2026-11-19-v1.0.0-release.md
     title: v1.0.0 release report
 ---
 
@@ -77,7 +77,7 @@ No other workflow files are allowed. A generated `firebase-hosting-merge.yml` or
    ```
 
    The tag push triggers `deploy.yml`.
-4. Publish the GitHub Release using [the release report](/reviews/2026-11-19-v1.0.0-release.md) as the body.
+4. Publish the GitHub Release using [the release report](../../raw/reviews/2026-11-19-v1.0.0-release.md) as the body.
 5. Verify:
    - the `Deploy` workflow is green;
    - `/`, `/gallery`, `/gallery/<slug>` and the login/admin routes respond on the Hosting URL;

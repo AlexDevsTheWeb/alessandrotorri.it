@@ -1,7 +1,7 @@
 ---
 type: Decision
 title: "0003 — Exact look & feel, modern implementation"
-description: Resolve the rebuild ambiguity: match the live site's visual and interaction design, implement it with the modern stack, and keep the administrator section.
+description: "Resolve the rebuild ambiguity: match the live site's visual and interaction design, implement it with the modern stack, and keep the administrator section."
 tags: [decision, design, rebuild, look-and-feel, scope]
 status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-10-29T00:00:00Z }

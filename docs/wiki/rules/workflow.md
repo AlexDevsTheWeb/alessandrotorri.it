@@ -28,7 +28,7 @@ Read `AGENTS.md`, [the bundle index](/index.md), [the overview](/overview.md), [
 
 ## 1. Read
 
-- **Raw file:** read it end-to-end. Raw sources are immutable: never edit `docs/raw/`.
+- **Raw file:** read it end-to-end. Raw source documents are immutable: never edit one. Only `docs/raw/index.md` and `docs/raw/reviews/` are maintained (decision 0028).
 - **GitHub issue:** fetch the issue and its comments with `gh issue view <number> --comments` (or read the URL the owner provides). Treat the issue as a source; do not edit it unless asked.
 - Reproduce the bug or inspect the current implementation when the input is a bug.
 
@@ -61,7 +61,8 @@ Update [the Rebuild Plan](/rebuild-plan.md) or create a [decision record](/decis
 - Update every concept the change touches.
 - Update the section `index.md` and the root [bundle index](/index.md); append to [the log](/log.md).
 - Record decisions in `/decisions/` and link them from the index.
-- Keep frontmatter valid (OKF v0.2) and links bundle-relative, except the documented `../../raw/` references.
+- Write audits and implementation reports to `docs/raw/reviews/` and link them from the bundle (decision 0028).
+- Keep frontmatter valid (OKF v0.3) and links bundle-relative, except the documented relative cross-layer paths.
 
 ## 6. Open the draft PR
 
@@ -71,8 +72,11 @@ Push the branch and open a **draft** PR against `development` with `.github/PULL
 
 ```text
 docs/
-  raw/                     # immutable sources + index.md
-  wiki/                    # OKF bundle root
+  raw/                     # llm-wiki source layer (read-only)
+    index.md               # catalog of every source (maintained)
+    reviews/               # audits and health checks + index.md (maintained, decision 0028)
+    <source>.md            # immutable intake documents
+  wiki/                    # OKF v0.3 bundle root
     index.md               # every page discoverable from here or a section index
     log.md                 # append-only history
     overview.md            # one tier-1 synthesis at the root
@@ -81,7 +85,7 @@ docs/
     rules/                 # agent schema, workflow, code/git conventions
     decisions/             # NNNN-slug.md + index.md
     sources/               # one summary per raw file or issue + index.md
-    reviews/               # audits and health checks + index.md
+    relations/             # bundle relation map + graph.md
 ```
 
 - No loose pages at `docs/wiki/` root: only the four root files above.

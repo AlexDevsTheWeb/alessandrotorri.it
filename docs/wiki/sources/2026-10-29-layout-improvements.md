@@ -1,7 +1,7 @@
 ---
 type: Source Summary
 title: "2026-10-29 — Layout improvements after the first rebuild"
-description: Owner feedback on the first public build: fonts, icon visibility, hover states, card treatment, footer, back-to-top, mobile header and drawer.
+description: "Owner feedback on the first public build: fonts, icon visibility, hover states, card treatment, footer, back-to-top, mobile header and drawer."
 tags: [source, ui, layout, feedback, design]
 status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-10-29T00:00:00Z }
