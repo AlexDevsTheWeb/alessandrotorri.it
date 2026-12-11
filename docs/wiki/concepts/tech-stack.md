@@ -32,7 +32,7 @@ sources:
 | State | Zustand | 5.1.0 |
 | Routing | React Router DOM | 7.18.5 |
 
-Last in-range refresh: 2026-10-29 ([issue #1](https://github.com/AlexDevsTheWeb/alessandrotorri.it/issues/1)). MUI 9 adopted 2026-10-29 ([decision 0006](/decisions/0006-adopt-mui-9.md)). Vite 8, ESLint 10, uuid 14 and globals 17 adopted 2026-11-07 ([decision 0015](/decisions/0015-dependency-majors-batch.md)). Zustand moved to 5.1.0 and `@types/node` is aligned to the Node 22 line used by CI. TypeScript 7 is blocked by typescript-eslint ([issue #20](https://github.com/AlexDevsTheWeb/alessandrotorri.it/issues/20)) and Firebase 13 waits for the backend decision ([issue #21](https://github.com/AlexDevsTheWeb/alessandrotorri.it/issues/21)). Full register in the [open items review](../../raw/reviews/2026-11-07-open-items.md).
+Last in-range refresh: 2026-10-29 ([issue #1](https://github.com/AlexDevsTheWeb/alessandrotorri.it/issues/1)). MUI 9 adopted 2026-10-29 ([decision 0006](../decisions/0006-adopt-mui-9.md)). Vite 8, ESLint 10, uuid 14 and globals 17 adopted 2026-11-07 ([decision 0015](../decisions/0015-dependency-majors-batch.md)). Zustand moved to 5.1.0 and `@types/node` is aligned to the Node 22 line used by CI. TypeScript 7 is blocked by typescript-eslint ([issue #20](https://github.com/AlexDevsTheWeb/alessandrotorri.it/issues/20)) and Firebase 13 waits for the backend decision ([issue #21](https://github.com/AlexDevsTheWeb/alessandrotorri.it/issues/21)). Full register in the [open items review](../../raw/reviews/2026-11-07-open-items.md).
 
 ## Firebase
 
@@ -41,12 +41,12 @@ Last in-range refresh: 2026-10-29 ([issue #1](https://github.com/AlexDevsTheWeb/
 | Auth | `firebase` 12.19.0 | Google sign-in for the administrator |
 | Firestore | `firebase` | Gallery metadata (public read, admin write) |
 
-Image files are static assets in `public/galleries/`, not a Firebase service ([Decision 0016](/decisions/0016-gallery-management.md)).
+Image files are static assets in `public/galleries/`, not a Firebase service ([Decision 0016](../decisions/0016-gallery-management.md)).
 
 > [!NOTE] Transitive advisory resolved
-> `firebase@12.19.0 -> @firebase/firestore@4.17.2` pinned `@grpc/grpc-js@1.9.16`. A scoped `overrides` entry now resolves it to `1.14.7`, and `npm audit --omit=dev` is clean. The browser bundle does not include gRPC. See [Decision 0013](/decisions/0013-grpc-js-override.md) and [issue #5](https://github.com/AlexDevsTheWeb/alessandrotorri.it/issues/5).
+> `firebase@12.19.0 -> @firebase/firestore@4.17.2` pinned `@grpc/grpc-js@1.9.16`. A scoped `overrides` entry now resolves it to `1.14.7`, and `npm audit --omit=dev` is clean. The browser bundle does not include gRPC. See [Decision 0013](../decisions/0013-grpc-js-override.md) and [issue #5](https://github.com/AlexDevsTheWeb/alessandrotorri.it/issues/5).
 
-Config is read from `VITE_FIREBASE_*` environment variables in `.env` (gitignored). See [Firebase Backend](/concepts/firebase-backend.md).
+Config is read from `VITE_FIREBASE_*` environment variables in `.env` (gitignored). See [Firebase Backend](firebase-backend.md).
 
 ## Supporting libraries
 
@@ -71,7 +71,7 @@ MUI v9 (no v8) removed deprecated APIs and system props. Current code follows th
 
 ## Dev tooling
 
-- ESLint 10 flat config + typescript-eslint; `npm run lint`. TypeScript stays on 5.9.3 because typescript-eslint does not support TypeScript 7 yet ([decision 0015](/decisions/0015-dependency-majors-batch.md)).
+- ESLint 10 flat config + typescript-eslint; `npm run lint`. TypeScript stays on 5.9.3 because typescript-eslint does not support TypeScript 7 yet ([decision 0015](../decisions/0015-dependency-majors-batch.md)).
 - Vite 8 with `@vitejs/plugin-react` 6; `globals` 17 and `eslint-plugin-react-refresh` 0.5.
 - `tsc -b && vite build`; `npm run build`.
 - Lazy routes + `Suspense`/`ErrorBoundary`; MUI, React and Firebase manual chunks in `vite.config.ts`.
@@ -92,12 +92,12 @@ Firebase Studio / IDX was removed on 2026-10-29 (`.idx/` and the old `GEMINI.md`
 
 ## Related
 
-- [Decision 0001 — Knowledge base and agent schema](/decisions/0001-knowledge-base-and-agent-schema.md)
-- [Decision 0005 — Dependency refresh policy](/decisions/0005-dependency-refresh-policy.md)
-- [Decision 0006 — Adopt Material UI 9](/decisions/0006-adopt-mui-9.md)
-- [Decision 0011 — SEO and route loading](/decisions/0011-seo-and-route-loading.md)
-- [SEO and Metadata](/concepts/seo-metadata.md)
-- [Source summary — issue #1](/sources/2026-10-29-gh-issue-1.md)
-- [Source summary — issue #6 MUI 9](/sources/2026-10-29-gh-issue-6.md)
-- [Code Style](/rules/code-style.md)
-- [Site Architecture](/concepts/site-architecture.md)
+- [Decision 0001 — Knowledge base and agent schema](../decisions/0001-knowledge-base-and-agent-schema.md)
+- [Decision 0005 — Dependency refresh policy](../decisions/0005-dependency-refresh-policy.md)
+- [Decision 0006 — Adopt Material UI 9](../decisions/0006-adopt-mui-9.md)
+- [Decision 0011 — SEO and route loading](../decisions/0011-seo-and-route-loading.md)
+- [SEO and Metadata](seo-metadata.md)
+- [Source summary — issue #1](../sources/2026-10-29-gh-issue-1.md)
+- [Source summary — issue #6 MUI 9](../sources/2026-10-29-gh-issue-6.md)
+- [Code Style](../rules/code-style.md)
+- [Site Architecture](site-architecture.md)

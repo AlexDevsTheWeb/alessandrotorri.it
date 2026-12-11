@@ -11,7 +11,7 @@ sources:
     title: UI improvements after first rebuild (raw, immutable)
     author: human:alessandrotorri
   - id: decision-0003
-    resource: /decisions/0003-exact-look-and-feel.md
+    resource: 0003-exact-look-and-feel.md
     title: Exact look & feel, modern implementation
 ---
 
@@ -33,7 +33,7 @@ Apply the owner's refinements:
 8. **Drawer:** semi-transparent blurred paper instead of an opaque panel.
 9. **CSS hygiene:** replace the Vite `index.css` boilerplate and delete the unused `App.css`.
 
-This refines [Decision 0003](/decisions/0003-exact-look-and-feel.md) for the specific visual points above; the overall goal remains a faithful, modern implementation of the live site.
+This refines [Decision 0003](0003-exact-look-and-feel.md) for the specific visual points above; the overall goal remains a faithful, modern implementation of the live site.
 
 # Consequences
 
@@ -44,9 +44,9 @@ This refines [Decision 0003](/decisions/0003-exact-look-and-feel.md) for the spe
 
 # Links
 
-- [Source summary](/sources/2026-10-29-layout-improvements.md)
+- [Source summary](../sources/2026-10-29-layout-improvements.md)
 - [Pull request #10](https://github.com/AlexDevsTheWeb/alessandrotorri.it/pull/10)
-- [Design System](/concepts/design-system.md)
-- [Gallery System](/concepts/gallery-system.md)
-- [Site Architecture](/concepts/site-architecture.md)
-- [Decision 0003 — Exact look & feel](/decisions/0003-exact-look-and-feel.md)
+- [Design System](../concepts/design-system.md)
+- [Gallery System](../concepts/gallery-system.md)
+- [Site Architecture](../concepts/site-architecture.md)
+- [Decision 0003 — Exact look & feel](0003-exact-look-and-feel.md)

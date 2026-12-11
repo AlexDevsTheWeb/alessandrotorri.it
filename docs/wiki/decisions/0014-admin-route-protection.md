@@ -10,7 +10,7 @@ sources:
     resource: https://github.com/AlexDevsTheWeb/alessandrotorri.it/issues/3
     title: "Issue #3 — protect admin routes and finish the administrator section"
   - id: decision-0001
-    resource: /decisions/0001-knowledge-base-and-agent-schema.md
+    resource: 0001-knowledge-base-and-agent-schema.md
     title: Knowledge base and agent schema
 ---
 
@@ -47,7 +47,7 @@ No admin email or UID is stored in the repository. Access is granted by creating
 
 # Links
 
-- [Source summary](/sources/2026-11-07-gh-issue-3.md)
-- [Admin Dashboard](/concepts/admin-dashboard.md)
-- [Firebase Backend](/concepts/firebase-backend.md)
-- [Site Architecture](/concepts/site-architecture.md)
+- [Source summary](../sources/2026-11-07-gh-issue-3.md)
+- [Admin Dashboard](../concepts/admin-dashboard.md)
+- [Firebase Backend](../concepts/firebase-backend.md)
+- [Site Architecture](../concepts/site-architecture.md)

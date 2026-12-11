@@ -14,7 +14,7 @@ sources:
 
 # Summary
 
-The owner reviewed the gallery pages after phase 5 and listed four groups of issues. The raw file is the source; the mapping below is the implementation contract. The implementation is recorded in [Decision 0012](/decisions/0012-gallery-hover-titles-and-copy-guard.md).
+The owner reviewed the gallery pages after phase 5 and listed four groups of issues. The raw file is the source; the mapping below is the implementation contract. The implementation is recorded in [Decision 0012](../decisions/0012-gallery-hover-titles-and-copy-guard.md).
 
 # Request → implementation
 
@@ -31,8 +31,8 @@ The owner reviewed the gallery pages after phase 5 and listed four groups of iss
 # Analysis notes
 
 - The cursor bug has one root cause: `ProgressiveImage` set `cursor: default` on its wrapper, which hid the pointer from the link and button around it.
-- The owner asked for "a library" for copy protection. [AGENTS.md](/rules/agent-rules.md) forbids new dependencies without approval, so the change is native. The guard is deterrent-only because the photos are public CDN URLs. See the question in Decision 0012.
-- The always-visible cover title conflicts with the live-site parity in [Decision 0003](/decisions/0003-exact-look-and-feel.md); Decision 0012 records the owner's change as the new rule.
+- The owner asked for "a library" for copy protection. [AGENTS.md](../rules/agent-rules.md) forbids new dependencies without approval, so the change is native. The guard is deterrent-only because the photos are public CDN URLs. See the question in Decision 0012.
+- The always-visible cover title conflicts with the live-site parity in [Decision 0003](../decisions/0003-exact-look-and-feel.md); Decision 0012 records the owner's change as the new rule.
 
 # Verification
 
@@ -42,7 +42,7 @@ The owner reviewed the gallery pages after phase 5 and listed four groups of iss
 # Links
 
 - [Raw source](../../raw/2026-11-07-ui-improvement.md)
-- [Decision 0012 — Gallery hover titles and copy guard](/decisions/0012-gallery-hover-titles-and-copy-guard.md)
-- [Decision 0008 — Visual refinements](/decisions/0008-visual-refinements.md)
-- [Gallery System](/concepts/gallery-system.md)
-- [Design System](/concepts/design-system.md)
+- [Decision 0012 — Gallery hover titles and copy guard](../decisions/0012-gallery-hover-titles-and-copy-guard.md)
+- [Decision 0008 — Visual refinements](../decisions/0008-visual-refinements.md)
+- [Gallery System](../concepts/gallery-system.md)
+- [Design System](../concepts/design-system.md)

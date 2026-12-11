@@ -76,10 +76,10 @@ All Firestore access goes through `src/services/` (`galleries.service.ts`, `imag
 - Zustand over Redux for minimal boilerplate.
 - No middleware and no persistence — the theme resets on reload.
 - Theme is consumed through MUI `ThemeProvider` in `src/App.tsx`.
-- Public pages do not use the gallery store: `usePublicGalleries` keeps local state and dynamically imports the gallery and image services, so the public read path never blocks first paint ([Gallery System](/concepts/gallery-system.md)).
+- Public pages do not use the gallery store: `usePublicGalleries` keeps local state and dynamically imports the gallery and image services, so the public read path never blocks first paint ([Gallery System](gallery-system.md)).
 
 ## Related
 
-- [Tech Stack](/concepts/tech-stack.md)
-- [Firebase Backend](/concepts/firebase-backend.md)
-- [Admin Dashboard](/concepts/admin-dashboard.md)
+- [Tech Stack](tech-stack.md)
+- [Firebase Backend](firebase-backend.md)
+- [Admin Dashboard](admin-dashboard.md)

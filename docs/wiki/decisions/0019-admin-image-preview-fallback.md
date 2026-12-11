@@ -7,10 +7,10 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-11-18T00:00:00Z }
 sources:
   - id: image-preview-report
-    resource: /sources/2026-11-18-image-preview.md
+    resource: ../sources/2026-11-18-image-preview.md
     title: 2026-11-18 — Missing image preview for a GitHub-uploaded photo
   - id: decision-0018
-    resource: /decisions/0018-image-catalog-and-layout.md
+    resource: 0018-image-catalog-and-layout.md
     title: Master image catalog, GitHub discovery and per-gallery layout controls
 ---
 
@@ -18,7 +18,7 @@ sources:
 
 ## Context
 
-[Decision 0018](/decisions/0018-image-catalog-and-layout.md) made the admin discover files by reading `public/galleries/` through the GitHub contents API, while previews render the catalog path `/galleries/<file>` from whatever checkout or deployment is serving the app. Those two sources can disagree:
+[Decision 0018](0018-image-catalog-and-layout.md) made the admin discover files by reading `public/galleries/` through the GitHub contents API, while previews render the catalog path `/galleries/<file>` from whatever checkout or deployment is serving the app. Those two sources can disagree:
 
 - the file was uploaded to `development` while the owner works on another branch;
 - the file exists on GitHub but was not pulled into the local checkout;
@@ -56,7 +56,7 @@ Negative:
 
 ## Links
 
-- [Source summary](/sources/2026-11-18-image-preview.md)
-- [Photo Management](/concepts/photo-management.md)
-- [Admin Dashboard](/concepts/admin-dashboard.md)
-- [Decision 0018](/decisions/0018-image-catalog-and-layout.md)
+- [Source summary](../sources/2026-11-18-image-preview.md)
+- [Photo Management](../concepts/photo-management.md)
+- [Admin Dashboard](../concepts/admin-dashboard.md)
+- [Decision 0018](0018-image-catalog-and-layout.md)

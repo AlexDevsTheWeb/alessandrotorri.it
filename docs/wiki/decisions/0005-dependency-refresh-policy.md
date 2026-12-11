@@ -36,7 +36,7 @@ Issue #1 is the dependency gate before the public site rebuild. `npm outdated` l
 
 # Links
 
-- [Source summary](/sources/2026-10-29-gh-issue-1.md)
-- [Tech Stack](/concepts/tech-stack.md)
+- [Source summary](../sources/2026-10-29-gh-issue-1.md)
+- [Tech Stack](../concepts/tech-stack.md)
 - [Issue #5 — grpc advisory](https://github.com/AlexDevsTheWeb/alessandrotorri.it/issues/5)
 - [Issue #6 — dependency majors](https://github.com/AlexDevsTheWeb/alessandrotorri.it/issues/6)

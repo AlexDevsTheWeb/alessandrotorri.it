@@ -7,7 +7,7 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-11-19T00:00:00Z }
 sources:
   - id: decision-0024
-    resource: /decisions/0024-featured-layout-logotype-admin-cleanup.md
+    resource: ../decisions/0024-featured-layout-logotype-admin-cleanup.md
     title: Compact featured layout, serif logotype and one gallery edit path
 ---
 
@@ -29,7 +29,7 @@ sources:
 
 ## Outcome
 
-[Decision 0024](/decisions/0024-featured-layout-logotype-admin-cleanup.md):
+[Decision 0024](../decisions/0024-featured-layout-logotype-admin-cleanup.md):
 
 - one featured gallery → full-width banner capped at 240/320/420 px (xs/sm/md), `object-fit: cover`;
 - two or more featured galleries → half-width pair using the gallery ratio;

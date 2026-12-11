@@ -31,7 +31,7 @@ Phase 4 originally specified a single-column collection feed with a caption belo
 5. The caption remains available in the lightbox for touch users and as the accessible button label.
 6. The lightbox behavior from phase 4 is unchanged.
 
-This supersedes the single-column/caption-below part of the phase 4 plan and refines the visual behavior in [Decision 0008](/decisions/0008-visual-refinements.md).
+This supersedes the single-column/caption-below part of the phase 4 plan and refines the visual behavior in [Decision 0008](0008-visual-refinements.md).
 
 # Consequences
 
@@ -43,8 +43,8 @@ This supersedes the single-column/caption-below part of the phase 4 plan and ref
 
 # Links
 
-- [Source summary](/sources/2026-10-29-gh-issue-2.md)
-- [Gallery System](/concepts/gallery-system.md)
-- [Design System](/concepts/design-system.md)
-- [Rebuild Plan](/rebuild-plan.md)
-- [Decision 0008 — Visual refinements](/decisions/0008-visual-refinements.md)
+- [Source summary](../sources/2026-10-29-gh-issue-2.md)
+- [Gallery System](../concepts/gallery-system.md)
+- [Design System](../concepts/design-system.md)
+- [Rebuild Plan](../rebuild-plan.md)
+- [Decision 0008 — Visual refinements](0008-visual-refinements.md)

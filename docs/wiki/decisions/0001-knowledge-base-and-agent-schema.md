@@ -18,7 +18,7 @@ sources:
 ---
 
 > [!NOTE] OKF version
-> This record adopted OKF v0.2. [Decision 0027](/decisions/0027-adopt-okf-v0-3.md) moves the bundle to v0.3; the rest of this record still applies.
+> This record adopted OKF v0.2. [Decision 0027](0027-adopt-okf-v0-3.md) moves the bundle to v0.3; the rest of this record still applies.
 
 # Context
 
@@ -30,7 +30,7 @@ The owner wants documentation that is usable by humans and by every agentic tool
 2. `docs/raw/` is read-only. Agents never edit it.
 3. The schema is the repository-root `AGENTS.md`. `CLAUDE.md` and `GEMINI.md` are pointers, not rule copies.
 4. The bundle targets OKF v0.2: `type` frontmatter on every concept, reserved `index.md`/`log.md`, bundle-relative links, `draft | stable | deprecated` lifecycle. `docs/raw/` sits outside the bundle and is intentionally frontmatter-free; references to it use `../../raw/...`.
-5. Every change runs [The Usual Loop](/rules/workflow.md), which requires a source summary, concept updates, index update, and a log entry in the same PR.
+5. Every change runs [The Usual Loop](../rules/workflow.md), which requires a source summary, concept updates, index update, and a log entry in the same PR.
 6. Reusable agent behavior lives in `.agents/skills/` (discovered by OpenCode and Pi); `.claude/skills/usual-loop` symlinks the canonical skill for Claude Code.
 
 # Consequences
@@ -44,6 +44,6 @@ The owner wants documentation that is usable by humans and by every agentic tool
 # Links
 
 - [AGENTS.md](https://github.com/AlexDevsTheWeb/alessandrotorri.it/blob/development/AGENTS.md)
-- [The Usual Loop](/rules/workflow.md)
+- [The Usual Loop](../rules/workflow.md)
 - [Docs audit 2026-10-29](../../raw/reviews/2026-10-29-docs-audit.md)
-- [Source summary](/sources/2026-10-29-rebuild.md)
+- [Source summary](../sources/2026-10-29-rebuild.md)

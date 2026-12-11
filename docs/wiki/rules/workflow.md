@@ -24,7 +24,7 @@ This is the operating procedure for changes in this repository. `AGENTS.md` is t
 
 ## 0. Orient
 
-Read `AGENTS.md`, [the bundle index](/index.md), [the overview](/overview.md), [the Rebuild Plan](/rebuild-plan.md), and the [rules](/rules/index.md). Check `git status` and the branch. Treat uncommitted work as someone else's until proven otherwise.
+Read `AGENTS.md`, [the bundle index](../index.md), [the overview](../overview.md), [the Rebuild Plan](../rebuild-plan.md), and the [rules](index.md). Check `git status` and the branch. Treat uncommitted work as someone else's until proven otherwise.
 
 ## 1. Read
 
@@ -44,7 +44,7 @@ Write down, before coding:
 
 ## 3. Plan
 
-Update [the Rebuild Plan](/rebuild-plan.md) or create a [decision record](/decisions/index.md). State scope, out-of-scope, files, verification, and risks. Split large work into a foundation PR plus tracked GitHub issues.
+Update [the Rebuild Plan](../rebuild-plan.md) or create a [decision record](../decisions/index.md). State scope, out-of-scope, files, verification, and risks. Split large work into a foundation PR plus tracked GitHub issues.
 
 ## 4. Implement
 
@@ -56,13 +56,13 @@ Update [the Rebuild Plan](/rebuild-plan.md) or create a [decision record](/decis
 
 ## 5. Update the wiki
 
-- New raw source → a [source summary](/sources/index.md) named `YYYY-MM-DD-slug.md` with `sources[].resource: ../../raw/<file>`.
-- New GitHub issue → a [source summary](/sources/index.md) named `YYYY-MM-DD-gh-issue-<n>.md` with `sources[].resource: https://github.com/.../issues/<n>`.
+- New raw source → a [source summary](../sources/index.md) named `YYYY-MM-DD-slug.md` with `sources[].resource: ../../raw/<file>`.
+- New GitHub issue → a [source summary](../sources/index.md) named `YYYY-MM-DD-gh-issue-<n>.md` with `sources[].resource: https://github.com/.../issues/<n>`.
 - Update every concept the change touches.
-- Update the section `index.md` and the root [bundle index](/index.md); append to [the log](/log.md).
+- Update the section `index.md` and the root [bundle index](../index.md); append to [the log](../log.md).
 - Record decisions in `/decisions/` and link them from the index.
 - Write audits and implementation reports to `docs/raw/reviews/` and link them from the bundle (decision 0028).
-- Keep frontmatter valid (OKF v0.3) and links bundle-relative, except the documented relative cross-layer paths.
+- Keep frontmatter valid (OKF v0.3) and links file-relative, never root-absolute (`/sources/...`); the cross-layer `../../raw/` and `../../wiki/` paths are the documented exceptions.
 
 ## 6. Open the draft PR
 
@@ -95,7 +95,7 @@ docs/
 ## Definition of done
 
 - [ ] Analysis and plan are written.
-- [ ] Implementation is complete; lint and build are green.
+- [ ] Implementation is complete; lint, docs lint and build are green.
 - [ ] Source summary (raw file or issue) and touched concepts are updated.
 - [ ] `docs/wiki/index.md`, the section index, and `docs/wiki/log.md` are updated.
 - [ ] Decisions are recorded.
@@ -103,9 +103,9 @@ docs/
 
 ## Related
 
-- [Agent Rules](/rules/agent-rules.md)
-- [Git Conventions](/rules/git-conventions.md)
-- [Code Style](/rules/code-style.md)
-- [Rebuild Plan](/rebuild-plan.md)
-- [Decision 0001 — Knowledge base and agent schema](/decisions/0001-knowledge-base-and-agent-schema.md)
-- [Decision 0004 — Wiki layout under docs/wiki](/decisions/0004-wiki-layout.md)
+- [Agent Rules](agent-rules.md)
+- [Git Conventions](git-conventions.md)
+- [Code Style](code-style.md)
+- [Rebuild Plan](../rebuild-plan.md)
+- [Decision 0001 — Knowledge base and agent schema](../decisions/0001-knowledge-base-and-agent-schema.md)
+- [Decision 0004 — Wiki layout under docs/wiki](../decisions/0004-wiki-layout.md)

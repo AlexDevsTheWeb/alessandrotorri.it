@@ -10,7 +10,7 @@ sources:
     resource: ../../raw/2026-11-16-firestore-check.md
     title: Firestore check request (raw, immutable)
   - id: decision-0016
-    resource: /decisions/0016-gallery-management.md
+    resource: 0016-gallery-management.md
     title: Manage galleries in Firestore with static repository images
 ---
 
@@ -18,7 +18,7 @@ sources:
 
 ## Context
 
-Creating or saving a gallery returned `Missing or insufficient permissions`. The client only surfaced the raw Firebase message, so a missing `admins/{uid}` document and an undeployed ruleset looked identical. An emulator run with the exact application payload showed that the payload satisfies `isValidGallery()` and that the write succeeds once `admins/{uid}` exists ([source summary](/sources/2026-11-16-firestore-check.md)).
+Creating or saving a gallery returned `Missing or insufficient permissions`. The client only surfaced the raw Firebase message, so a missing `admins/{uid}` document and an undeployed ruleset looked identical. An emulator run with the exact application payload showed that the payload satisfies `isValidGallery()` and that the write succeeds once `admins/{uid}` exists ([source summary](../sources/2026-11-16-firestore-check.md)).
 
 ## Decision
 
@@ -49,7 +49,7 @@ Negative:
 
 ## Links
 
-- [Firestore permissions playbook](/rules/firestore-permissions.md)
-- [Source summary](/sources/2026-11-16-firestore-check.md)
-- [Decision 0016](/decisions/0016-gallery-management.md)
-- [Firebase Backend](/concepts/firebase-backend.md)
+- [Firestore permissions playbook](../rules/firestore-permissions.md)
+- [Source summary](../sources/2026-11-16-firestore-check.md)
+- [Decision 0016](0016-gallery-management.md)
+- [Firebase Backend](../concepts/firebase-backend.md)

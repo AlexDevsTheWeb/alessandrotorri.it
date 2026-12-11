@@ -7,7 +7,7 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-10-30T00:00:00Z }
 sources:
   - id: decision-0011
-    resource: /decisions/0011-seo-and-route-loading.md
+    resource: ../decisions/0011-seo-and-route-loading.md
     title: SEO, metadata, and route loading without new dependencies
 ---
 
@@ -53,7 +53,7 @@ Collection pages use the collection cover as OG image and a description with the
 
 ## Related
 
-- [Decision 0011 — SEO and route loading](/decisions/0011-seo-and-route-loading.md)
-- [Site Architecture](/concepts/site-architecture.md)
-- [Tech Stack](/concepts/tech-stack.md)
-- [Rebuild Plan](/rebuild-plan.md)
+- [Decision 0011 — SEO and route loading](../decisions/0011-seo-and-route-loading.md)
+- [Site Architecture](site-architecture.md)
+- [Tech Stack](tech-stack.md)
+- [Rebuild Plan](../rebuild-plan.md)

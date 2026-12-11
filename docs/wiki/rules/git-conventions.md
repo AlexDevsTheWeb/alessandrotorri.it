@@ -51,6 +51,6 @@ chore: remove Firebase Studio workspace files
 - Open as **draft** while work is in progress; mark ready only after verification.
 - Target `development`.
 - Fill `.github/PULL_REQUEST_TEMPLATE.md`; link issues.
-- Include code **and** the wiki/log updates in the same PR (see [The Usual Loop](/rules/workflow.md)).
+- Include code **and** the wiki/log updates in the same PR (see [The Usual Loop](workflow.md)).
 - `npm run lint` and `npm run build` must pass; CI runs both.
 - Review the full diff before requesting merge.

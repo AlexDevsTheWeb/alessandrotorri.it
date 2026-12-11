@@ -10,7 +10,7 @@ sources:
     resource: ../../raw/2026-11-16-firestore-check.md
     title: Firestore check request (raw, immutable)
   - id: decision-0017
-    resource: /decisions/0017-firestore-permission-diagnostics.md
+    resource: ../decisions/0017-firestore-permission-diagnostics.md
     title: Diagnose Firestore permission failures in the client
 ---
 
@@ -46,7 +46,7 @@ firebase deploy --only firestore:rules --project alessandrotorri-it
 
 Notes:
 
-- `storage.rules` no longer exists ([Decision 0016](/decisions/0016-gallery-management.md)); do not pass `storage` to `--only`.
+- `storage.rules` no longer exists ([Decision 0016](../decisions/0016-gallery-management.md)); do not pass `storage` to `--only`.
 - The repository has no `.firebaserc`, so `--project alessandrotorri-it` is required.
 - firebase-tools 14+ requires Java 21. If the machine has an older JDK, use `firebase-tools@13`.
 
@@ -92,12 +92,12 @@ npx firebase-tools@13 emulators:start --only firestore,auth --project demo-check
 
 ## Do not relax the rules
 
-A denial is a signal that the environment is wrong, not that validation is too strict. Weakening `isAdmin()` would let any authenticated Google account write galleries; weakening `isValidGallery()` would let malformed documents break the public feed. Fix the environment instead ([Decision 0017](/decisions/0017-firestore-permission-diagnostics.md)).
+A denial is a signal that the environment is wrong, not that validation is too strict. Weakening `isAdmin()` would let any authenticated Google account write galleries; weakening `isValidGallery()` would let malformed documents break the public feed. Fix the environment instead ([Decision 0017](../decisions/0017-firestore-permission-diagnostics.md)).
 
 ## Related
 
-- [Firebase Backend](/concepts/firebase-backend.md)
-- [Admin Dashboard](/concepts/admin-dashboard.md)
-- [Source summary — Firestore check](/sources/2026-11-16-firestore-check.md)
-- [Decision 0016 — Gallery management](/decisions/0016-gallery-management.md)
+- [Firebase Backend](../concepts/firebase-backend.md)
+- [Admin Dashboard](../concepts/admin-dashboard.md)
+- [Source summary — Firestore check](../sources/2026-11-16-firestore-check.md)
+- [Decision 0016 — Gallery management](../decisions/0016-gallery-management.md)
 - [Issue #3 — admin protection and rules](https://github.com/AlexDevsTheWeb/alessandrotorri.it/issues/3)

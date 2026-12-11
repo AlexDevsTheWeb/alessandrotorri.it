@@ -10,18 +10,18 @@ sources:
     resource: ../../raw/2026-11-16-admin-galleries.md
     title: Admin galleries specification (raw, immutable)
   - id: decision-0014
-    resource: /decisions/0014-admin-route-protection.md
+    resource: 0014-admin-route-protection.md
     title: Protect admin routes and gate data with an admins allowlist
 ---
 
 # 0016 — Manage galleries in Firestore with static repository images
 
 > [!NOTE] Partly superseded
-> The embedded `images` array described here was replaced on 2026-11-17 by the master `images` catalog and gallery `imageIds` ([Decision 0018](/decisions/0018-image-catalog-and-layout.md)). The static-asset strategy, the removal of Firebase Storage and the public fallback still stand.
+> The embedded `images` array described here was replaced on 2026-11-17 by the master `images` catalog and gallery `imageIds` ([Decision 0018](0018-image-catalog-and-layout.md)). The static-asset strategy, the removal of Firebase Storage and the public fallback still stand.
 
 ## Context
 
-The administrator section was written against a flat Firestore `images` collection plus Firebase Storage uploads. The public site meanwhile reads a static Adobe CDN dataset, so the admin managed data nobody displayed. Storage also brings Blaze billing, an upload pipeline we do not need for ~100 photos, and an egress cost that [Photo Storage and Backend Options](/concepts/photo-storage-options.md) flagged as Firebase's weak point.
+The administrator section was written against a flat Firestore `images` collection plus Firebase Storage uploads. The public site meanwhile reads a static Adobe CDN dataset, so the admin managed data nobody displayed. Storage also brings Blaze billing, an upload pipeline we do not need for ~100 photos, and an egress cost that [Photo Storage and Backend Options](../concepts/photo-storage-options.md) flagged as Firebase's weak point.
 
 The owner's 2026-11-16 specification asks for **complete dynamic gallery management**: gallery CRUD, gallery ordering, image assignment with title/alt, live preview and image reordering, with optimized files stored directly in `public/galleries/` and deployed by the static host.
 
@@ -59,9 +59,9 @@ Negative:
 
 ## Relationship to earlier decisions
 
-- [Decision 0014](/decisions/0014-admin-route-protection.md) stays in force for route protection and the `admins/{uid}` allowlist. Its **Storage-rule and `images`-collection parts are superseded** by this decision.
-- The static CDN dataset remains as the fallback content path; see [Gallery System](/concepts/gallery-system.md).
-- The backend question in [Photo Storage and Backend Options](/concepts/photo-storage-options.md) is partially answered: image bytes no longer need a cloud bucket. Firestore 13 (issue #21) still depends on the remaining Firestore choice.
+- [Decision 0014](0014-admin-route-protection.md) stays in force for route protection and the `admins/{uid}` allowlist. Its **Storage-rule and `images`-collection parts are superseded** by this decision.
+- The static CDN dataset remains as the fallback content path; see [Gallery System](../concepts/gallery-system.md).
+- The backend question in [Photo Storage and Backend Options](../concepts/photo-storage-options.md) is partially answered: image bytes no longer need a cloud bucket. Firestore 13 (issue #21) still depends on the remaining Firestore choice.
 
 ## Verification
 
@@ -70,7 +70,7 @@ Negative:
 
 ## Links
 
-- [Source summary — 2026-11-16 admin galleries](/sources/2026-11-16-admin-galleries.md)
-- [Admin Dashboard](/concepts/admin-dashboard.md)
-- [Firebase Backend](/concepts/firebase-backend.md)
-- [Photo Management](/concepts/photo-management.md)
+- [Source summary — 2026-11-16 admin galleries](../sources/2026-11-16-admin-galleries.md)
+- [Admin Dashboard](../concepts/admin-dashboard.md)
+- [Firebase Backend](../concepts/firebase-backend.md)
+- [Photo Management](../concepts/photo-management.md)

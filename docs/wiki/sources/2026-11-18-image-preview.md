@@ -10,7 +10,7 @@ sources:
     resource: https://github.com/AlexDevsTheWeb/alessandrotorri.it/blob/development/public/galleries/Screenshot%202026-11-17%20alle%2016.30.20.png
     title: Uploaded photo in public/galleries/ on development
   - id: decision-0019
-    resource: /decisions/0019-admin-image-preview-fallback.md
+    resource: ../decisions/0019-admin-image-preview-fallback.md
     title: Admin previews fall back to the GitHub raw URL
 ---
 
@@ -41,4 +41,4 @@ The admin says "Sorgente: AlexDevsTheWeb/alessandrotorri.it · ramo development"
 
 ## Outcome
 
-[Decision 0019](/decisions/0019-admin-image-preview-fallback.md) adds a shared `RepositoryImage` component with a one-shot fallback to the GitHub raw URL, and `CatalogEntry.remoteUrl` carries the remote source. See [Photo Management](/concepts/photo-management.md) and [Admin Dashboard](/concepts/admin-dashboard.md).
+[Decision 0019](../decisions/0019-admin-image-preview-fallback.md) adds a shared `RepositoryImage` component with a one-shot fallback to the GitHub raw URL, and `CatalogEntry.remoteUrl` carries the remote source. See [Photo Management](../concepts/photo-management.md) and [Admin Dashboard](../concepts/admin-dashboard.md).
