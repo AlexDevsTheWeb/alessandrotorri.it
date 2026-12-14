@@ -3,8 +3,8 @@ id: GOAL-0001
 title: Adopt oxlint and upgrade to TypeScript 7
 status: ready
 risk_tier: auto
-source_sha256: 7c313e396601aebdf613e19c9d5fd54c3789f60e4bea3d7e6f13a74a2fae45fc
 prerequisites: []
+source_sha256: 7c313e396601aebdf613e19c9d5fd54c3789f60e4bea3d7e6f13a74a2fae45fc
 okf_targets:
     - decisions/0015-dependency-majors-batch.md
 ---
@@ -21,7 +21,7 @@ Replace eslint with oxlint to resolve compatibility blockers with TypeScript 7.x
 - [ ] Install and configure `oxlint` for linting.
 - [ ] Upgrade TypeScript to version 7.x in `package.json`.
 - [ ] Ensure `npm run lint` and `npm run build` both exit with status 0.
-- [ ] Update documentation decision record in `docs/wiki/decisions/0015-dependency-majors-batch.md`.
+- [ ] Update decision record in `docs/wiki/decisions/0015-dependency-majors-batch.md` adding a short entry that documents the oxlint adoption and TypeScript 7 upgrade.
 
 ## 3. Rollback Plan
 
