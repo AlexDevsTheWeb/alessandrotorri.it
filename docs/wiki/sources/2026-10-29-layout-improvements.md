@@ -7,7 +7,7 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-10-29T00:00:00Z }
 sources:
   - id: raw-layout
-    resource: ../../raw/2026-10-29-layout-improvements.md
+    resource: docs/raw/2026-10-29-layout-improvements.md
     title: UI improvements after first rebuild (raw, immutable)
     author: human:alessandrotorri
 ---
@@ -49,7 +49,7 @@ After the first public rebuild the owner listed layout and visual issues. This l
 
 # Links
 
-- [Raw source](../../raw/2026-10-29-layout-improvements.md)
+- Raw source (`docs/raw/2026-10-29-layout-improvements.md`)
 - [Pull request #10](https://github.com/AlexDevsTheWeb/alessandrotorri.it/pull/10)
 - [Decision 0008 — Visual refinements](../decisions/0008-visual-refinements.md)
 - [Design System](../concepts/design-system.md)

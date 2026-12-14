@@ -13,7 +13,7 @@ sources:
     resource: ../decisions/0008-visual-refinements.md
     title: Visual refinements after the first rebuild
   - id: raw-layout
-    resource: ../../raw/2026-10-29-layout-improvements.md
+    resource: docs/raw/2026-10-29-layout-improvements.md
     title: UI improvements after first rebuild (raw, immutable)
 ---
 

@@ -7,7 +7,7 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-11-16T00:00:00Z }
 sources:
   - id: raw-firestore-check
-    resource: ../../raw/2026-11-16-firestore-check.md
+    resource: docs/raw/2026-11-16-firestore-check.md
     title: Firestore check request (raw, immutable)
     author: human:alessandrotorri
 ---
@@ -57,7 +57,7 @@ Before this change the UI surfaced only the raw Firebase message, so both cases 
 
 # Links
 
-- [Raw source](../../raw/2026-11-16-firestore-check.md)
+- Raw source (`docs/raw/2026-11-16-firestore-check.md`)
 - [Firestore permissions playbook](../rules/firestore-permissions.md)
 - [Decision 0017 — Firestore permission diagnostics](../decisions/0017-firestore-permission-diagnostics.md)
 - [Admin Dashboard](../concepts/admin-dashboard.md)

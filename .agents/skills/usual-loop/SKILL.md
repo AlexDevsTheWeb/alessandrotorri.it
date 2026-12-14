@@ -61,13 +61,13 @@ Write the plan before coding:
 
 The wiki is `docs/wiki/`; `docs/raw/` is the immutable source layer.
 
-- New raw source → `docs/wiki/sources/YYYY-MM-DD-slug.md` (`type: Source Summary`) with `sources[].resource: ../../raw/<file>`.
+- New raw source → `docs/wiki/sources/YYYY-MM-DD-slug.md` (`type: Source Summary`) with `sources[].resource: docs/raw/<file>`.
 - New GitHub issue → `docs/wiki/sources/YYYY-MM-DD-gh-issue-<n>.md` with `sources[].resource: https://github.com/.../issues/<n>`.
 - Update every concept the change touches.
 - Add `> [!WARNING]` for contradictions and `> [!QUESTION]` for unresolved items.
 - New decision → `docs/wiki/decisions/NNNN-slug.md` + `docs/wiki/decisions/index.md`.
 - Update `docs/wiki/index.md`, the relevant section `index.md`, and append to `docs/wiki/log.md`.
-- Keep `status` to `draft | stable | deprecated`; use bundle-relative links, except the documented `../../raw/` references.
+- Keep `status` to `draft | stable | deprecated`; use bundle-relative links and never climb out of `docs/wiki/` with `..` — raw sources and `AGENTS.md` are repo-relative code paths (decision 0030).
 
 ### Keep the wiki organized
 

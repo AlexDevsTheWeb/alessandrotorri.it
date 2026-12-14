@@ -27,7 +27,7 @@ The directory tree supplies the only implicit parent/child structure; links are 
 | [Overview](../overview.md) | synthesizes | [Rebuild Plan](../rebuild-plan.md), [Decisions](../decisions/index.md), [Concepts](../concepts/index.md), [Rules](../rules/index.md) |
 | [Rebuild Plan](../rebuild-plan.md) | is planned by | [Decision 0025](../decisions/0025-release-v1-and-ci-cd.md), [Decision 0026](../decisions/0026-firebase-credentials-and-workflow-consolidation.md) |
 | [Source summaries](../sources/index.md) | feed | [Concepts](../concepts/index.md), [Decisions](../decisions/index.md) |
-| [Reviews](../../raw/reviews/index.md) | audit | [Rebuild Plan](../rebuild-plan.md), [Concepts](../concepts/index.md) |
+| Reviews (`docs/raw/reviews/index.md`) | audit | [Rebuild Plan](../rebuild-plan.md), [Concepts](../concepts/index.md) |
 
 ## Convention
 

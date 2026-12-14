@@ -8,7 +8,7 @@ status: deprecated
 superseded_by: ../rebuild-plan.md
 sources:
   - id: raw-blueprint
-    resource: ../../raw/2026-03-03-blueprint.md
+    resource: docs/raw/2026-03-03-blueprint.md
     title: Photography Portfolio Project Blueprint (raw, immutable)
 ---
 

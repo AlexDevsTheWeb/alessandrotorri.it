@@ -11,7 +11,7 @@ sources:
     title: "Issue #2 — complete public site rebuild (phases 3-5)"
     author: human:alessandrotorri
   - id: raw-rebuild
-    resource: ../../raw/2026-10-29-rebuild.md
+    resource: docs/raw/2026-10-29-rebuild.md
     title: Personal Website Rebuild (raw, immutable)
 ---
 

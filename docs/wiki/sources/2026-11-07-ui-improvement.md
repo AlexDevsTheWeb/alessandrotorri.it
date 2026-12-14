@@ -7,7 +7,7 @@ status: stable
 generated: { by: opencode-go/claude-haiku-5-5, at: 2026-11-07T00:00:00Z }
 sources:
   - id: raw-ui-improvement
-    resource: ../../raw/2026-11-07-ui-improvement.md
+    resource: docs/raw/2026-11-07-ui-improvement.md
     title: Layout improvements (raw, immutable)
     author: human:alessandrotorri
 ---
@@ -41,7 +41,7 @@ The owner reviewed the gallery pages after phase 5 and listed four groups of iss
 
 # Links
 
-- [Raw source](../../raw/2026-11-07-ui-improvement.md)
+- Raw source (`docs/raw/2026-11-07-ui-improvement.md`)
 - [Decision 0012 — Gallery hover titles and copy guard](../decisions/0012-gallery-hover-titles-and-copy-guard.md)
 - [Decision 0008 — Visual refinements](../decisions/0008-visual-refinements.md)
 - [Gallery System](../concepts/gallery-system.md)

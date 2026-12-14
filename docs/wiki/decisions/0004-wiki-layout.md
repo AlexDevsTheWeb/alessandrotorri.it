@@ -7,13 +7,16 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-10-29T00:00:00Z }
 sources:
   - id: raw-rebuild
-    resource: ../../raw/2026-10-29-rebuild.md
+    resource: docs/raw/2026-10-29-rebuild.md
     title: Personal Website Rebuild (raw, immutable)
 ---
 
+> [!NOTE] Cross-layer paths
+> The `../../raw/<file>` form recorded below is historical. Since [decision 0030](0030-wiki-self-contained-links.md), nothing inside `docs/wiki/` climbs out of the bundle with `..`; raw sources are repo-relative code paths (`docs/raw/<file>`), not links.
+
 # Context
 
-The first foundation pass put the OKF bundle at the root of `docs/`, with `docs/raw/` nested inside it. That mixed the two llm-wiki layers and made it unclear which files were sources and which were generated knowledge. The owner wants the wiki to be a folder named `wiki` under `docs/`, a sibling of `raw/`, and wants the wiki kept organized as the project grows.
+The first foundation pass put the OKF bundle at the root of `docs/`, with `docs/raw/` nested inside it.That mixed the two llm-wiki layers and made it unclear which files were sources and which were generated knowledge. The owner wants the wiki to be a folder named `wiki` under `docs/`, a sibling of `raw/`, and wants the wiki kept organized as the project grows.
 
 The loop also needs to accept **GitHub issues** as inputs, not only files dropped in `docs/raw/`.
 

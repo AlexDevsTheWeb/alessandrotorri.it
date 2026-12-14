@@ -49,6 +49,7 @@ OKF v0.3 knowledge bundle for the alessandrotorri.it photography portfolio. It c
 ## Decisions
 
 * [Decision index](decisions/index.md) - All decisions, newest first.
+* [0030 — Keep every wiki link inside the bundle](decisions/0030-wiki-self-contained-links.md) - Nothing in `docs/wiki/` climbs out with `..`; raw sources and `AGENTS.md` are repo-relative code paths.
 * [0029 — Use file-relative links in the wiki](decisions/0029-relative-wiki-links.md) - Root-absolute links break path-resolving linters; use file-relative targets and enforce them with `npm run lint:docs`.
 * [0028 — Keep review reports under docs/raw/reviews](decisions/0028-reviews-in-raw-layer.md) - One canonical copy of each audit report in the raw layer; the wiki links to it instead of duplicating a reviews section.
 * [0027 — Adopt OKF v0.3](decisions/0027-adopt-okf-v0-3.md) - Current bundle metadata, path resolution, status vocabulary and deprecation fields.
@@ -104,14 +105,14 @@ OKF v0.3 knowledge bundle for the alessandrotorri.it photography portfolio. It c
 
 ## Reviews
 
-Audit reports live in the raw layer at [`docs/raw/reviews/`](../raw/reviews/index.md) (decision 0028); the bundle links to them rather than keeping a second copy.
+Audit reports live in the raw layer, catalogued in `docs/raw/reviews/index.md` (decision 0028); the bundle points at them by path rather than keeping a second copy.
 
-* [2026-12-11 — OKF v0.3 and llm-wiki compliance audit](../raw/reviews/2026-12-11-okf-compliance-audit.md) - Restored deleted bundle pages, moved reviews to the raw layer, migrated to OKF v0.3, verified structure and links.
-* [2026-11-19 — v1.0.0 release report](../raw/reviews/2026-11-19-v1.0.0-release.md) - Delivered capabilities, release mechanics, verification, contradictions and post-merge checklist.
-* [Image catalog and layout implementation report — 2026-11-17](../raw/reviews/2026-11-17-image-catalog-implementation.md) - Delivered scope, verification evidence, deviations, risks and follow-ups.
-* [Admin galleries implementation report — 2026-11-16](../raw/reviews/2026-11-16-admin-galleries-implementation.md) - Delivered scope, verification evidence, deviations, risks and follow-ups.
-* [Open items and library review — 2026-11-07](../raw/reviews/2026-11-07-open-items.md) - Disposition of every open item, library status, accepted risks.
-* [Docs and baseline audit — 2026-10-29](../raw/reviews/2026-10-29-docs-audit.md) - Keep/update/archive verdicts and baseline fix.
+* 2026-12-11 — OKF v0.3 and llm-wiki compliance audit (`docs/raw/reviews/2026-12-11-okf-compliance-audit.md`) - Restored deleted bundle pages, moved reviews to the raw layer, migrated to OKF v0.3, verified structure and links.
+* 2026-11-19 — v1.0.0 release report (`docs/raw/reviews/2026-11-19-v1.0.0-release.md`) - Delivered capabilities, release mechanics, verification, contradictions and post-merge checklist.
+* Image catalog and layout implementation report — 2026-11-17 (`docs/raw/reviews/2026-11-17-image-catalog-implementation.md`) - Delivered scope, verification evidence, deviations, risks and follow-ups.
+* Admin galleries implementation report — 2026-11-16 (`docs/raw/reviews/2026-11-16-admin-galleries-implementation.md`) - Delivered scope, verification evidence, deviations, risks and follow-ups.
+* Open items and library review — 2026-11-07 (`docs/raw/reviews/2026-11-07-open-items.md`) - Disposition of every open item, library status, accepted risks.
+* Docs and baseline audit — 2026-10-29 (`docs/raw/reviews/2026-10-29-docs-audit.md`) - Keep/update/archive verdicts and baseline fix.
 
 ## Relations
 

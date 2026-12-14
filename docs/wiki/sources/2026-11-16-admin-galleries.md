@@ -7,7 +7,7 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-11-16T00:00:00Z }
 sources:
   - id: raw-admin-galleries
-    resource: ../../raw/2026-11-16-admin-galleries.md
+    resource: docs/raw/2026-11-16-admin-galleries.md
     title: Task specification for OpenCode — PR #23 review and dynamic gallery management (raw, immutable)
     author: human:alessandrotorri
 ---
@@ -62,8 +62,8 @@ The owner asks for two things: assess PR #23 before starting new work, and repla
 
 # Links
 
-- [Raw source](../../raw/2026-11-16-admin-galleries.md)
-- [Implementation report](../../raw/reviews/2026-11-16-admin-galleries-implementation.md)
+- Raw source (`docs/raw/2026-11-16-admin-galleries.md`)
+- Implementation report (`docs/raw/reviews/2026-11-16-admin-galleries-implementation.md`)
 - [Decision 0016 — Manage galleries in Firestore with static repository images](../decisions/0016-gallery-management.md)
 - [Admin Dashboard](../concepts/admin-dashboard.md)
 - [Gallery System](../concepts/gallery-system.md)

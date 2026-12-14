@@ -7,7 +7,7 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-10-29T00:00:00Z }
 sources:
   - id: raw-rebuild
-    resource: ../../raw/2026-10-29-rebuild.md
+    resource: docs/raw/2026-10-29-rebuild.md
     title: Personal Website Rebuild (raw, immutable)
 ---
 
@@ -56,13 +56,13 @@ Update [the Rebuild Plan](../rebuild-plan.md) or create a [decision record](../d
 
 ## 5. Update the wiki
 
-- New raw source → a [source summary](../sources/index.md) named `YYYY-MM-DD-slug.md` with `sources[].resource: ../../raw/<file>`.
+- New raw source → a [source summary](../sources/index.md) named `YYYY-MM-DD-slug.md` with `sources[].resource: docs/raw/<file>`.
 - New GitHub issue → a [source summary](../sources/index.md) named `YYYY-MM-DD-gh-issue-<n>.md` with `sources[].resource: https://github.com/.../issues/<n>`.
 - Update every concept the change touches.
 - Update the section `index.md` and the root [bundle index](../index.md); append to [the log](../log.md).
 - Record decisions in `/decisions/` and link them from the index.
 - Write audits and implementation reports to `docs/raw/reviews/` and link them from the bundle (decision 0028).
-- Keep frontmatter valid (OKF v0.3) and links file-relative, never root-absolute (`/sources/...`); the cross-layer `../../raw/` and `../../wiki/` paths are the documented exceptions.
+- Keep frontmatter valid (OKF v0.3) and links file-relative, never root-absolute (`/sources/...`). Nothing inside `docs/wiki/` climbs out of the bundle with `..`: raw sources, reports and `AGENTS.md` are referenced as repo-relative code paths (`docs/raw/reviews/<file>`, `docs/raw/<file>`, `AGENTS.md`), never as hyperlinks (decision 0030). Reports under `docs/raw/reviews/` still link back with `../../wiki/...`.
 
 ## 6. Open the draft PR
 

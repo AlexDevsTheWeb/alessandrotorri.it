@@ -7,7 +7,7 @@ status: stable
 generated: { by: opencode-go/claude-haiku-5-5, at: 2026-11-07T00:00:00Z }
 sources:
   - id: raw-ui-improvement
-    resource: ../../raw/2026-11-07-ui-improvement.md
+    resource: docs/raw/2026-11-07-ui-improvement.md
     title: Layout improvements (raw, immutable)
     author: human:alessandrotorri
   - id: decision-0008

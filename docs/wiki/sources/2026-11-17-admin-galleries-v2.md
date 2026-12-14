@@ -7,7 +7,7 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-11-17T00:00:00Z }
 sources:
   - id: raw-admin-galleries-v2
-    resource: ../../raw/2026-11-17-admin-galleries-v2.md
+    resource: docs/raw/2026-11-17-admin-galleries-v2.md
     title: Admin galleries v2 — image catalog, GitHub sync and layout system (raw, immutable)
   - id: decision-0018
     resource: ../decisions/0018-image-catalog-and-layout.md
@@ -58,6 +58,6 @@ The 2026-11-16 gallery admin is extended into a photo-first workflow:
 ## Links
 
 - [Decision 0018](../decisions/0018-image-catalog-and-layout.md)
-- [Implementation report](../../raw/reviews/2026-11-17-image-catalog-implementation.md)
+- Implementation report (`docs/raw/reviews/2026-11-17-image-catalog-implementation.md`)
 - [Admin Dashboard](../concepts/admin-dashboard.md)
 - [Photo Management](../concepts/photo-management.md)
