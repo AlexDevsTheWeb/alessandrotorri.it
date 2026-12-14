@@ -46,7 +46,7 @@ Negative:
 
 - Cross-layer references are no longer clickable in a Markdown preview. A reader copies the path or opens it from the editor.
 - Two notations coexist: links for in-bundle pages, code paths for everything outside. The reason has to be stated once per entry point (schema and playbook), which 0029 already required.
-- The lint script does not yet fail on an escaping link. It is a review rule until `scripts/check-docs.mjs` gains the check; the gap is recorded in [Rebuild Plan](../rebuild-plan.md).
+- ~~The lint script does not yet fail on an escaping link. It is a review rule until `scripts/check-docs.mjs` gains the check; the gap is recorded in [Rebuild Plan](../rebuild-plan.md).~~ Amended 2026-12-14: `scripts/check-docs.mjs` now reports `link escapes the bundle` for any link that resolves above `docs/wiki/`, so the rule is enforced by `npm run lint:docs` rather than by review.
 
 ## Alternatives rejected
 

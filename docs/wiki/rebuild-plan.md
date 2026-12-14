@@ -224,7 +224,7 @@ npm run build
 
 CI runs lint, typecheck and build on every push and PR (`.github/workflows/ci.yml`); `deploy.yml` runs the same before deploying.
 
-Known gap: `scripts/check-docs.mjs` validates that every local link resolves, but it does not fail on a link that climbs out of `docs/wiki/`. Until that check exists, the rule in [decision 0030](decisions/0030-wiki-self-contained-links.md) is enforced by review.
+`scripts/check-docs.mjs` validates that every local link resolves **and** that no link in `docs/wiki/` resolves above the bundle root; an escaping link fails the run with `link escapes the bundle`. The rule in [decision 0030](decisions/0030-wiki-self-contained-links.md) is therefore enforced by lint, not by review.
 
 ## 6. Resume Protocol
 

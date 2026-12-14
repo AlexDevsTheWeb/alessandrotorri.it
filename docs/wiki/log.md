@@ -3,7 +3,7 @@
 ## 2026-12-14
 * **Links contained**: the documented `../../raw/` exception from [decision 0028](decisions/0028-reviews-in-raw-layer.md) and [decision 0029](decisions/0029-relative-wiki-links.md) is gone. Nothing inside `docs/wiki/` climbs out of the bundle with `..`: 48 body links and 35 `resource` fields now name their target as a repo-relative code path (`docs/raw/...`, `docs/raw/reviews/...`, `AGENTS.md`) instead of a hyperlink ([Decision 0030](decisions/0030-wiki-self-contained-links.md)).
 * **Wiki**: added decision 0030 and linked it from both indexes; updated `AGENTS.md` §6, the [workflow playbook](rules/workflow.md), `.agents/skills/usual-loop/SKILL.md`, the [Reviews section of the root index](index.md#reviews), the [relation map](relations/graph.md), and added cross-layer notes to decisions 0001, 0004, 0028 and 0029. Self-references in this log that used `../wiki/...` were normalized to `decisions/...` and `sources/...`.
-* **Open**: `scripts/check-docs.mjs` still does not fail on a link that leaves the bundle; recorded as a known gap in the [Rebuild Plan](rebuild-plan.md).
+* **Guarded**: `scripts/check-docs.mjs` now fails with `link escapes the bundle` when any Markdown link in `docs/wiki/` resolves above the bundle root, closing the gap left open by [decision 0030](decisions/0030-wiki-self-contained-links.md). A full rescan of the 78 pages found zero remaining escaping links or `resource` values; the [Rebuild Plan](rebuild-plan.md) and decision 0030 record that the rule is now enforced by lint.
 * **Verify**: `npm run lint:docs` passes and a path scan reports no link or `resource` value resolving above `docs/wiki/`.
 
 ## 2026-12-11
