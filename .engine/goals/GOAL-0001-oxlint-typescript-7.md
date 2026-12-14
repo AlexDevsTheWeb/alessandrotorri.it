@@ -3,7 +3,7 @@ id: GOAL-0001
 title: Adopt oxlint and upgrade to TypeScript 7
 status: ready
 risk_tier: auto
-source_sha256: "7c313e396601aebdf613e19c9d5fd54c3789f60e4bea3d7e6f13a74a2fae45fc"
+source_sha256: 7c313e396601aebdf613e19c9d5fd54c3789f60e4bea3d7e6f13a74a2fae45fc
 prerequisites: []
 okf_targets: []
 ---
