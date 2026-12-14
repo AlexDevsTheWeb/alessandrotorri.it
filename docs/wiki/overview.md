@@ -13,7 +13,7 @@ sources:
     resource: rebuild-plan.md
     title: Rebuild Plan
   - id: raw-rebuild
-    resource: ../raw/2026-10-29-rebuild.md
+    resource: docs/raw/2026-10-29-rebuild.md
     title: Personal Website Rebuild (raw, immutable)
 ---
 
@@ -40,7 +40,7 @@ Photography portfolio for Alessandro Torri (landscape / long-exposure). React 19
 * **Images — repository assets, not Firebase Storage.** `/galleries/<file>` paths are deployed with the site; the Adobe CDN dataset is kept only as a failure/empty fallback. Firestore is authoritative whenever it returns galleries.
 
 > [!NOTE] Release status — deployed 2026-11-21
-> The 2026-11-19 source asked the overview to say `v1.0.0 Stable Production` and to write a release summary into `docs/raw/`. The release is now deployed to Firebase Hosting (`https://alessandrotorri-it.web.app`, `firebaseapp.com` and the SPA routes answer `200`) after two credential fixes: the wrong secret and the missing `roles/firebaserules.admin`. Raw source documents stay immutable, so the summary lives in the maintained [release report](../raw/reviews/2026-11-19-v1.0.0-release.md) ([Decision 0025](decisions/0025-release-v1-and-ci-cd.md), [Decision 0026](decisions/0026-firebase-credentials-and-workflow-consolidation.md), [Decision 0028](decisions/0028-reviews-in-raw-layer.md)).
+> The 2026-11-19 source asked the overview to say `v1.0.0 Stable Production` and to write a release summary into `docs/raw/`. The release is now deployed to Firebase Hosting (`https://alessandrotorri-it.web.app`, `firebaseapp.com` and the SPA routes answer `200`) after two credential fixes: the wrong secret and the missing `roles/firebaserules.admin`. Raw source documents stay immutable, so the summary lives in the maintained release report (`docs/raw/reviews/2026-11-19-v1.0.0-release.md`) ([Decision 0025](decisions/0025-release-v1-and-ci-cd.md), [Decision 0026](decisions/0026-firebase-credentials-and-workflow-consolidation.md), [Decision 0028](decisions/0028-reviews-in-raw-layer.md)).
 
 > [!WARNING] Custom domain not cut over
 > `www.alessandrotorri.it` still serves the Adobe Portfolio site. Pointing the domain at the Hosting site (and issuing its certificate) is a separate DNS step; the rebuild is live only on the Firebase URLs until then.
@@ -70,7 +70,7 @@ Photography portfolio for Alessandro Torri (landscape / long-exposure). React 19
 
 ## Cluster map
 
-* Foundation: [Decision 0001](decisions/0001-knowledge-base-and-agent-schema.md), [The Usual Loop](rules/workflow.md), [Docs audit](../raw/reviews/2026-10-29-docs-audit.md)
+* Foundation: [Decision 0001](decisions/0001-knowledge-base-and-agent-schema.md), [The Usual Loop](rules/workflow.md), Docs audit (`docs/raw/reviews/2026-10-29-docs-audit.md`)
 * Architecture: [Site Architecture](concepts/site-architecture.md), [Tech Stack](concepts/tech-stack.md), [State Management](concepts/state-management.md)
 * Backend: [Firebase Backend](concepts/firebase-backend.md), [Photo Management](concepts/photo-management.md)
 * Frontend: [Gallery System](concepts/gallery-system.md), [Design System](concepts/design-system.md), [Admin Dashboard](concepts/admin-dashboard.md), [State Management](concepts/state-management.md)

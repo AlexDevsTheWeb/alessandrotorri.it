@@ -7,7 +7,7 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-10-29T00:00:00Z }
 sources:
   - id: raw-layout
-    resource: ../../raw/2026-10-29-layout-improvements.md
+    resource: docs/raw/2026-10-29-layout-improvements.md
     title: UI improvements after first rebuild (raw, immutable)
     author: human:alessandrotorri
   - id: decision-0003

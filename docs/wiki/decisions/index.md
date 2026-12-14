@@ -2,6 +2,7 @@
 
 Architecture and process decisions for this project, newest first. Each decision records context, the choice, and consequences. Decisions are immutable records; supersede rather than rewrite.
 
+* [0030 — Keep every wiki link inside the bundle](0030-wiki-self-contained-links.md) - No link in `docs/wiki/` climbs out with `..`; raw sources, reports and `AGENTS.md` are referenced as repo-relative code paths.
 * [0029 — Use file-relative links in the wiki](0029-relative-wiki-links.md) - Root-absolute `/section/page.md` links break path-resolving linters; use file-relative targets and enforce them with `npm run lint:docs`.
 * [0028 — Keep review reports under docs/raw/reviews](0028-reviews-in-raw-layer.md) - One canonical copy of each audit report in the raw layer; the wiki links to it instead of duplicating a reviews section.
 * [0027 — Adopt OKF v0.3](0027-adopt-okf-v0-3.md) - Current bundle metadata, path resolution, status vocabulary and deprecation fields.

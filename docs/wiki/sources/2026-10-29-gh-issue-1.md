@@ -11,7 +11,7 @@ sources:
     title: "Issue #1 — refresh dependencies after knowledge foundation"
     author: human:alessandrotorri
   - id: raw-rebuild
-    resource: ../../raw/2026-10-29-rebuild.md
+    resource: docs/raw/2026-10-29-rebuild.md
     title: Personal Website Rebuild (raw, immutable)
 ---
 

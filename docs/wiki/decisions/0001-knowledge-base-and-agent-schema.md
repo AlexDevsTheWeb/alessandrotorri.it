@@ -7,7 +7,7 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-10-29T00:00:00Z }
 sources:
   - id: raw-rebuild
-    resource: ../../raw/2026-10-29-rebuild.md
+    resource: docs/raw/2026-10-29-rebuild.md
     title: Personal Website Rebuild (raw, immutable)
   - id: llm-wiki
     resource: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
@@ -19,6 +19,9 @@ sources:
 
 > [!NOTE] OKF version
 > This record adopted OKF v0.2. [Decision 0027](0027-adopt-okf-v0-3.md) moves the bundle to v0.3; the rest of this record still applies.
+
+> [!NOTE] Cross-layer paths
+> The `../../raw/...` form quoted below is historical. Since [decision 0030](0030-wiki-self-contained-links.md), nothing inside `docs/wiki/` climbs out of the bundle with `..`; raw sources are repo-relative code paths (`docs/raw/<file>`), not links.
 
 # Context
 
@@ -45,5 +48,5 @@ The owner wants documentation that is usable by humans and by every agentic tool
 
 - [AGENTS.md](https://github.com/AlexDevsTheWeb/alessandrotorri.it/blob/development/AGENTS.md)
 - [The Usual Loop](../rules/workflow.md)
-- [Docs audit 2026-10-29](../../raw/reviews/2026-10-29-docs-audit.md)
+- Docs audit 2026-10-29 (`docs/raw/reviews/2026-10-29-docs-audit.md`)
 - [Source summary](../sources/2026-10-29-rebuild.md)

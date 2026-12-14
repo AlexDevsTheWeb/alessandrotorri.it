@@ -16,6 +16,9 @@ sources:
 
 # 0028 — Keep review reports under docs/raw/reviews
 
+> [!NOTE] Cross-layer links
+> Point 4 records the link form in use at the time. Since [decision 0030](0030-wiki-self-contained-links.md), wiki pages reference reports as repo-relative code paths (`docs/raw/reviews/<file>`); the `../../wiki/...` direction from the reports is unchanged.
+
 ## Context
 
 [Decision 0004](0004-wiki-layout.md) fixed the wiki sections as `concepts/`, `rules/`, `decisions/`, `sources/` and `reviews/`, all under `docs/wiki/`. On 2026-12-11 the working tree contained a second copy of all five review reports in `docs/raw/reviews/` and had deleted `docs/wiki/sources/` and `docs/wiki/reviews/` from the tree. The two review copies were byte-identical, so the duplication was accidental, not a content change.
@@ -54,7 +57,7 @@ Negative:
 ## Links
 
 - [Bundle index](../index.md)
-- [Raw index](../../raw/index.md)
-- [Reviews index](../../raw/reviews/index.md)
+- Raw index (`docs/raw/index.md`)
+- Reviews index (`docs/raw/reviews/index.md`)
 - [Decision 0004 — Wiki layout under docs/wiki](0004-wiki-layout.md)
 - [Decision 0027 — Adopt OKF v0.3](0027-adopt-okf-v0-3.md)

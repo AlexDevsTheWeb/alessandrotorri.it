@@ -7,7 +7,7 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-11-21T00:00:00Z }
 sources:
   - id: raw-firebase-fix
-    resource: ../../raw/2026-11-21-firebase-fix-prompt.md
+    resource: docs/raw/2026-11-21-firebase-fix-prompt.md
     title: Firebase Hosting & CI/CD pipeline resolution (raw, immutable)
   - id: source-summary
     resource: ../sources/2026-11-21-firebase-ci-cd.md

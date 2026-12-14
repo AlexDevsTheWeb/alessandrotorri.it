@@ -7,7 +7,7 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-11-16T00:00:00Z }
 sources:
   - id: raw-admin-galleries
-    resource: ../../raw/2026-11-16-admin-galleries.md
+    resource: docs/raw/2026-11-16-admin-galleries.md
     title: Admin galleries specification (raw, immutable)
   - id: decision-0014
     resource: 0014-admin-route-protection.md

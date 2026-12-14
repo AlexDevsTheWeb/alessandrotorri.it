@@ -7,7 +7,7 @@ status: stable
 generated: { by: opencode/deepseek-v4.1-flash, at: 2026-11-16T00:00:00Z }
 sources:
   - id: raw-firestore-check
-    resource: ../../raw/2026-11-16-firestore-check.md
+    resource: docs/raw/2026-11-16-firestore-check.md
     title: Firestore check request (raw, immutable)
   - id: decision-0017
     resource: ../decisions/0017-firestore-permission-diagnostics.md

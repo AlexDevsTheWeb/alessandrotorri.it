@@ -19,6 +19,9 @@ sources:
 
 # 0029 — Use file-relative links in the wiki
 
+> [!NOTE] Superseded exception
+> This decision kept `../../raw/` as a documented cross-layer exception. [Decision 0030](0030-wiki-self-contained-links.md) removes it: nothing inside `docs/wiki/` climbs out of the bundle, and raw sources are repo-relative code paths. The file-relative rule for in-bundle links still applies.
+
 ## Context
 
 OKF v0.3 accepts two in-bundle link forms: bundle-absolute (`/sources/page.md`) and file-relative (`sources/page.md` or `../sources/page.md`). The bundle used the absolute form everywhere.
@@ -39,7 +42,7 @@ This is not an OKF violation: absolute bundle-relative links are legal. It is a 
    - frontmatter has `type`, a valid `status`, `generated.by`/`generated.at`, and no duplicate keys;
    - `docs/raw/index.md` lists every source and `docs/raw/reviews/index.md` lists every report.
    The `verify` job runs it between `lint` and `typecheck`.
-5. **The schema changes with the decision.** [AGENTS.md](../../../AGENTS.md), the [workflow playbook](../rules/workflow.md) and the [agent rules](../rules/agent-rules.md) now require `npm run lint:docs`.
+5. **The schema changes with the decision.** The repository `AGENTS.md`, the [workflow playbook](../rules/workflow.md) and the [agent rules](../rules/agent-rules.md) now require `npm run lint:docs`.
 
 ## Consequences
 
