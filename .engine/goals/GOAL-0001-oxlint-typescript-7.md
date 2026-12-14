@@ -21,7 +21,7 @@ Replace eslint with oxlint to resolve compatibility blockers with TypeScript 7.x
 - [ ] Install and configure `oxlint` for linting.
 - [ ] Upgrade TypeScript to version 7.x in `package.json`.
 - [ ] Ensure `npm run lint` and `npm run build` both exit with status 0.
-- [ ] Update decision record in `docs/wiki/decisions/0015-dependency-majors-batch.md` adding a short entry that documents the oxlint adoption and TypeScript 7 upgrade.
+- [ ] MANDATORY DOCUMENTATION TASK: Edit `docs/wiki/decisions/0015-dependency-majors-batch.md` and append a decision record documenting the adoption of oxlint and upgrade to TypeScript 7.
 
 ## 3. Rollback Plan
 
