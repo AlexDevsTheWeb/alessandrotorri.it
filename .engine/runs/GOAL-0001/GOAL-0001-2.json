@@ -1,0 +1,71 @@
+{
+  "attempt_id": "GOAL-0001-2",
+  "builder": {
+    "command": [],
+    "duration_seconds": 0.0,
+    "error": null,
+    "modified_files": [],
+    "returncode": 0,
+    "skipped": true,
+    "stderr": "",
+    "stdout": "",
+    "succeeded": false,
+    "timed_out": false
+  },
+  "candidate_diff": null,
+  "contract_hash": "7c313e396601aebdf613e19c9d5fd54c3789f60e4bea3d7e6f13a74a2fae45fc",
+  "created_at": "2026-12-14T11:27:44.311109+00:00",
+  "error_signature": "okf:exit=1:concepts/photo-storage-options.md: link escapes the wiki root: ../../raw/reviews/2026-11-07-open-items.md",
+  "gates": [
+    {
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "name": "build",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "\n> myapp@1.0.0 build\n> tsc -b && vite build\n\nvite v8.3.6 building client environment for production...\ntransforming...\n\u2713 11737 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                                   2.38 kB \u2502 gzip:   0.81 kB\ndist/assets/index-CxQtdLhU.css                    0.27 kB \u2502 gzip:   0.19 kB\ndist/assets/LoginPage-W4SrQI6F.js                 0.65 kB \u2502 gzip:   0.43 kB\ndist/assets/GalleryPage-BUgA6d-a.js               0.72 kB \u2502 gzip:   0.47 kB\ndist/assets/rolldown-runtime-XKyaHtl9.js          0.72 kB \u2502 gzip:   0.42 kB\ndist/assets/firestore.service-CjseL3Go.js         0.84 kB \u2502 gzip:   0.51 kB\ndist/assets/images.service-6d6kRQKt.js            2.29 kB \u2502 gzip:   1.07 kB\ndist/assets/imageStore-CmRgGpFu.js                4.83 kB \u2502 gzip:   1.93 kB\ndist/assets/galleries.service-CO6-x6DK.js         5.81 kB \u2502 gzip:   2.19 kB\ndist/assets/AdminDashboard-DdKH_Oux.js            6.43 kB \u2502 gzip:   2.63 kB\ndist/assets/AdminGalleryDetailPage-DNQUrtpn.js    7.21 kB \u2502 gzip:   2.79 kB\ndist/assets/AdminImagesPage-qF_vyXRF.js          11.12 kB \u2502 gzip:   3.90 kB\ndist/assets/index-DtRkqLvm.js                    24.35 kB \u2502 gzip:   8.53 kB\ndist/assets/CollectionPage-CxXXw_aK.js           50.94 kB \u2502 gzip:  10.55 kB\ndist/assets/dnd.esm-ChK15r-W.js                  90.33 kB \u2502 gzip:  27.66 kB\ndist/assets/firebase-core-BIyoeJ6P.js           155.01 kB \u2502 gzip:  49.92 kB\ndist/assets/react-CUglkqfw.js                   253.50 kB \u2502 gzip:  80.95 kB\ndist/assets/mui-CLS_LvgP.js                     359.11 kB \u2502 gzip: 111.65 kB\ndist/assets/firebase-data-Dm-wF8uT.js           401.38 kB \u2502 gzip: 114.70 kB\n\n\u2713 built in 1.80s\n"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "name": "lint",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "\n> myapp@1.0.0 lint\n> eslint .\n\n"
+    },
+    {
+      "command": [
+        "engine_core.okf_validator",
+        "--wiki",
+        "docs/wiki",
+        "--goal",
+        ".engine/goals/GOAL-0001-oxlint-typescript-7.md",
+        "--base",
+        "main",
+        "--lenient-okf"
+      ],
+      "name": "okf",
+      "returncode": 1,
+      "stderr": "[WARN] concepts/index.md: not linked from wiki/index.md\n[WARN] rules/index.md: not linked from wiki/index.md\nFAIL: concepts/photo-storage-options.md: link escapes the wiki root: ../../raw/reviews/2026-11-07-open-items.md\nFAIL: concepts/tech-stack.md: link escapes the wiki root: ../../raw/reviews/2026-11-07-open-items.md\nFAIL: decisions/0001-knowledge-base-and-agent-schema.md: link escapes the wiki root: ../../raw/reviews/2026-10-29-docs-audit.md\nFAIL: decisions/0002-archive-blueprint.md: link escapes the wiki root: ../../raw/2026-03-03-blueprint.md\nFAIL: decisions/0025-release-v1-and-ci-cd.md: link escapes the wiki root: ../../raw/reviews/2026-11-19-v1.0.0-release.md\nFAIL: decisions/0025-release-v1-and-ci-cd.md: link escapes the wiki root: ../../raw/reviews/2026-11-19-v1.0.0-release.md\nFAIL: decisions/0028-reviews-in-raw-layer.md: link escapes the wiki root: ../../raw/index.md\nFAIL: decisions/0028-reviews-in-raw-layer.md: link escapes the wiki root: ../../raw/reviews/index.md\nFAIL: decisions/0029-relative-wiki-links.md: link escapes the wiki root: ../../../AGENTS.md\nFAIL: index.md: missing required frontmatter field 'type'\nFAIL: index.md: link escapes the wiki root: ../raw/reviews/index.md\nFAIL: index.md: link escapes the wiki root: ../raw/reviews/2026-12-11-okf-compliance-audit.md\nFAIL: index.md: link escapes the wiki root: ../raw/reviews/2026-11-19-v1.0.0-release.md\nFAIL: index.md: link escapes the wiki root: ../raw/reviews/2026-11-17-image-catalog-implementation.md\nFAIL: index.md: link escapes the wiki root: ../raw/reviews/2026-11-16-admin-galleries-implementation.md\nFAIL: index.md: link escapes the wiki root: ../raw/reviews/2026-11-07-open-items.md\nFAIL: index.md: link escapes the wiki root: ../raw/reviews/2026-10-29-docs-audit.md\nFAIL: log.md: link escapes the wiki root: ../raw/reviews/2026-11-19-v1.0.0-release.md\nFAIL: log.md: link escapes the wiki root: ../raw/reviews/2026-11-19-v1.0.0-release.md\nFAIL: log.md: link escapes the wiki root: ../raw/reviews/2026-11-19-v1.0.0-release.md\nFAIL: log.md: link escapes the wiki root: ../raw/reviews/2026-11-17-image-catalog-implementation.md\nFAIL: log.md: link escapes the wiki root: ../raw/reviews/2026-11-16-admin-galleries-implementation.md\nFAIL: log.md: link escapes the wiki root: ../raw/reviews/2026-11-16-admin-galleries-implementation.md\nFAIL: log.md: link escapes the wiki root: ../raw/reviews/2026-11-07-open-items.md\nFAIL: log.md: link escapes the wiki root: ../raw/reviews/2026-11-07-open-items.md\nFAIL: log.md: link escapes the wiki root: ../raw/reviews/2026-10-29-docs-audit.md\nFAIL: overview.md: link escapes the wiki root: ../raw/reviews/2026-11-19-v1.0.0-release.md\nFAIL: overview.md: link escapes the wiki root: ../raw/reviews/2026-10-29-docs-audit.md\nFAIL: rebuild-plan.md: link escapes the wiki root: ../raw/reviews/2026-10-29-docs-audit.md\nFAIL: rebuild-plan.md: link escapes the wiki root: ../raw/2026-11-17-admin-galleries-v2.md\nFAIL: rebuild-plan.md: link escapes the wiki root: ../raw/2026-11-19-v1.0.md\nFAIL: rebuild-plan.md: link escapes the wiki root: ../raw/reviews/2026-11-19-v1.0.0-release.md\nFAIL: rebuild-plan.md: link escapes the wiki root: ../raw/reviews/2026-11-19-v1.0.0-release.md\nFAIL: relations/graph.md: link escapes the wiki root: ../../raw/reviews/index.md\nFAIL: rules/release-deployment.md: link escapes the wiki root: ../../raw/reviews/2026-11-19-v1.0.0-release.md\nFAIL: sources/2026-03-03-blueprint.md: link escapes the wiki root: ../../raw/2026-03-03-blueprint.md\nFAIL: sources/2026-10-29-layout-improvements.md: link escapes the wiki root: ../../raw/2026-10-29-layout-improvements.md\nFAIL: sources/2026-10-29-rebuild.md: link escapes the wiki root: ../../raw/reviews/2026-10-29-docs-audit.md\nFAIL: sources/2026-10-29-rebuild.md: link escapes the wiki root: ../../raw/reviews/2026-10-29-docs-audit.md\nFAIL: sources/2026-11-07-gh-issue-14.md: link escapes the wiki root: ../../raw/reviews/2026-11-07-open-items.md\nFAIL: sources/2026-11-07-ui-improvement.md: link escapes the wiki root: ../../raw/2026-11-07-ui-improvement.md\nFAIL: sources/2026-11-16-admin-galleries.md: link escapes the wiki root: ../../raw/2026-11-16-admin-galleries.md\nFAIL: sources/2026-11-16-admin-galleries.md: link escapes the wiki root: ../../raw/reviews/2026-11-16-admin-galleries-implementation.md\nFAIL: sources/2026-11-16-firestore-check.md: link escapes the wiki root: ../../raw/2026-11-16-firestore-check.md\nFAIL: sources/2026-11-17-admin-galleries-v2.md: link escapes the wiki root: ../../raw/reviews/2026-11-17-image-catalog-implementation.md\nFAIL: sources/2026-11-19-v1.0.md: link escapes the wiki root: ../../raw/reviews/2026-11-19-v1.0.0-release.md\nFAIL: sources/2026-11-19-v1.0.md: link escapes the wiki root: ../../raw/reviews/2026-11-19-v1.0.0-release.md\nFAIL: sources/2026-11-19-v1.0.md: link escapes the wiki root: ../../raw/reviews/2026-11-19-v1.0.0-release.md\nFAIL: sources/2026-11-21-firebase-ci-cd.md: link escapes the wiki root: ../../raw/reviews/2026-11-19-v1.0.0-release.md\nFAIL: goal contract not found: /Users/abstract/CODE/personal/alessandrotorri.it/.engine/worktrees/GOAL-0001-GOAL-0001-2/.engine/goals/GOAL-0001-oxlint-typescript-7.md\n\n50 problem(s) across 77 page(s).",
+      "stdout": "",
+      "warnings": [
+        "concepts/index.md: not linked from wiki/index.md",
+        "rules/index.md: not linked from wiki/index.md"
+      ]
+    }
+  ],
+  "goal_id": "GOAL-0001",
+  "landing": null,
+  "parked": false,
+  "passed": false,
+  "regate": [],
+  "review": null,
+  "worker_id": "orchestrator-local",
+  "worktree": "/Users/abstract/CODE/personal/alessandrotorri.it/.engine/worktrees/GOAL-0001-GOAL-0001-2"
+}

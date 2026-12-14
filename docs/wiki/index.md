@@ -2,6 +2,7 @@
 okf_version: "0.3"
 title: AlessandroTorri.it knowledge bundle
 description: Rebuild plan, architecture, Firebase and photo workflows, decisions, and agent rules for the alessandrotorri.it photography portfolio.
+type: Index
 ---
 
 # AlessandroTorri.it — Knowledge Bundle
