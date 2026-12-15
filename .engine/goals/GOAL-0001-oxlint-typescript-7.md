@@ -4,9 +4,6 @@ title: Adopt oxlint and upgrade to TypeScript 7
 status: ready
 risk_tier: auto
 prerequisites: []
-source_sha256: 7c313e396601aebdf613e19c9d5fd54c3789f60e4bea3d7e6f13a74a2fae45fc
-okf_targets:
-    - decisions/0015-dependency-majors-batch.md
 ---
 
 # GOAL-0001 — Adopt oxlint and upgrade to TypeScript 7
