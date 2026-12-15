@@ -1,5 +1,5 @@
 {
     "base_ref": "development",
     "strict_okf": false,
-    "reviewer": ["python3", "-c", "import json; print(json.dumps({'accept': True, 'reason': 'Auto-approved for local execution'}))"] }
+    "reviewer": ["python3", "-c", "import json; print(json.dumps({'accept': True, 'reason': 'Auto-approved for local execution'}))"]
 }
