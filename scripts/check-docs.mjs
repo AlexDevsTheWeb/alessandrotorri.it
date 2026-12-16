@@ -59,6 +59,9 @@ function checkLinks(files) {
       }
       const path = resolveTarget(file, target)
       if (path && !existsSync(path)) report(file, line, `link target not found: ${target}`)
+      if (path && file.startsWith(WIKI + sep) && relative(WIKI, path).startsWith('..')) {
+        report(file, line, `link escapes the bundle: "${target}"; name the target as a repo-relative code path instead`)
+      }
     }
   }
 }

@@ -1,0 +1,73 @@
+{
+  "attempt_id": "GOAL-0001-26",
+  "builder": {
+    "command": [],
+    "duration_seconds": 0.0,
+    "error": null,
+    "modified_files": [],
+    "returncode": 0,
+    "skipped": true,
+    "stderr": "",
+    "stdout": "",
+    "succeeded": false,
+    "timed_out": false
+  },
+  "candidate_diff": null,
+  "contract_hash": "cd253374a516328838c2eab3746228ae8089cd70514245b020cde3f3021ce79c",
+  "created_at": "2026-12-15T16:41:49.940819+00:00",
+  "error_signature": "reviewer:rejected:no independent reviewer configured",
+  "gates": [
+    {
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "name": "build",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "\n> myapp@1.0.0 build\n> tsc -b && vite build\n\nvite v8.3.6 building client environment for production...\ntransforming...\n\u2713 11737 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                                   2.38 kB \u2502 gzip:   0.81 kB\ndist/assets/index-CxQtdLhU.css                    0.27 kB \u2502 gzip:   0.19 kB\ndist/assets/LoginPage-W4SrQI6F.js                 0.65 kB \u2502 gzip:   0.43 kB\ndist/assets/GalleryPage-BUgA6d-a.js               0.72 kB \u2502 gzip:   0.47 kB\ndist/assets/rolldown-runtime-XKyaHtl9.js          0.72 kB \u2502 gzip:   0.42 kB\ndist/assets/firestore.service-CjseL3Go.js         0.84 kB \u2502 gzip:   0.51 kB\ndist/assets/images.service-6d6kRQKt.js            2.29 kB \u2502 gzip:   1.07 kB\ndist/assets/imageStore-CmRgGpFu.js                4.83 kB \u2502 gzip:   1.93 kB\ndist/assets/galleries.service-CO6-x6DK.js         5.81 kB \u2502 gzip:   2.19 kB\ndist/assets/AdminDashboard-DdKH_Oux.js            6.43 kB \u2502 gzip:   2.63 kB\ndist/assets/AdminGalleryDetailPage-DNQUrtpn.js    7.21 kB \u2502 gzip:   2.79 kB\ndist/assets/AdminImagesPage-qF_vyXRF.js          11.12 kB \u2502 gzip:   3.90 kB\ndist/assets/index-DtRkqLvm.js                    24.35 kB \u2502 gzip:   8.53 kB\ndist/assets/CollectionPage-CxXXw_aK.js           50.94 kB \u2502 gzip:  10.55 kB\ndist/assets/dnd.esm-ChK15r-W.js                  90.33 kB \u2502 gzip:  27.66 kB\ndist/assets/firebase-core-BIyoeJ6P.js           155.01 kB \u2502 gzip:  49.92 kB\ndist/assets/react-CUglkqfw.js                   253.50 kB \u2502 gzip:  80.95 kB\ndist/assets/mui-CLS_LvgP.js                     359.11 kB \u2502 gzip: 111.65 kB\ndist/assets/firebase-data-Dm-wF8uT.js           401.38 kB \u2502 gzip: 114.70 kB\n\n\u2713 built in 7.87s\n"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "name": "lint",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "\n> myapp@1.0.0 lint\n> eslint .\n\n"
+    },
+    {
+      "command": [
+        "engine_core.okf_validator",
+        "--wiki",
+        "docs/wiki",
+        "--goal",
+        ".engine/goals/GOAL-0001-oxlint-typescript-7.md",
+        "--base",
+        "development",
+        "--lenient-okf"
+      ],
+      "name": "okf",
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "[WARN] ratchet violation: target wiki file 'docs/wiki/index.md' not changed since development\nOKF OK \u2014 78 pages, 899 links, frontmatter and index coverage valid (1 warning(s)).\nGOAL OK \u2014 /Users/abstract/CODE/personal/alessandrotorri.it/.engine/worktrees/GOAL-0001-GOAL-0001-26/.engine/goals/GOAL-0001-oxlint-typescript-7.md targets resolve.",
+      "warnings": [
+        "ratchet violation: target wiki file 'docs/wiki/index.md' not changed since development"
+      ]
+    }
+  ],
+  "goal_id": "GOAL-0001",
+  "landing": null,
+  "parked": false,
+  "passed": false,
+  "regate": [],
+  "review": {
+    "accept": false,
+    "reason": "no independent reviewer configured"
+  },
+  "worker_id": "orchestrator-local",
+  "worktree": "/Users/abstract/CODE/personal/alessandrotorri.it/.engine/worktrees/GOAL-0001-GOAL-0001-26"
+}
